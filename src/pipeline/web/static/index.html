@@ -245,7 +245,8 @@
         <div class="subtabs">
           <button class="subtab-btn active" data-step="script">1. Script &amp; Hook</button>
           <button class="subtab-btn" data-step="tts">2. Voiceover</button>
-          <button class="subtab-btn" data-step="visuals">3. Google Flow Visuals</button>
+          <button class="subtab-btn" data-step="vox" id="subtab-vox">3. Vox Studio</button>
+          <button class="subtab-btn hidden" data-step="visuals">Legacy Visuals</button>
           <button class="subtab-btn" data-step="assemble">4. Assemble &amp; Preview</button>
           <button class="subtab-btn" data-step="short">5. Short Branch (~60s)</button>
           <button class="subtab-btn" data-step="publish">6. Publish</button>
@@ -350,6 +351,112 @@
               <audio id="tts-audio" controls></audio>
             </div>
             <div id="tts-timings-list" class="timings-list"></div>
+          </div>
+        </div>
+
+        <!-- Step 3: Vox Studio -->
+        <div id="step-vox" class="step-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Vox Studio &mdash; Tactile Evidence Desk</h2>
+                <p class="muted">Strict 5-step anti-degradation workflow &rarr; HyperFrames 16:9 Master</p>
+              </div>
+              <button id="btn-vox-refresh" class="btn btn-secondary btn-sm" type="button">Re-Check Assets</button>
+            </div>
+
+            <!-- 5-Step Progress Bar -->
+            <div id="vox-stepper" class="vox-stepper"></div>
+
+            <!-- Step Action Controls -->
+            <div class="vox-actions-bar">
+              <button id="btn-vox-word-align" class="btn btn-secondary" type="button">2. Run Word Align</button>
+              <button id="btn-vox-choreograph" class="btn btn-secondary" type="button">3. Run Choreograph</button>
+              <button id="btn-vox-cutouts" class="btn btn-primary" type="button">4. Run Cutouts (rembg)</button>
+            </div>
+          </div>
+
+          <!-- Inventory-Aware Asset Manager -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>To Generate (Missing Only)</h3>
+                <p class="muted" style="font-size:0.8rem;">Shared Global Library (<code>brand/assets/</code>) &mdash; reusable across all episodes</p>
+                <p id="vox-missing-summary" class="muted"></p>
+              </div>
+              <div class="inline-controls">
+                <button id="btn-vox-copy-all-prompts" class="btn btn-secondary btn-sm" type="button">Copy All Flow Prompts</button>
+                <span id="vox-uncut-badge" class="pill">0 uncut in props_raw</span>
+              </div>
+            </div>
+            <div id="vox-missing-list" class="vox-missing-list"></div>
+
+            <div id="vox-uncut-section" class="subcard hidden" style="margin-top:0.85rem;">
+              <div style="font-weight:700; margin-bottom:0.45rem;">Uncut in <code>props_raw/</code> (<span id="vox-uncut-count">0</span>)</div>
+              <div id="vox-uncut-gallery" class="vox-thumb-grid"></div>
+            </div>
+
+            <details id="vox-cut-details" class="subcard" style="margin-top:0.85rem;">
+              <summary style="cursor:pointer; font-weight:600;">Cutout Stickers Ready in <code>props_cut/</code> (<span id="vox-cut-count">0</span>)</summary>
+              <div id="vox-cut-gallery" class="vox-thumb-grid" style="margin-top:0.6rem;"></div>
+            </details>
+
+            <details id="vox-available-details" class="subcard" style="margin-top:0.85rem;">
+              <summary style="cursor:pointer; font-weight:600;">Already Available (<span id="vox-avail-count">0</span>)</summary>
+              <div id="vox-available-list" class="vox-avail-list" style="margin-top:0.6rem;"></div>
+            </details>
+          </div>
+
+          <!-- Adjustable VoxConfig Drawer -->
+          <div class="card">
+            <details id="vox-config-details">
+              <summary style="cursor:pointer; font-weight:700; font-family:Georgia,serif;">
+                VoxConfig Parameters <span id="vox-override-badge" class="pill" style="margin-left:0.5rem;">Brand Defaults</span>
+              </summary>
+              <div class="vox-config-grid" style="margin-top:0.85rem;">
+                <label>BGM Base (dB)<input id="vc-bgm_base_db" type="number" step="0.5" /></label>
+                <label>SFX Boost<input id="vc-sfx_boost" type="number" step="0.05" /></label>
+                <label>Sidechain Ratio<input id="vc-sidechain_ratio" type="number" step="0.1" /></label>
+                <label>Shake (px)<input id="vc-shake_px" type="number" step="0.1" /></label>
+                <label>Shake Climax Only<input id="vc-shake_climax_only" type="checkbox" /></label>
+                <label>Boil FPS<input id="vc-boil_fps" type="number" step="1" /></label>
+                <label>Drift Scale Max<input id="vc-drift_scale_max" type="number" step="0.005" /></label>
+                <label>Crimson Overscan<input id="vc-crimson_overscan" type="number" step="0.01" /></label>
+                <label>Prop Height (%)<input id="vc-prop_viewport_height_pct" type="number" step="1" /></label>
+                <label>Max Static Hold (s)<input id="vc-max_static_hold_sec" type="number" step="0.5" /></label>
+              </div>
+              <div class="inline-controls" style="margin-top:0.85rem;">
+                <button id="btn-vox-save-cfg" class="btn btn-primary btn-sm" type="button">Save Episode Override</button>
+                <button id="btn-vox-reset-cfg" class="btn btn-ghost btn-sm" type="button">Reset to Brand Defaults</button>
+              </div>
+            </details>
+          </div>
+
+          <!-- Pre-Flight Gate Table, Live Logs & Video Preview -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3>Pre-Flight Gates &amp; Render</h3>
+                <p class="muted">All 5 gates must pass before final render (or enable Allow Missing for draft preview).</p>
+              </div>
+              <div class="inline-controls">
+                <select id="vox-quality-select" style="width:auto;">
+                  <option value="draft">Draft</option>
+                  <option value="standard" selected>Standard</option>
+                  <option value="high">High</option>
+                </select>
+                <label class="inline-label" style="font-size:0.85rem;">
+                  <input type="checkbox" id="vox-allow-missing" /> Allow Missing (Draft Preview)
+                </label>
+                <button id="btn-vox-render" class="btn btn-primary" type="button">5. Render Vox Video</button>
+              </div>
+            </div>
+            <div id="vox-preflight-table" class="vox-preflight-table"></div>
+            <pre id="vox-log-box" class="vox-log-box hidden"></pre>
+            <div id="vox-video-wrap" class="player-box hidden" style="margin-top:0.85rem;">
+              <p><strong>Rendered Master:</strong> <span id="vox-video-meta"></span></p>
+              <video id="vox-preview-video" controls style="width:100%; max-height:460px; border:2px solid var(--ink);"></video>
+            </div>
           </div>
         </div>
 

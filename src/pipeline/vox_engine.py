@@ -26,7 +26,14 @@ from .choreography import (
     WordTriggerModel,
     load_vox_config,
 )
-from .config import BRAND_DIR, ROOT_DIR, project_dir
+from .config import (
+    BRAND_DIR,
+    ROOT_DIR,
+    SHARED_HERO_DIR,
+    SHARED_PROPS_CUT_DIR,
+    SHARED_SCENES_DIR,
+    project_dir,
+)
 from .hyperframes_render import (
     _hf_cmd_prefix,
     default_hyperframes_cache_dir,
@@ -106,16 +113,41 @@ def _stage_asset(src: Path, dst: Path) -> str:
 
 
 def _resolve_prop_path(prop_name: str, props_cut_dir: Path) -> Path:
-    """Resolve cutout prop: project props_cut/ -> brand/assets/props_library/ -> brand/assets/kit/."""
+    """Resolve cutout prop: shared props_cut/ -> project props_cut/ -> brand/assets/kit/."""
     clean = Path(prop_name).name
     for cand in (
+        SHARED_PROPS_CUT_DIR / clean,
         props_cut_dir / clean,
-        BRAND_DIR / "assets" / "props_library" / clean,
         BRAND_DIR / "assets" / "kit" / clean,
     ):
         if cand.exists() and cand.is_file():
             return cand
-    return props_cut_dir / clean
+    return SHARED_PROPS_CUT_DIR / clean
+
+
+def _resolve_scene_path(scene_name: str, scenes_dir: Path) -> Path:
+    """Resolve scene plate: shared scenes/ -> project scenes/."""
+    clean = Path(scene_name).name
+    for d in (SHARED_SCENES_DIR, scenes_dir):
+        cand = d / clean
+        if cand.exists() and cand.is_file():
+            return cand
+    stem = Path(clean).stem.lower()
+    for d in (SHARED_SCENES_DIR, scenes_dir):
+        if d.exists():
+            for p in d.iterdir():
+                if p.is_file() and p.stem.lower() == stem:
+                    return p
+    return SHARED_SCENES_DIR / clean
+
+
+def _resolve_hero_path(video_name: str, pdir: Path) -> Path:
+    """Resolve hero video: shared hero/ -> project 05_visuals/hero/."""
+    clean = Path(video_name).name
+    for cand in (SHARED_HERO_DIR / clean, pdir / "05_visuals" / "hero" / clean):
+        if cand.exists() and cand.is_file():
+            return cand
+    return SHARED_HERO_DIR / clean
 
 
 def _stage_kit_assets(staged_assets_dir: Path) -> dict[str, str]:
@@ -174,37 +206,29 @@ def _backdrop_layer_html(
         tex = kit.get("world_noir_archival.jpg", "")
         style = (
             f"background-image:url('{tex}');background-size:cover;background-position:center;"
-            f"filter:blur({v.noir_blur_px}px) brightness({v.noir_brightness});transform:scale(1.06);"
+            f"filter:brightness({v.noir_brightness});transform:scale(1.06);"
         )
-        vig = "background:radial-gradient(circle at 50% 48%, rgba(15,10,6,0.06) 28%, rgba(12,8,5,0.68) 100%);"
     elif color_world == "editorial_crimson":
         tex = kit.get("world_crimson_halftone.jpg", "")
         style = (
             f"background-image:url('{tex}');background-size:cover;background-position:center;"
             f"transform:scale({v.crimson_overscan});"
         )
-        vig = "background:radial-gradient(circle at 50% 50%, rgba(20,5,5,0) 42%, rgba(24,6,6,0.38) 100%);"
     elif color_world == "full_bleed_plate" and bg_rel:
         style = (
             f"background-image:linear-gradient(rgba(239,230,211,0.22), rgba(43,34,24,0.24)), url('{bg_rel}');"
             "background-size:cover;background-position:center;filter:sepia(0.30) contrast(1.04);transform:scale(1.06);"
         )
-        vig = "background:radial-gradient(circle at 50% 50%, rgba(15,10,6,0) 45%, rgba(15,10,6,0.34) 100%);"
     else:
         tex = kit.get("world_warm_map.jpg", "")
         style = (
             f"background-image:url('{tex}');background-size:cover;background-position:center;"
-            f"filter:blur({v.warm_map_blur_px}px) brightness({v.warm_map_brightness});transform:scale(1.06);"
-        )
-        vig = (
-            "background:radial-gradient(circle at 50% 46%, rgba(255,244,218,0.14) 0%, "
-            "rgba(15,10,6,0.08) 46%, rgba(15,10,6,0.45) 100%);"
+            f"filter:brightness({v.warm_map_brightness});transform:scale(1.06);"
         )
 
     return (
         f'<div class="world-bg-wrap" id="{bid}">'
         f'<div class="world-bg-tex" style="{style}"></div>'
-        f'<div class="world-bg-vig" style="{vig}"></div>'
         f'</div>'
     )
 
@@ -216,10 +240,11 @@ def _render_editorial_notebook(sc: ChoreographyScene, sid: str, kit: dict[str, s
     cons = (sc.con_entries or ["Stay put", "Walk away"])[:2]
     right_hdr = sc.title or "THE RIGHT LIFE"
 
+    dur = max(0.5, float(sc.end_sec) - float(sc.start_sec))
     html_out = f"""
     <div class="scene-stage" id="{sid}-stage">
       <div class="nb-pad-wrap" id="{sid}-pad">
-        <div class="boil-matte"><img class="nb-pad-img" src="{pad_rel}" alt="Legal pad" /></div>
+        <div class="boil-matte"><img class="nb-pad-img" src="{pad_rel}" data-start="{sc.start_sec:.3f}" data-duration="{dur:.3f}" alt="Legal pad" /></div>
         <div class="nb-ink-header">
           <span>LEDGER &middot; NO. 01</span>
           <span>{html.escape(right_hdr)}</span>
@@ -314,6 +339,8 @@ def _render_evidence_stack(
 
     props = sc.props or ["prop_dashboard.png"]
     labels = sc.prop_labels or [Path(p).stem.replace("prop_", "").upper() for p in props]
+    scene_dur = max(0.5, float(sc.end_sec) - float(sc.start_sec))
+    step_dur = scene_dur / max(1, len(props))
 
     prop_cards_html: list[str] = []
     for pidx, prop_name in enumerate(props):
@@ -345,7 +372,7 @@ def _render_evidence_stack(
             f'    <div class="boil-matte"><div class="ev-matte-img" style="background-image:url(\'{m_rel}\');"></div></div>'
             f'  </div>'
             f'  <div class="ev-prop-wrap" id="{sid}-prop-{pidx}" style="transform:rotate({rot_prop}deg);">'
-            f'    <img class="ev-cutout" src="{p_rel}" alt="" />'
+            f'    <img class="ev-cutout" src="{p_rel}" data-start="{float(sc.start_sec) + pidx * step_dur:.3f}" data-duration="{step_dur:.3f}" alt="" />'
             f'  </div>'
             f'  <div class="ev-fg-wrap" id="{sid}-fg-{pidx}">'
             f'    <div class="ev-tape" style="background-image:url(\'{tape_rel}\');"></div>'
@@ -393,9 +420,9 @@ def _render_parallax_portrait(
     staged_assets_dir: Path,
 ) -> tuple[str, dict[str, Any]]:
     bg_name = sc.background_asset or "bg_copenhagen.jpg"
-    bg_path = scenes_dir / bg_name
+    bg_path = _resolve_scene_path(bg_name, scenes_dir)
     if not bg_path.exists():
-        bg_path = next(scenes_dir.glob("*.*"), Path("missing"))
+        bg_path = next(SHARED_SCENES_DIR.glob("*.*"), next(scenes_dir.glob("*.*"), Path("missing")))
     bg_rel = _stage_asset(bg_path, staged_assets_dir / "scenes" / bg_path.name)
 
     fg_name = sc.props[0] if sc.props else "prop_kierkegaard.png"
@@ -409,12 +436,13 @@ def _render_parallax_portrait(
     kicker = sc.subtitle or "COPENHAGEN · EITHER / OR"
     nameplate = sc.title or "S\u00d8REN KIERKEGAARD \u00b7 1843"
 
+    dur = max(0.5, float(sc.end_sec) - float(sc.start_sec))
     html_out = f"""
     <div class="scene-stage portrait-stage" id="{sid}-stage">
       <div class="portrait-world" id="{sid}-pworld">
         <div class="p-plane-bg" style="background-image:linear-gradient(rgba(239,230,211,0.22), rgba(32,24,16,0.28)), url('{bg_rel}');"></div>
         <div class="p-plane-fg">
-          <img src="{fg_rel}" alt="{html.escape(nameplate)}" />
+          <img src="{fg_rel}" data-start="{sc.start_sec:.3f}" data-duration="{dur:.3f}" alt="{html.escape(nameplate)}" />
         </div>
         <div class="p-plane-plate" id="{sid}-plate">
           <div class="boil-matte"><div class="p-plate-matte" style="background-image:url('{matte_rel}');"></div></div>
@@ -490,12 +518,15 @@ def _render_hero_video(
     staged_assets_dir: Path,
 ) -> tuple[str, dict[str, Any]]:
     v_name = Path(sc.video_asset or "hero_01.mp4").name
-    v_src = pdir / "05_visuals" / "hero" / v_name
-    if not v_src.exists():
-        v_src = pdir / "05_visuals" / (sc.video_asset or "hero/hero_01.mp4")
+    v_src = _resolve_hero_path(v_name, pdir)
     v_rel = _stage_asset(v_src, staged_assets_dir / "video" / v_src.name)
     matte_rel = kit.get("matte_grid_torn.png", "")
-    video_tag = f'<video class="hv-video" src="{html.escape(v_rel)}" muted playsinline preload="auto"></video>' if v_rel else ""
+    dur = max(0.5, float(sc.end_sec) - float(sc.start_sec))
+    video_tag = (
+        f'<video class="hv-video" id="{sid}-video" src="{html.escape(v_rel)}" data-start="{sc.start_sec:.3f}" data-duration="{dur:.3f}" loop muted playsinline preload="auto"></video>'
+        if v_rel
+        else ""
+    )
     plate = (
         f'<div class="hv-plate" style="background-image:url(\'{matte_rel}\');">{html.escape(sc.title)}</div>'
         if sc.title
@@ -522,6 +553,8 @@ def _shared_css(kit: dict[str, str], cfg: VoxConfig) -> str:
     }}
     #root {{ position: relative; width: 1920px; height: 1080px; overflow: hidden; }}
     .vox-scene-container {{ position: absolute; inset: 0; overflow: hidden; transform-origin: 960px 540px; }}
+    .vox-scene-container:not(:first-child) {{ display: none; }}
+    .shared-vignette {{ position: absolute; inset: 0; pointer-events: none; z-index: 850; box-shadow: inset 0 0 180px rgba(15,10,6,0.48); }}
     .world-bg-wrap {{ position: absolute; inset: 0; overflow: hidden; }}
     .world-bg-tex {{ position: absolute; inset: 0; }}
     .world-bg-vig {{ position: absolute; inset: 0; pointer-events: none; }}
@@ -531,7 +564,7 @@ def _shared_css(kit: dict[str, str], cfg: VoxConfig) -> str:
     .ed-grain-stepped {{ position: absolute; inset: -40px; {grain_bg} pointer-events: none; z-index: 900; }}
 
     .pin-mount {{ position: absolute; width: 88px; height: 90px; pointer-events: none; z-index: 60; transform: rotate(22deg); transform-origin: 44px 72px; }}
-    .pin-contact-shadow {{ position: absolute; left: 32px; bottom: 8px; width: 28px; height: 12px; border-radius: 50%; background: radial-gradient(rgba(15,10,6,0.68) 0%, rgba(15,10,6,0) 72%); }}
+    .pin-contact-shadow {{ position: absolute; left: 32px; bottom: 8px; width: 28px; height: 12px; border-radius: 50%; background: rgba(15,10,6,0.55); box-shadow: 0 0 6px rgba(15,10,6,0.60); }}
     .pin-clip {{ position: absolute; left: 18px; top: 0; width: 52px; height: 76px; overflow: hidden; }}
     .pin-img {{ width: 52px; height: 150px; background-size: 100% auto; background-repeat: no-repeat; background-position: top center; filter: drop-shadow(3px 5px 6px rgba(15,10,6,0.45)); }}
 
@@ -576,15 +609,15 @@ def _shared_css(kit: dict[str, str], cfg: VoxConfig) -> str:
     .ev-stamp-torn {{
       position: absolute; left: 190px; bottom: 28px; width: 620px; text-align: center;
       padding: 15px 30px; background: {_PALETTE['sticker']};
-      clip-path: polygon(1% 4%, 98% 0%, 100% 94%, 96% 100%, 2% 96%, 0% 12%);
-      filter: drop-shadow(0 16px 32px rgba(15,10,6,0.42));
+      border: 2px solid rgba(34,29,24,0.28);
+      box-shadow: 0 16px 32px rgba(15,10,6,0.42);
       font-family: {_FONT_MONO}; font-size: 33px; font-weight: 700; letter-spacing: 0.06em; color: {_PALETTE['ink']};
     }}
     .ev-banner-torn {{
       position: absolute; left: 260px; bottom: 52px; width: 1400px; z-index: 50;
       padding: 18px 34px; background: {_PALETTE['sticker']};
-      clip-path: polygon(0.5% 6%, 99% 0%, 100% 92%, 98.5% 100%, 1% 96%, 0% 14%);
-      filter: drop-shadow(0 20px 42px rgba(15,10,6,0.45));
+      border: 2px solid rgba(34,29,24,0.30);
+      box-shadow: 0 20px 42px rgba(15,10,6,0.45);
       text-align: center; font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 44px; letter-spacing: 0.01em; color: {_PALETTE['ink']};
     }}
     .ev-hi-wrap {{ position: relative; display: inline-block; padding: 0 10px; }}
@@ -832,7 +865,7 @@ def compile_choreography_to_hyperframes(
         sid = f"vs{idx:02d}"
         bg_rel = ""
         if sc.background_asset:
-            bg_src = scenes_dir / sc.background_asset
+            bg_src = _resolve_scene_path(sc.background_asset, scenes_dir)
             if bg_src.exists():
                 bg_rel = _stage_asset(bg_src, staged_assets_dir / "scenes" / bg_src.name)
 
@@ -890,6 +923,7 @@ def compile_choreography_to_hyperframes(
     <audio id="vox-audio" src="mixed_audio.wav" data-start="0" data-duration="{duration_sec:.3f}" data-track-index="0" data-volume="1"></audio>
     <div id="desk-layer" style="position:absolute;inset:0;overflow:hidden;">
       {''.join(scene_wrappers)}
+      <div class="shared-vignette"></div>
       <div class="ed-grain-stepped" id="ed-grain-stepped"></div>
     </div>
   </div>
@@ -1261,6 +1295,7 @@ def render_vox_prototype(
     out_dir: Path,
     output_mp4: Path,
     quality: str = "standard",
+    ctx: Any = None,
 ) -> dict[str, Any]:
     """Render any Vox HyperFrames composition (TEMP/TMP & cache on D:) and mux mixed_audio.wav."""
     hf_tmp = default_hyperframes_tmp_dir()
@@ -1273,6 +1308,10 @@ def render_vox_prototype(
     env["TEMP"] = str(hf_tmp)
     env["TMP"] = str(hf_tmp)
     env["TMPDIR"] = str(hf_tmp)
+    msg = f"HyperFrames render env: TEMP={hf_tmp} TMP={hf_tmp} TMPDIR={hf_tmp} cache={hf_cache} workers={workers}"
+    logger.info(msg)
+    if ctx is not None and hasattr(ctx, "progress"):
+        ctx.progress(0.05, msg)
 
     hf_cmd = _hf_cmd_prefix()
     silent_mp4 = out_dir / "_silent_render.mp4"
@@ -1322,9 +1361,17 @@ def render_vox_prototype(
     else:
         shutil.move(str(silent_mp4), str(output_mp4))
 
+    for stale in hf_tmp.glob("hf-render-*"):
+        if stale.is_dir():
+            shutil.rmtree(stale, ignore_errors=True)
+        else:
+            stale.unlink(missing_ok=True)
+    silent_mp4.unlink(missing_ok=True)
+
     return {
         "output_mp4": str(output_mp4),
         "render_time_sec": round(time.perf_counter() - t0, 2),
         "quality": quality,
         "workers": workers,
+        "temp_dir": str(hf_tmp),
     }

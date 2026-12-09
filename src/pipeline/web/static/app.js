@@ -944,6 +944,7 @@ async function loadProjectDetail(slug) {
   renderAssemble(proj);
   renderShortBranch(proj);
   renderPublish(proj);
+  loadVoxStudio(slug);
 }
 
 function renderStepper(stages) {
@@ -2579,3 +2580,391 @@ loadBankFacets().catch(console.error);
 loadBank(1).catch(console.error);
 loadProjects().catch(console.error);
 resumeActiveJob().catch(console.error);
+
+// ---------------- Vox Studio ----------------
+let _voxPollTimer = null;
+let _voxLatestMissing = [];
+
+async function loadVoxStudio(slug = state.currentSlug) {
+  if (!slug) return;
+  try {
+    const data = await api(`/api/vox/${encodeURIComponent(slug)}/status`);
+    renderVoxStudio(data);
+  } catch (err) {
+    console.warn("Vox Studio status unavailable:", err);
+  }
+}
+
+function _voxPillClass(status) {
+  const s = String(status || "MISSING").toLowerCase();
+  if (s === "pass") return "pass";
+  if (s === "stale" || s === "running") return s;
+  if (s === "fail") return "fail";
+  return "missing";
+}
+
+function renderVoxStudio(data) {
+  const steps = data.steps || {};
+  const activeJob = data.active_job;
+  const isRunning = activeJob && (activeJob.status === "running" || activeJob.status === "queued");
+
+  const stepDefs = [
+    ["1. Narration", steps.narration?.status || "MISSING"],
+    ["2. Word Align", isRunning && activeJob.kind === "vox_word_align" ? "RUNNING" : (steps.word_align?.status || "MISSING")],
+    ["3. Choreograph", isRunning && activeJob.kind === "vox_choreograph" ? "RUNNING" : (steps.choreograph?.status || "MISSING")],
+    ["4. Assets & Cutouts", isRunning && activeJob.kind === "vox_prep_cutouts" ? "RUNNING" : (steps.assets?.status || "MISSING")],
+    ["5. Render Vox", isRunning && activeJob.kind === "vox_assemble" ? "RUNNING" : (steps.render?.status || "MISSING")],
+  ];
+
+  const stepper = document.getElementById("vox-stepper");
+  if (stepper) {
+    stepper.innerHTML = stepDefs
+      .map(([lbl, st]) => `<div class="vox-step-card"><span>${escapeHtml(lbl)}</span><span class="vox-pill ${_voxPillClass(st)}">${escapeHtml(st)}</span></div>`)
+      .join("");
+  }
+
+  // Enforce strict prerequisite button states
+  const btnWa = document.getElementById("btn-vox-word-align");
+  const btnCh = document.getElementById("btn-vox-choreograph");
+  const btnPc = document.getElementById("btn-vox-cutouts");
+  const btnRnd = document.getElementById("btn-vox-render");
+  const allowMissing = Boolean(document.getElementById("vox-allow-missing")?.checked);
+
+  if (btnWa) {
+    btnWa.disabled = !steps.narration?.ok || isRunning;
+    btnWa.title = steps.narration?.ok ? "Run faster-whisper word alignment" : "Requires 04_audio/narration.wav";
+  }
+  if (btnCh) {
+    btnCh.disabled = !steps.word_align?.ok || isRunning;
+    btnCh.title = steps.word_align?.ok ? "Generate choreography.json + asset_checklist.md" : "Requires fresh word_timestamps.json";
+  }
+  const uncutCount = (steps.assets?.uncut_raw_files || []).length;
+  if (btnPc) {
+    btnPc.disabled = isRunning;
+    btnPc.textContent = `4. Run Cutouts (${uncutCount} uncut)`;
+  }
+  if (btnRnd) {
+    const canRender = (data.ready_to_render || allowMissing) && steps.choreograph?.ok && !isRunning;
+    btnRnd.disabled = !canRender;
+    btnRnd.title = canRender ? "Render 16:9 Vox Master MP4" : "All pre-flight gates must pass (or enable Allow Missing)";
+  }
+
+  // Uncut badge & Missing-only asset list
+  const uncutBadge = document.getElementById("vox-uncut-badge");
+  if (uncutBadge) uncutBadge.textContent = `${uncutCount} uncut in props_raw`;
+
+  const missing = steps.assets?.missing || [];
+  _voxLatestMissing = missing;
+  const btnCopyAll = document.getElementById("btn-vox-copy-all-prompts");
+  if (btnCopyAll) btnCopyAll.disabled = missing.length === 0;
+  const missSummary = document.getElementById("vox-missing-summary");
+  if (missSummary) {
+    missSummary.textContent = missing.length === 0
+      ? "All required assets are ready on disk."
+      : `${missing.length} missing asset(s) needed for full render.`;
+  }
+
+  const missWrap = document.getElementById("vox-missing-list");
+  if (missWrap) {
+    if (missing.length === 0) {
+      missWrap.innerHTML = `<div class="muted-box">All ready &mdash; nothing to generate.</div>`;
+    } else {
+      const grouped = {};
+      for (const item of missing) {
+        (grouped[item.bucket] = grouped[item.bucket] || []).push(item);
+      }
+      missWrap.innerHTML = Object.entries(grouped)
+        .map(([bucket, items]) => `
+          <div class="vox-bucket-group">
+            <div class="vox-bucket-title">${escapeHtml(bucket)} (${escapeHtml(items[0].dest_dir)})</div>
+            ${items.map((it, idx) => `
+              <div class="vox-asset-card">
+                <div class="vox-asset-meta">
+                  <strong><code>${escapeHtml(it.filename)}</code></strong>
+                  <span class="pill ${it.needs_cutout ? "warn" : "ok"}" style="margin-left:0.4rem;">
+                    ${it.needs_cutout ? "Cutout (rembg)" : "Keep Uncut"}
+                  </span>
+                  <div class="vox-asset-prompt">${escapeHtml(it.prompt || "")}</div>
+                </div>
+                <div class="inline-controls">
+                  <button class="btn btn-secondary btn-sm vox-copy-prompt-btn" data-prompt="${escapeHtml(it.prompt || "")}" type="button">Copy Flow Prompt</button>
+                  <label class="btn btn-primary btn-sm" style="cursor:pointer; margin:0;">
+                    Upload File
+                    <input type="file" class="hidden vox-upload-input" data-bucket="${escapeHtml(it.bucket)}" data-target="${escapeHtml(it.filename)}" />
+                  </label>
+                </div>
+              </div>
+            `).join("")}
+          </div>
+        `).join("");
+
+      missWrap.querySelectorAll(".vox-copy-prompt-btn").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const text = btn.getAttribute("data-prompt") || "";
+          await navigator.clipboard.writeText(text);
+          showBanner("Copied Flow prompt to clipboard.", "ok");
+        });
+      });
+      missWrap.querySelectorAll(".vox-upload-input").forEach((inp) => {
+        inp.addEventListener("change", async (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          await uploadVoxAsset(inp.getAttribute("data-bucket"), inp.getAttribute("data-target"), file);
+        });
+      });
+    }
+  }
+
+  // Uncut gallery (props_raw) & Cutouts gallery (props_cut)
+  const uncutItems = steps.assets?.uncut_raw_items || [];
+  const uncutSec = document.getElementById("vox-uncut-section");
+  const uncutCnt = document.getElementById("vox-uncut-count");
+  const uncutGal = document.getElementById("vox-uncut-gallery");
+  if (uncutCnt) uncutCnt.textContent = String(uncutItems.length);
+  if (uncutSec && uncutGal) {
+    if (uncutItems.length > 0) {
+      uncutSec.classList.remove("hidden");
+      uncutGal.innerHTML = uncutItems.map((it) => `
+        <div class="vox-thumb-card">
+          <div class="vox-thumb-img-wrap"><img src="${escapeHtml(it.url)}" alt="${escapeHtml(it.filename)}" loading="lazy" /></div>
+          <div class="vox-thumb-name">${escapeHtml(it.filename)}</div>
+        </div>
+      `).join("");
+    } else {
+      uncutSec.classList.add("hidden");
+      uncutGal.innerHTML = "";
+    }
+  }
+
+  const cutItems = steps.assets?.cut_items || [];
+  const cutCnt = document.getElementById("vox-cut-count");
+  const cutGal = document.getElementById("vox-cut-gallery");
+  const cutDet = document.getElementById("vox-cut-details");
+  if (cutCnt) cutCnt.textContent = String(cutItems.length);
+  if (cutGal) {
+    cutGal.innerHTML = cutItems.map((it) => `
+      <div class="vox-thumb-card" data-cut-card="${escapeHtml(it.filename)}">
+        <div class="vox-thumb-img-wrap"><img src="${escapeHtml(it.url)}" alt="${escapeHtml(it.filename)}" loading="lazy" /></div>
+        <div class="vox-thumb-name">${escapeHtml(it.filename)}</div>
+        <div class="vox-thumb-actions">
+          <select class="vox-recut-mode" title="Cutout mode">
+            <option value="auto" selected>Auto</option>
+            <option value="border_only">Border-only</option>
+          </select>
+          <button class="btn btn-secondary btn-sm vox-recut-btn" data-filename="${escapeHtml(it.filename)}" type="button">Re-cut</button>
+        </div>
+      </div>
+    `).join("");
+
+    cutGal.querySelectorAll(".vox-recut-btn").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const card = btn.closest(".vox-thumb-card");
+        const mode = card?.querySelector(".vox-recut-mode")?.value || "auto";
+        const filename = btn.getAttribute("data-filename");
+        const imgEl = card?.querySelector("img");
+        if (!filename || !state.currentSlug) return;
+        btn.disabled = true;
+        const origLabel = btn.textContent;
+        btn.textContent = "Re-cutting...";
+        try {
+          const res = await api(`/api/vox/${encodeURIComponent(state.currentSlug)}/props/recut`, {
+            method: "POST",
+            body: JSON.stringify({ filename, mode }),
+          });
+          if (imgEl) {
+            const base = (imgEl.getAttribute("src") || "").split("?")[0];
+            imgEl.src = `${base}?t=${Date.now()}`;
+          }
+          const logBox = document.getElementById("vox-log-box");
+          if (logBox) {
+            logBox.classList.remove("hidden");
+            const line = `[Re-cut] ${res.filename}: ${res.method} (${res.elapsed_sec}s, ${res.width}x${res.height})`;
+            logBox.textContent = logBox.textContent ? `${logBox.textContent}\n${line}` : line;
+          }
+          showBanner(`Re-cut ${res.filename} via ${res.method} (${res.elapsed_sec}s)`, "ok");
+        } catch (err) {
+          showBanner(`Re-cut failed: ${err.message}`, "err");
+        } finally {
+          btn.disabled = false;
+          btn.textContent = origLabel;
+        }
+      });
+    });
+  }
+  if (cutDet && uncutItems.length === 0 && cutItems.length > 0) {
+    cutDet.open = true;
+  }
+
+  // Available [OK] list
+  const avail = steps.assets?.available || [];
+  const availCnt = document.getElementById("vox-avail-count");
+  const availList = document.getElementById("vox-available-list");
+  if (availCnt) availCnt.textContent = String(avail.length);
+  if (availList) {
+    availList.innerHTML = avail
+      .map((a) => `<span class="pill ok">[OK] ${escapeHtml(a.filename)}</span>`)
+      .join("");
+  }
+
+  // VoxConfig fields
+  const cfg = data.config || {};
+  const ovBadge = document.getElementById("vox-override-badge");
+  if (ovBadge) ovBadge.textContent = data.has_override ? "Episode Override Active" : "Brand Defaults";
+  const setVal = (id, val) => { const el = document.getElementById(id); if (el) el.value = val ?? ""; };
+  setVal("vc-bgm_base_db", cfg.audio?.bgm_base_db);
+  setVal("vc-sfx_boost", cfg.audio?.sfx_boost);
+  setVal("vc-sidechain_ratio", cfg.audio?.sidechain_ratio);
+  setVal("vc-shake_px", cfg.motion?.shake_px);
+  const chkShake = document.getElementById("vc-shake_climax_only");
+  if (chkShake) chkShake.checked = Boolean(cfg.motion?.shake_climax_only);
+  setVal("vc-boil_fps", cfg.motion?.boil_fps);
+  setVal("vc-drift_scale_max", cfg.motion?.drift_scale_max);
+  setVal("vc-crimson_overscan", cfg.visuals?.crimson_overscan);
+  setVal("vc-prop_viewport_height_pct", cfg.visuals?.prop_viewport_height_pct);
+  setVal("vc-max_static_hold_sec", cfg.strict_gates?.max_static_hold_sec);
+
+  // Pre-flight table
+  const pfWrap = document.getElementById("vox-preflight-table");
+  if (pfWrap) {
+    pfWrap.innerHTML = (data.preflight_checks || [])
+      .map((c) => `
+        <div class="vox-pf-row">
+          <span class="vox-pill ${c.ok ? "pass" : "fail"}">${c.ok ? "PASS" : "FAIL"}</span>
+          <strong>${escapeHtml(c.name)}</strong>
+          <span class="muted">${escapeHtml(c.detail)}</span>
+        </div>
+      `).join("");
+  }
+
+  // Live job logs
+  const logBox = document.getElementById("vox-log-box");
+  if (logBox && activeJob) {
+    const lines = (activeJob.logs && activeJob.logs.length) ? activeJob.logs : [`[${activeJob.progress || 0}%] ${activeJob.message || activeJob.status}`];
+    if (activeJob.error) lines.push(`ERROR: ${activeJob.error}`);
+    logBox.textContent = lines.join("\n");
+    logBox.classList.remove("hidden");
+  } else if (logBox) {
+    logBox.classList.add("hidden");
+  }
+
+  if (isRunning && !_voxPollTimer) {
+    _voxPollTimer = setInterval(() => loadVoxStudio(state.currentSlug), 1500);
+  } else if (!isRunning && _voxPollTimer) {
+    clearInterval(_voxPollTimer);
+    _voxPollTimer = null;
+  }
+
+  // Video preview
+  const vidWrap = document.getElementById("vox-video-wrap");
+  const vidEl = document.getElementById("vox-preview-video");
+  const vidMeta = document.getElementById("vox-video-meta");
+  if (vidWrap && vidEl && steps.render?.exists) {
+    vidWrap.classList.remove("hidden");
+    const mb = (steps.render.size_bytes / (1024 * 1024)).toFixed(1);
+    if (vidMeta) vidMeta.textContent = `${mb} MB`;
+    const nextSrc = `${steps.render.video_url}?t=${Math.round(steps.render.mtime || 0)}`;
+    if (!vidEl.getAttribute("src") || !vidEl.getAttribute("src").includes(String(Math.round(steps.render.mtime || 0)))) {
+      vidEl.src = nextSrc;
+    }
+  } else if (vidWrap) {
+    vidWrap.classList.add("hidden");
+  }
+}
+
+async function runVoxStep(step, body = {}) {
+  if (!state.currentSlug) return;
+  try {
+    const res = await api(`/api/vox/${encodeURIComponent(state.currentSlug)}/run/${step}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+    });
+    if (res.job) {
+      showBanner(`Started ${step}...`, "info", 5, true);
+      trackJob(res.job, () => loadVoxStudio(state.currentSlug));
+    }
+    await loadVoxStudio(state.currentSlug);
+  } catch (err) {
+    showBanner(`Vox ${step} blocked: ${err.message}`, "err");
+  }
+}
+
+async function uploadVoxAsset(bucket, targetFilename, file) {
+  if (!state.currentSlug) return;
+  const fd = new FormData();
+  fd.append("file", file);
+  fd.append("bucket", bucket);
+  fd.append("target_filename", targetFilename);
+  try {
+    const resp = await fetch(`/api/vox/${encodeURIComponent(state.currentSlug)}/upload-asset`, {
+      method: "POST",
+      body: fd,
+    });
+    const json = await resp.json();
+    if (!resp.ok) throw new Error(json.detail || "Upload failed");
+    showBanner(`Uploaded ${targetFilename} -> ${bucket}/`, "ok");
+    if (json.status) renderVoxStudio(json.status);
+  } catch (err) {
+    showBanner(`Upload failed: ${err.message}`, "err");
+  }
+}
+
+document.getElementById("subtab-vox")?.addEventListener("click", () => loadVoxStudio());
+document.getElementById("btn-vox-refresh")?.addEventListener("click", () => loadVoxStudio());
+document.getElementById("btn-vox-copy-all-prompts")?.addEventListener("click", async () => {
+  if (!_voxLatestMissing.length) return;
+  const lines = _voxLatestMissing.map(
+    (it) => `[${it.bucket}] ${it.filename} (${it.dest_dir}):\n${it.prompt || ""}`
+  );
+  await navigator.clipboard.writeText(lines.join("\n\n"));
+  showBanner(`Copied ${_voxLatestMissing.length} missing Flow prompt(s) to clipboard.`, "ok");
+});
+document.getElementById("btn-vox-word-align")?.addEventListener("click", () => runVoxStep("word-align"));
+document.getElementById("btn-vox-choreograph")?.addEventListener("click", () => runVoxStep("choreograph"));
+document.getElementById("btn-vox-cutouts")?.addEventListener("click", () => runVoxStep("prep-cutouts"));
+document.getElementById("vox-allow-missing")?.addEventListener("change", () => loadVoxStudio());
+document.getElementById("btn-vox-render")?.addEventListener("click", () => {
+  const quality = document.getElementById("vox-quality-select")?.value || "standard";
+  const allowMissing = Boolean(document.getElementById("vox-allow-missing")?.checked);
+  runVoxStep("assemble", { quality, allow_missing: allowMissing });
+});
+
+document.getElementById("btn-vox-save-cfg")?.addEventListener("click", async () => {
+  if (!state.currentSlug) return;
+  const payload = {
+    audio: {
+      bgm_base_db: Number(document.getElementById("vc-bgm_base_db")?.value),
+      sfx_boost: Number(document.getElementById("vc-sfx_boost")?.value),
+      sidechain_ratio: Number(document.getElementById("vc-sidechain_ratio")?.value),
+    },
+    motion: {
+      shake_px: Number(document.getElementById("vc-shake_px")?.value),
+      shake_climax_only: Boolean(document.getElementById("vc-shake_climax_only")?.checked),
+      boil_fps: Number(document.getElementById("vc-boil_fps")?.value),
+      drift_scale_max: Number(document.getElementById("vc-drift_scale_max")?.value),
+    },
+    visuals: {
+      crimson_overscan: Number(document.getElementById("vc-crimson_overscan")?.value),
+      prop_viewport_height_pct: Number(document.getElementById("vc-prop_viewport_height_pct")?.value),
+    },
+    strict_gates: {
+      max_static_hold_sec: Number(document.getElementById("vc-max_static_hold_sec")?.value),
+    },
+  };
+  try {
+    await api(`/api/vox/${encodeURIComponent(state.currentSlug)}/config`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload),
+    });
+    showBanner("Saved episode VoxConfig override.", "ok");
+    await loadVoxStudio();
+  } catch (err) {
+    showBanner(`Invalid config: ${err.message}`, "err");
+  }
+});
+
+document.getElementById("btn-vox-reset-cfg")?.addEventListener("click", async () => {
+  if (!state.currentSlug) return;
+  await api(`/api/vox/${encodeURIComponent(state.currentSlug)}/config`, { method: "DELETE" });
+  showBanner("Reset VoxConfig to brand defaults.", "ok");
+  await loadVoxStudio();
+});

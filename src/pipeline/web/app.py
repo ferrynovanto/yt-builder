@@ -6,7 +6,9 @@ import asyncio
 from contextlib import asynccontextmanager
 import hashlib
 import json
+import os
 import re
+import shutil
 import sys
 from pathlib import Path
 from typing import Any, Literal
@@ -35,6 +37,10 @@ from ..bank import (
 from ..config import (
     BRAND_DIR,
     PROJECTS_DIR,
+    SHARED_HERO_DIR,
+    SHARED_PROPS_CUT_DIR,
+    SHARED_PROPS_RAW_DIR,
+    SHARED_SCENES_DIR,
     default_tiktok_handle,
     get_api_key,
     get_gemini_web_url,
@@ -1488,3 +1494,454 @@ def api_job_cancel(job_id: str) -> dict[str, Any]:
     if not job:
         raise HTTPException(status_code=404, detail="Job not found.")
     return {"job": job}
+
+
+# ---------------- Vox Studio ----------------
+
+
+def _ensure_d_drive_env() -> None:
+    """Lock all temp, cache, and model environment paths to D:."""
+    os.environ.setdefault("TEMP", r"D:\hyperframes-tmp")
+    os.environ.setdefault("TMP", r"D:\hyperframes-tmp")
+    os.environ.setdefault("TMPDIR", r"D:\hyperframes-tmp")
+    os.environ.setdefault("HYPERFRAMES_CACHE_DIR", r"D:\hyperframes-cache")
+    os.environ.setdefault("HYPERFRAMES_TMP_DIR", r"D:\hyperframes-tmp")
+    os.environ.setdefault("HF_HOME", r"D:\hf-cache")
+    os.environ.setdefault("U2NET_HOME", r"D:\hf-cache\u2net")
+
+
+class VoxRunRequest(BaseModel):
+    quality: Literal["draft", "standard", "high"] = "standard"
+    allow_missing: bool = False
+    force: bool = False
+
+
+class VoxRecutRequest(BaseModel):
+    filename: str
+    mode: Literal["auto", "isnet", "border_only"] = "auto"
+
+
+def _build_vox_status(slug: str) -> dict[str, Any]:
+    from ..assemble import run_vox_preflight
+    from ..choreography import (
+        ChoreographyPlan,
+        evaluate_plan_assets,
+        lint_choreography,
+        load_vox_config,
+        scan_available_assets,
+    )
+
+    _validate_slug(slug)
+    pdir = project_dir(slug)
+    if not pdir.exists():
+        raise HTTPException(status_code=404, detail=f"Project '{slug}' not found.")
+
+    cfg = load_vox_config(slug)
+    inventory = scan_available_assets(pdir)
+    narr = pdir / "04_audio" / "narration.wav"
+    ts_path = pdir / "word_timestamps.json"
+    choreo_path = pdir / "05_visuals" / "choreography.json"
+    mp4_path = pdir / "06_render" / "final_16x9.mp4"
+
+    narr_ok = narr.exists()
+    ts_exists = ts_path.exists()
+    ts_fresh = ts_exists and (not narr_ok or ts_path.stat().st_mtime >= narr.stat().st_mtime)
+    ts_meta: dict[str, Any] = {"word_count": 0, "duration": 0.0}
+    if ts_exists:
+        try:
+            ts_data = json.loads(ts_path.read_text(encoding="utf-8"))
+            ts_meta = {
+                "word_count": len(ts_data.get("words") or []),
+                "duration": float(ts_data.get("duration") or 0.0),
+            }
+        except Exception:
+            ts_fresh = False
+
+    plan: ChoreographyPlan | None = None
+    lint_errors: list[str] = []
+    if choreo_path.exists():
+        try:
+            plan = ChoreographyPlan.model_validate_json(choreo_path.read_text(encoding="utf-8"))
+            lint_errors = lint_choreography(plan, cfg, inventory)
+        except Exception as exc:
+            lint_errors = [f"Invalid choreography.json: {exc}"]
+
+    choreo_ok = plan is not None and len(lint_errors) == 0
+
+    available_items: list[dict[str, Any]] = []
+    missing_items: list[dict[str, Any]] = []
+    uncut_raw = list(inventory["uncut_raw"])
+    if plan is not None:
+        eval_res = evaluate_plan_assets(plan, pdir, inventory)
+        available_items = eval_res["available"]
+        missing_items = eval_res["missing"]
+        uncut_raw = eval_res["uncut_raw_files"]
+
+    uncut_raw_items: list[dict[str, Any]] = []
+    for raw_name in uncut_raw:
+        raw_p = SHARED_PROPS_RAW_DIR / raw_name
+        if not raw_p.exists():
+            raw_p = pdir / "05_visuals" / "props_raw" / raw_name
+        mtime = raw_p.stat().st_mtime if raw_p.exists() else 0.0
+        uncut_raw_items.append({
+            "filename": raw_name,
+            "url": f"/api/vox/shared-asset/props_raw/{raw_name}?t={int(mtime)}",
+        })
+
+    cut_items: list[dict[str, Any]] = []
+    for cut_name in inventory["props_cut"]:
+        cut_p = SHARED_PROPS_CUT_DIR / cut_name
+        if not cut_p.exists():
+            cut_p = pdir / "05_visuals" / "props_cut" / cut_name
+        mtime = cut_p.stat().st_mtime if cut_p.exists() else 0.0
+        cut_items.append({
+            "filename": cut_name,
+            "url": f"/api/vox/shared-asset/props_cut/{cut_name}?t={int(mtime)}",
+        })
+
+    assets_ok = (plan is not None) and (len(missing_items) == 0) and (len(uncut_raw) == 0)
+
+    pre = run_vox_preflight(slug, allow_missing=False)
+    ready_to_render = bool(pre["ok"])
+
+    mp4_exists = mp4_path.exists()
+    mp4_stat = mp4_path.stat() if mp4_exists else None
+    mp4_fresh = False
+    if mp4_exists and mp4_stat is not None:
+        mp4_mtime = mp4_stat.st_mtime
+        choreo_mtime = choreo_path.stat().st_mtime if choreo_path.exists() else float("inf")
+        narr_mtime = narr.stat().st_mtime if narr_ok else float("inf")
+        mp4_fresh = ready_to_render and (mp4_mtime >= choreo_mtime) and (mp4_mtime >= narr_mtime)
+
+    render_status = "PASS" if mp4_fresh else ("STALE" if mp4_exists else "PENDING")
+
+    recent = [
+        j for j in job_manager.list_recent(limit=25)
+        if j.get("slug") == slug and str(j.get("kind", "")).startswith("vox_")
+    ]
+    active_job = next((j for j in recent if j.get("status") in {"queued", "running"}), recent[0] if recent else None)
+
+    return {
+        "slug": slug,
+        "steps": {
+            "narration": {"ok": narr_ok, "status": "PASS" if narr_ok else "MISSING"},
+            "word_align": {
+                "ok": ts_fresh,
+                "status": "PASS" if ts_fresh else ("STALE" if ts_exists else "MISSING"),
+                **ts_meta,
+            },
+            "choreograph": {
+                "ok": choreo_ok,
+                "status": "PASS" if choreo_ok else ("FAIL" if choreo_path.exists() else "MISSING"),
+                "scene_count": len(plan.scenes) if plan else 0,
+                "lint_errors": lint_errors,
+            },
+            "assets": {
+                "ok": assets_ok,
+                "status": "PASS" if assets_ok else "MISSING",
+                "available": available_items,
+                "missing": missing_items,
+                "uncut_raw_files": uncut_raw,
+                "uncut_raw_items": uncut_raw_items,
+                "cut_items": cut_items,
+            },
+            "render": {
+                "ok": mp4_fresh,
+                "status": render_status,
+                "size_bytes": mp4_stat.st_size if mp4_stat else 0,
+                "mtime": mp4_stat.st_mtime if mp4_stat else 0.0,
+                "video_url": f"/api/vox/{slug}/video" if mp4_exists else None,
+            },
+        },
+        "preflight_checks": [{"name": n, "ok": ok, "detail": d} for n, ok, d in pre["checks"]],
+        "ready_to_render": ready_to_render,
+        "config": cfg.model_dump(),
+        "has_override": (pdir / "vox_override.yaml").exists(),
+        "active_job": active_job,
+    }
+
+
+@app.get("/api/vox/{slug}/status")
+def api_vox_status(slug: str) -> dict[str, Any]:
+    return _build_vox_status(slug)
+
+
+@app.post("/api/vox/{slug}/run/{step}")
+def api_vox_run_step(slug: str, step: str, req: VoxRunRequest | None = None) -> dict[str, Any]:
+    from ..assemble import run_vox_preflight
+    from ..choreography import generate_choreography
+    from ..prep_cutouts import process_directory
+    from ..word_align import align_audio
+
+    _validate_slug(slug)
+    _ensure_d_drive_env()
+    pdir = project_dir(slug)
+    if not pdir.exists():
+        raise HTTPException(status_code=404, detail=f"Project '{slug}' not found.")
+
+    payload = req or VoxRunRequest()
+    if step not in {"word-align", "choreograph", "prep-cutouts", "assemble"}:
+        raise HTTPException(status_code=400, detail=f"Unknown Vox step: {step}")
+
+    narr = pdir / "04_audio" / "narration.wav"
+    ts_path = pdir / "word_timestamps.json"
+    if step == "word-align":
+        if not narr.exists():
+            raise HTTPException(status_code=400, detail="Missing 04_audio/narration.wav. Run TTS first.")
+
+        def _run_wa(ctx: RunContext) -> dict[str, Any]:
+            ctx.progress(10, "Running faster-whisper word alignment...")
+            res = align_audio(narr, ts_path)
+            return {"duration": res["duration"], "words": len(res["words"])}
+
+        return {"job": job_manager.submit("vox_word_align", slug, _run_wa)}
+
+    if step == "choreograph":
+        script_exists = (pdir / "03_factcheck" / "verified_script.json").exists() or (pdir / "02_script" / "script.json").exists()
+        if not script_exists or not ts_path.exists():
+            raise HTTPException(status_code=400, detail="Requires script.json and fresh word_timestamps.json.")
+
+        def _run_ch(ctx: RunContext) -> dict[str, Any]:
+            return generate_choreography(slug, ctx=ctx)
+
+        return {"job": job_manager.submit("vox_choreograph", slug, _run_ch)}
+
+    if step == "prep-cutouts":
+        SHARED_PROPS_RAW_DIR.mkdir(parents=True, exist_ok=True)
+        SHARED_PROPS_CUT_DIR.mkdir(parents=True, exist_ok=True)
+
+        def _run_pc(ctx: RunContext) -> dict[str, Any]:
+            ctx.progress(15, "Removing backgrounds with rembg (shared brand/assets/props_raw -> props_cut)...")
+            outs = process_directory(SHARED_PROPS_RAW_DIR, SHARED_PROPS_CUT_DIR, force=payload.force)
+            return {"processed": len(outs)}
+
+        return {"job": job_manager.submit("vox_prep_cutouts", slug, _run_pc)}
+
+    pre = run_vox_preflight(slug, allow_missing=payload.allow_missing)
+    if not pre["ok"]:
+        failing = [f"{n}: {d}" for n, ok, d in pre["checks"] if not ok]
+        raise HTTPException(status_code=400, detail="Pre-flight gate failed: " + "; ".join(failing))
+
+    def _run_asm(ctx: RunContext) -> dict[str, Any]:
+        return assemble_project(
+            slug,
+            engine="vox",
+            quality=payload.quality,
+            allow_missing=payload.allow_missing,
+            ctx=ctx,
+        )
+
+    return {"job": job_manager.submit("vox_assemble", slug, _run_asm)}
+
+
+@app.post("/api/vox/{slug}/props/recut")
+def api_vox_recut_prop(slug: str, req: VoxRecutRequest) -> dict[str, Any]:
+    from ..prep_cutouts import cut_single_prop
+
+    _validate_slug(slug)
+    _ensure_d_drive_env()
+    clean = (req.filename or "").strip()
+    if not clean or ".." in clean or "/" in clean or "\\" in clean or Path(clean).name != clean:
+        raise HTTPException(status_code=400, detail="Invalid filename (path traversal blocked).")
+
+    stem = Path(clean).stem
+    src_path: Path | None = None
+    for ext in (".png", ".jpg", ".jpeg", ".webp"):
+        cand = SHARED_PROPS_RAW_DIR / f"{stem}{ext}"
+        if cand.exists() and cand.is_file():
+            src_path = cand
+            break
+    if src_path is None:
+        raise HTTPException(status_code=404, detail=f"Raw prop not found in brand/assets/props_raw/ for stem '{stem}'.")
+
+    dst_path = SHARED_PROPS_CUT_DIR / f"{stem}.png"
+    res = cut_single_prop(src_path, dst_path, force=True, mode=req.mode)
+    return {
+        "ok": True,
+        "filename": dst_path.name,
+        "method": res["method"],
+        "elapsed_sec": res["elapsed_sec"],
+        "width": res["width"],
+        "height": res["height"],
+    }
+
+
+@app.post("/api/vox/{slug}/upload-asset")
+async def api_vox_upload_asset(
+    slug: str,
+    file: UploadFile = File(...),
+    bucket: str = Form(...),
+    target_filename: str = Form(...),
+) -> dict[str, Any]:
+    _validate_slug(slug)
+    pdir = project_dir(slug)
+    if not pdir.exists():
+        raise HTTPException(status_code=404, detail=f"Project '{slug}' not found.")
+
+    clean_name = (target_filename or "").strip()
+    if (
+        not clean_name
+        or ".." in clean_name
+        or "/" in clean_name
+        or "\\" in clean_name
+        or clean_name.startswith(".")
+        or Path(clean_name).name != clean_name
+    ):
+        raise HTTPException(status_code=400, detail="Invalid target_filename (path traversal blocked).")
+
+    bucket_roots = {
+        "props_raw": SHARED_PROPS_RAW_DIR.resolve(),
+        "props_cut": SHARED_PROPS_CUT_DIR.resolve(),
+        "scenes": SHARED_SCENES_DIR.resolve(),
+        "hero": SHARED_HERO_DIR.resolve(),
+        "brand_sfx": (BRAND_DIR / "sfx").resolve(),
+        "brand_audio": (BRAND_DIR / "audio").resolve(),
+    }
+    if bucket not in bucket_roots:
+        raise HTTPException(status_code=400, detail=f"Invalid bucket: {bucket}")
+
+    root = bucket_roots[bucket]
+    root.mkdir(parents=True, exist_ok=True)
+    dest = (root / clean_name).resolve()
+    if not dest.is_relative_to(root):
+        raise HTTPException(status_code=403, detail="Access denied.")
+
+    content = await file.read()
+    if not content:
+        raise HTTPException(status_code=400, detail="Uploaded file is empty.")
+    dest.write_bytes(content)
+
+    return {"ok": True, "saved_path": str(dest), "status": _build_vox_status(slug)}
+
+
+@app.post("/api/vox/{slug}/config")
+def api_vox_save_config(slug: str, overrides: dict[str, Any]) -> dict[str, Any]:
+    from ..choreography import VoxConfig, _deep_merge
+
+    _validate_slug(slug)
+    pdir = project_dir(slug)
+    if not pdir.exists():
+        raise HTTPException(status_code=404, detail=f"Project '{slug}' not found.")
+
+    base_path = BRAND_DIR / "vox_config.yaml"
+    base_data = yaml.safe_load(base_path.read_text(encoding="utf-8")) or {} if base_path.exists() else {}
+    merged = _deep_merge(base_data, overrides or {})
+    try:
+        validated = VoxConfig.model_validate(merged)
+    except Exception as exc:
+        raise HTTPException(status_code=400, detail=f"Invalid VoxConfig override: {exc}") from exc
+
+    ov_path = pdir / "vox_override.yaml"
+    ov_path.write_text(yaml.safe_dump(overrides or {}, sort_keys=False), encoding="utf-8")
+    return {"ok": True, "config": validated.model_dump(), "has_override": True}
+
+
+@app.delete("/api/vox/{slug}/config")
+def api_vox_reset_config(slug: str) -> dict[str, Any]:
+    from ..choreography import load_vox_config
+
+    _validate_slug(slug)
+    pdir = project_dir(slug)
+    if not pdir.exists():
+        raise HTTPException(status_code=404, detail=f"Project '{slug}' not found.")
+
+    ov_path = pdir / "vox_override.yaml"
+    ov_path.unlink(missing_ok=True)
+    return {"ok": True, "config": load_vox_config(slug).model_dump(), "has_override": False}
+
+
+@app.get("/api/vox/{slug}/video")
+def api_vox_video(slug: str) -> FileResponse:
+    _validate_slug(slug)
+    mp4 = (project_dir(slug) / "06_render" / "final_16x9.mp4").resolve()
+    if not mp4.is_file():
+        raise HTTPException(status_code=404, detail="Rendered Vox MP4 not found.")
+    return FileResponse(path=mp4, media_type="video/mp4")
+
+
+@app.get("/api/vox/shared-asset/{bucket}/{filename}")
+def api_vox_shared_asset(bucket: str, filename: str) -> FileResponse:
+    clean = (filename or "").strip()
+    if not clean or ".." in clean or "/" in clean or "\\" in clean or Path(clean).name != clean:
+        raise HTTPException(status_code=403, detail="Invalid filename.")
+    bucket_map = {
+        "props_raw": SHARED_PROPS_RAW_DIR.resolve(),
+        "props_cut": SHARED_PROPS_CUT_DIR.resolve(),
+        "scenes": SHARED_SCENES_DIR.resolve(),
+        "hero": SHARED_HERO_DIR.resolve(),
+    }
+    if bucket not in bucket_map:
+        raise HTTPException(status_code=400, detail=f"Invalid bucket: {bucket}")
+    root = bucket_map[bucket]
+    target = (root / clean).resolve()
+    if not target.is_relative_to(root) or not target.is_file():
+        raise HTTPException(status_code=404, detail="Shared asset not found.")
+    return FileResponse(path=target, headers={"Cache-Control": "no-store"})
+
+
+import ctypes
+import time
+
+
+class _MOUSEINPUT(ctypes.Structure):
+    _fields_ = [
+        ("dx", ctypes.c_long),
+        ("dy", ctypes.c_long),
+        ("mouseData", ctypes.c_ulong),
+        ("dwFlags", ctypes.c_ulong),
+        ("time", ctypes.c_ulong),
+        ("dwExtraInfo", ctypes.c_size_t),
+    ]
+
+
+class _KEYBDINPUT(ctypes.Structure):
+    _fields_ = [
+        ("wVk", ctypes.c_ushort),
+        ("wScan", ctypes.c_ushort),
+        ("dwFlags", ctypes.c_ulong),
+        ("time", ctypes.c_ulong),
+        ("dwExtraInfo", ctypes.c_size_t),
+    ]
+
+
+class _HARDWAREINPUT(ctypes.Structure):
+    _fields_ = [
+        ("uMsg", ctypes.c_ulong),
+        ("wParamL", ctypes.c_ushort),
+        ("wParamH", ctypes.c_ushort),
+    ]
+
+
+class _INPUT_UNION(ctypes.Union):
+    _fields_ = [
+        ("mi", _MOUSEINPUT),
+        ("ki", _KEYBDINPUT),
+        ("hi", _HARDWAREINPUT),
+    ]
+
+
+class _INPUT(ctypes.Structure):
+    _fields_ = [
+        ("type", ctypes.c_ulong),
+        ("union", _INPUT_UNION),
+    ]
+
+
+@app.post("/api/vox/send-enter")
+def vox_send_enter() -> dict[str, Any]:
+    INPUT_KEYBOARD = 1
+    VK_RETURN = 0x0D
+    SCAN_RETURN = 0x1C
+    KEYEVENTF_KEYUP = 0x0002
+
+    down = _INPUT(type=INPUT_KEYBOARD)
+    down.union.ki = _KEYBDINPUT(wVk=VK_RETURN, wScan=SCAN_RETURN, dwFlags=0, time=0, dwExtraInfo=0)
+
+    up = _INPUT(type=INPUT_KEYBOARD)
+    up.union.ki = _KEYBDINPUT(wVk=VK_RETURN, wScan=SCAN_RETURN, dwFlags=KEYEVENTF_KEYUP, time=0, dwExtraInfo=0)
+
+    user32 = ctypes.windll.user32
+    s1 = user32.SendInput(1, ctypes.byref(down), ctypes.sizeof(_INPUT))
+    time.sleep(0.04)
+    s2 = user32.SendInput(1, ctypes.byref(up), ctypes.sizeof(_INPUT))
+    return {"ok": bool(s1 and s2), "sent": int(s1 + s2)}

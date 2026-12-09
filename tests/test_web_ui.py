@@ -507,3 +507,162 @@ def test_gemini_web_settings_endpoints(monkeypatch, tmp_path):
 
 
 
+
+
+def test_vox_studio_status_upload_config_and_gates(monkeypatch, tmp_path: Path):
+    import json
+    from pipeline import assemble as asm_mod
+    from pipeline import choreography as ch_mod
+    from pipeline.web import app as web_app
+
+    proj_root = tmp_path / "projects"
+    slug = "_pytest_vox_ui"
+    pdir = proj_root / slug
+    (pdir / "04_audio").mkdir(parents=True)
+    (pdir / "05_visuals" / "props_cut").mkdir(parents=True)
+    (pdir / "05_visuals" / "scenes").mkdir(parents=True)
+
+    (pdir / "04_audio" / "narration.wav").write_bytes(b"RIFF")
+    (pdir / "word_timestamps.json").write_text(
+        json.dumps({"duration": 4.0, "words": [{"word": "Hello", "start": 0.0, "end": 0.5}]}),
+        encoding="utf-8",
+    )
+    (pdir / "05_visuals" / "props_cut" / "prop_ready.png").write_bytes(b"PNG")
+    (pdir / "05_visuals" / "choreography.json").write_text(
+        json.dumps({
+            "working_title": "Vox UI Test",
+            "total_duration_sec": 4.0,
+            "scenes": [
+                {
+                    "scene_id": "S01",
+                    "template": "rapid_evidence_stack",
+                    "start_sec": 0.0,
+                    "end_sec": 4.0,
+                    "color_world": "editorial_crimson",
+                    "props": ["prop_ready.png", "prop_needed.png"],
+                    "prop_labels": ["READY", "NEEDED"],
+                }
+            ],
+            "prop_prompts": [
+                {
+                    "filename": "prop_needed.png",
+                    "subject_prompt": (
+                        "Antique brass pocket compass with weathered patina and aged glass face, "
+                        "top-down studio angle, isolated centered on pure solid #FFFFFF white background, "
+                        "flat even studio lighting, zero cast shadow, no text, no watermark."
+                    ),
+                }
+            ],
+        }),
+        encoding="utf-8",
+    )
+
+    monkeypatch.setattr(web_app, "project_dir", lambda s: proj_root / s)
+    monkeypatch.setattr(asm_mod, "project_dir", lambda s: proj_root / s)
+    monkeypatch.setattr(ch_mod, "project_dir", lambda s: proj_root / s)
+
+    shared_raw = tmp_path / "brand" / "assets" / "props_raw"
+    shared_cut = tmp_path / "brand" / "assets" / "props_cut"
+    shared_scenes = tmp_path / "brand" / "assets" / "scenes"
+    shared_hero = tmp_path / "brand" / "assets" / "hero"
+    for d in (shared_raw, shared_cut, shared_scenes, shared_hero):
+        d.mkdir(parents=True, exist_ok=True)
+    for mod in (web_app, ch_mod):
+        monkeypatch.setattr(mod, "SHARED_PROPS_RAW_DIR", shared_raw, raising=False)
+        monkeypatch.setattr(mod, "SHARED_PROPS_CUT_DIR", shared_cut, raising=False)
+        monkeypatch.setattr(mod, "SHARED_SCENES_DIR", shared_scenes, raising=False)
+        monkeypatch.setattr(mod, "SHARED_HERO_DIR", shared_hero, raising=False)
+
+    # 1. GET /api/vox/<slug>/status (render PENDING when absent, STALE when older/missing assets)
+    st = client.get(f"/api/vox/{slug}/status")
+    assert st.status_code == 200
+    body = st.json()
+    assert body["steps"]["narration"]["status"] == "PASS"
+    assert body["steps"]["word_align"]["status"] == "PASS"
+    assert body["steps"]["choreograph"]["status"] == "PASS"
+    assert body["steps"]["assets"]["status"] == "MISSING"
+    assert body["steps"]["render"]["status"] == "PENDING"
+
+    (pdir / "06_render").mkdir(parents=True, exist_ok=True)
+    old_mp4 = pdir / "06_render" / "final_16x9.mp4"
+    old_mp4.write_bytes(b"MP4")
+    import os
+    os.utime(old_mp4, (1000, 1000))
+    st_stale = client.get(f"/api/vox/{slug}/status").json()
+    assert st_stale["steps"]["render"]["status"] == "STALE"
+    assert st_stale["steps"]["render"]["ok"] is False
+    assert any(a["filename"] == "prop_ready.png" for a in body["steps"]["assets"]["available"])
+    assert any(m["filename"] == "prop_needed.png" and m["bucket"] == "props_raw" for m in body["steps"]["assets"]["missing"])
+    assert body["ready_to_render"] is False
+    assert body["config"]["audio"]["bgm_base_db"] == -15.0
+
+    # 2. Server-side pre-flight gate blocks assemble when missing assets exist
+    blocked = client.post(f"/api/vox/{slug}/run/assemble", json={"quality": "draft", "allow_missing": False})
+    assert blocked.status_code == 400
+    assert "Pre-flight gate failed" in blocked.json()["detail"]
+
+    # 3. POST /api/vox/<slug>/upload-asset auto-renames into props_raw & blocks path traversal
+    bad_up = client.post(
+        f"/api/vox/{slug}/upload-asset",
+        data={"bucket": "props_raw", "target_filename": "../evil.png"},
+        files={"file": ("flow.png", b"FAKEPNG", "image/png")},
+    )
+    assert bad_up.status_code == 400
+
+    ok_up = client.post(
+        f"/api/vox/{slug}/upload-asset",
+        data={"bucket": "props_raw", "target_filename": "prop_needed.png"},
+        files={"file": ("flow_download_123.png", b"FAKEPNG", "image/png")},
+    )
+    assert ok_up.status_code == 200
+    assert (shared_raw / "prop_needed.png").read_bytes() == b"FAKEPNG"
+    assert "prop_needed.png" in ok_up.json()["status"]["steps"]["assets"]["uncut_raw_files"]
+    uncut_items = ok_up.json()["status"]["steps"]["assets"]["uncut_raw_items"]
+    assert any(it["filename"] == "prop_needed.png" and "/api/vox/shared-asset/props_raw/prop_needed.png" in it["url"] for it in uncut_items)
+
+    raw_fetch = client.get("/api/vox/shared-asset/props_raw/prop_needed.png")
+    assert raw_fetch.status_code == 200
+    assert raw_fetch.content == b"FAKEPNG"
+
+    # 3b. POST /api/vox/<slug>/props/recut
+    bad_recut = client.post(f"/api/vox/{slug}/props/recut", json={"filename": "../evil.png"})
+    assert bad_recut.status_code == 400
+    miss_recut = client.post(f"/api/vox/{slug}/props/recut", json={"filename": "prop_missing.png"})
+    assert miss_recut.status_code == 404
+
+    from PIL import Image
+    import io
+    buf = io.BytesIO()
+    Image.new("RGB", (40, 40), (200, 180, 140)).save(buf, format="PNG")
+    (shared_raw / "prop_needed.png").write_bytes(buf.getvalue())
+    ok_recut = client.post(
+        f"/api/vox/{slug}/props/recut",
+        json={"filename": "prop_needed.png", "mode": "border_only"},
+    )
+    assert ok_recut.status_code == 200
+    assert ok_recut.json()["method"] == "border_only"
+    assert (shared_cut / "prop_needed.png").exists()
+
+    ok_scene = client.post(
+        f"/api/vox/{slug}/upload-asset",
+        data={"bucket": "scenes", "target_filename": "bg_test.jpg"},
+        files={"file": ("scene.jpg", b"FAKEJPG", "image/jpeg")},
+    )
+    assert ok_scene.status_code == 200
+    assert (shared_scenes / "bg_test.jpg").read_bytes() == b"FAKEJPG"
+
+    # 4. POST & DELETE /api/vox/<slug>/config
+    bad_cfg = client.post(f"/api/vox/{slug}/config", json={"audio": {"bgm_base_db": "not-a-float"}})
+    assert bad_cfg.status_code == 400
+
+    ok_cfg = client.post(f"/api/vox/{slug}/config", json={"audio": {"bgm_base_db": -19.5}})
+    assert ok_cfg.status_code == 200
+    assert ok_cfg.json()["has_override"] is True
+    assert ok_cfg.json()["config"]["audio"]["bgm_base_db"] == -19.5
+    assert (pdir / "vox_override.yaml").exists()
+
+    rst_cfg = client.delete(f"/api/vox/{slug}/config")
+    assert rst_cfg.status_code == 200
+    assert rst_cfg.json()["has_override"] is False
+    assert rst_cfg.json()["config"]["audio"]["bgm_base_db"] == -15.0
+    assert not (pdir / "vox_override.yaml").exists()

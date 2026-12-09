@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Vox Flow Sync",
+  "version": "2.0.0",
+  "description": "Side Panel queue for Vox Studio prompts -> Google Flow -> brand/assets/.",
+  "permissions": ["sidePanel", "scripting", "activeTab", "storage"],
+  "host_permissions": [
+    "https://flow.google.com/*",
+    "https://*.flow.google.com/*",
+    "https://flow.google/*",
+    "https://labs.google/*",
+    "https://labs.google.com/*",
+    "https://*.googleusercontent.com/*",
+    "https://storage.googleapis.com/*",
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*"
+  ],
+  "action": {
+    "default_title": "Open Vox Flow Sync"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

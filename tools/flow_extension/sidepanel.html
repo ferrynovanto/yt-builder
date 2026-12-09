@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Vox Flow Sync</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 12px;
+      background: #1a1816;
+      color: #f4ece0;
+      font: 12px/1.4 system-ui, sans-serif;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      height: 100vh;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #3c352e;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .sub {
+      color: #a99f93;
+      font-size: 11px;
+      font-weight: 400;
+    }
+    .row {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    input[type="text"],
+    input[type="number"],
+    textarea,
+    select {
+      width: 100%;
+      background: #11100e;
+      color: #f4ece0;
+      border: 1px solid #3c352e;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font: 12px/1.35 ui-monospace, Consolas, monospace;
+    }
+    textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+    button {
+      background: #2f2a25;
+      color: #f4ece0;
+      border: 1px solid #4a423a;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font: 600 11px/1 system-ui, sans-serif;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    button:hover { background: #3d362f; }
+    .btn-primary { background: #c4684a; border-color: #c4684a; color: #fff; }
+    .btn-primary:hover { background: #d47758; }
+    .btn-danger { background: #7c2f1e; border-color: #7c2f1e; color: #fff; }
+    .queue {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-height: 120px;
+    }
+    .item {
+      background: #221f1c;
+      border: 1px solid #35302a;
+      border-radius: 8px;
+      padding: 7px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .name {
+      font-weight: 700;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 11px;
+      word-break: break-all;
+    }
+    .badge {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #35302a;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .badge.synced { background: #2d5a3c; color: #d6f5e0; }
+    .badge.sent { background: #355070; color: #dbe9ff; }
+    .badge.running { background: #8a5a18; color: #fff1d6; }
+    .badge.error { background: #7c2f1e; color: #ffd9d2; }
+    .preview {
+      color: #bfb5a8;
+      font-size: 11px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .log {
+      background: #11100e;
+      border: 1px solid #302b25;
+      border-radius: 6px;
+      padding: 6px 8px;
+      font: 11px/1.35 ui-monospace, Consolas, monospace;
+      color: #d4a23c;
+      height: 100px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    .banner {
+      background: #d4a23c;
+      color: #1a1816;
+      padding: 6px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-align: center;
+      display: none;
+    }
+    .banner.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span>Vox Flow Sync v2.0</span>
+    <span class="sub">Side Panel · No DOM injection</span>
+  </div>
+
+  <input type="text" id="vfs-api" value="http://127.0.0.1:8765" placeholder="Vox Studio URL" />
+  <input type="text" id="vfs-slug" value="if-you-get-married-you-will-regret-it-if-you-do-no" placeholder="Project slug" />
+
+  <textarea id="vfs-raw" placeholder="Paste Vox Studio prompt list ([props_raw] prop_...):"></textarea>
+
+  <div class="row">
+    <button class="btn-primary" id="vfs-parse" type="button">Parse List</button>
+    <select id="vfs-filter">
+      <option value="image">Images (props + scenes)</option>
+      <option value="video">Videos (hero .mp4)</option>
+      <option value="all">All items</option>
+    </select>
+  </div>
+
+  <div class="row">
+    <label style="display:flex;align-items:center;gap:5px;cursor:pointer;flex:1;">
+      <input type="checkbox" id="vfs-autosync" checked />
+      Wait &amp; Auto-Sync tile
+    </label>
+    <input type="number" id="vfs-delay" min="2" max="120" value="4" style="width:62px;" title="Delay seconds between submits" />
+    <span>sec</span>
+  </div>
+
+  <div class="row">
+    <button class="btn-primary" id="vfs-run" type="button">Run Queue</button>
+    <button class="btn-primary" id="vfs-sync-all" type="button">Sync All Tiles</button>
+    <button class="btn-danger" id="vfs-stop" type="button">Stop</button>
+  </div>
+
+  <div class="banner" id="vfs-pick-banner">
+    Click any generated image/video tile in Flow now...
+  </div>
+
+  <div class="queue" id="vfs-queue"></div>
+  <div class="log" id="vfs-log">Ready (Side Panel v2.0). Open your Flow tab, paste list, and click Parse List.</div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>

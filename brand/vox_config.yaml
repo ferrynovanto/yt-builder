@@ -32,3 +32,6 @@ strict_gates:
   forbid_filler_subtext: true
   require_zero_missing_assets: true
   require_lint_clean: true
+  min_unique_props_per_minute: 1.8
+  max_prop_reuse_count: 2
+  min_scene_plates_per_10min: 4

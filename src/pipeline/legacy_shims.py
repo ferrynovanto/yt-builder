@@ -16,8 +16,13 @@ ACCENTS = ("terracotta", "mustard", "ochre", "sage green", "charcoal")
 ROTATE_VERBS_RE = re.compile(r"\b(rotates?|tilts?|turns?|hinges?)\b", re.IGNORECASE)
 
 
-def get_available_themes() -> list[dict[str, str]]:
-    return [{"id": DEFAULT_THEME, "label": "Paper Philosophy Editorial"}]
+def get_available_themes() -> dict[str, dict[str, str]]:
+    return {
+        DEFAULT_THEME: {
+            "label": "Paper Philosophy Editorial",
+            "description": "Tactile mixed-media paper collage editorial style.",
+        }
+    }
 
 
 def resolve_theme(theme: str | None = None) -> dict[str, Any]:

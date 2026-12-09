@@ -9,11 +9,11 @@
   - Models (`u2net`, `whisper`): `D:\hf-cache`
 
 ## 2. Autonomous Vox Pipeline CLI (5-Command Runbook)
-End-to-end episode generation requires zero manual UI gates:
+End-to-end episode generation requires zero manual UI gates, using the global shared asset library under `brand/assets/` (`props_raw/`, `props_cut/`, `scenes/`, `hero/`):
 1. `.\.venv\Scripts\python.exe -m src.pipeline word-align <slug>` → `word_timestamps.json`
 2. `.\.venv\Scripts\python.exe -m src.pipeline choreograph <slug>` → `05_visuals/choreography.json`, `prop_sheet.md`, `asset_checklist.md`
-3. `.\.venv\Scripts\python.exe -m src.pipeline prep-cutouts <slug>` → `05_visuals/props_raw/` → `05_visuals/props_cut/`
-4. `.\.venv\Scripts\python.exe -m src.pipeline check-assets <slug>` → verify 0 missing & 0 uncut props
+3. `.\.venv\Scripts\python.exe -m src.pipeline prep-cutouts` → `brand/assets/props_raw/` → `brand/assets/props_cut/` (incremental; `<slug>` optional)
+4. `.\.venv\Scripts\python.exe -m src.pipeline check-assets <slug>` → verify 0 missing & 0 uncut shared props
 5. `.\.venv\Scripts\python.exe -m src.pipeline assemble <slug> --engine vox` → `06_render/final_16x9.mp4`
 
 ## 3. Brand & Editorial Invariants

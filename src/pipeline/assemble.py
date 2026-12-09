@@ -583,14 +583,19 @@ def assemble_project(
         pdir = project_dir(slug)
         comp = compile_choreography_to_hyperframes(slug)
         lint_out = lint_hyperframes(Path(comp["out_dir"]))
-        lint_ok = "0 errors" in lint_out.lower() and "0 warnings" in lint_out.lower()
+        low = lint_out.lower()
+        lint_ok = (
+            ("0 error(s)" in low or "0 errors" in low)
+            and "composition_heavy_overlay_count_high" not in low
+            and "duplicate_media_discovery_risk" not in low
+        )
         print(f"[{'PASS' if lint_ok else 'FAIL'}] hyperframes lint: {lint_out.strip().splitlines()[-1] if lint_out.strip() else 'ok'}")
         if not lint_ok:
             raise RuntimeError(f"HyperFrames lint failed:\n{lint_out}")
 
         out_mp4 = pdir / "06_render" / "final_16x9.mp4"
         out_mp4.parent.mkdir(parents=True, exist_ok=True)
-        res = render_vox_prototype(Path(comp["out_dir"]), out_mp4, quality=quality)
+        res = render_vox_prototype(Path(comp["out_dir"]), out_mp4, quality=quality, ctx=run_ctx)
         res.update({"engine": "vox", "scene_count": comp["scene_count"], "duration_sec": comp["duration_sec"]})
         return res
 

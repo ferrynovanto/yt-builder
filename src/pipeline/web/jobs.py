@@ -38,6 +38,11 @@ class JobManager:
                 if job_ref and job_ref["status"] not in {"cancelled", "done", "failed"}:
                     job_ref["progress"] = pct
                     job_ref["message"] = msg
+                    logs = job_ref.setdefault("logs", [])
+                    if not logs or logs[-1] != f"[{pct}%] {msg}":
+                        logs.append(f"[{pct}%] {msg}")
+                        if len(logs) > 200:
+                            del logs[:-200]
 
         ctx = RunContext(on_progress=_on_progress)
         job = {
@@ -47,6 +52,7 @@ class JobManager:
             "status": "queued",
             "progress": 0,
             "message": f"Queued {kind}...",
+            "logs": [f"[0%] Queued {kind}..."],
             "created_at": _utc_now(),
             "started_at": None,
             "finished_at": None,

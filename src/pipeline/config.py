@@ -12,6 +12,10 @@ from dotenv import load_dotenv
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 BRAND_DIR = ROOT_DIR / "brand"
+SHARED_PROPS_RAW_DIR = BRAND_DIR / "assets" / "props_raw"
+SHARED_PROPS_CUT_DIR = BRAND_DIR / "assets" / "props_cut"
+SHARED_SCENES_DIR = BRAND_DIR / "assets" / "scenes"
+SHARED_HERO_DIR = BRAND_DIR / "assets" / "hero"
 BANK_DIR = ROOT_DIR / "bank"
 PROJECTS_DIR = ROOT_DIR / "projects"
 TMP_DIR = ROOT_DIR / ".tmp"

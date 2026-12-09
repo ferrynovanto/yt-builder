@@ -40,9 +40,9 @@ def default_hyperframes_cache_dir() -> Path:
 
 
 def default_hyperframes_tmp_dir() -> Path:
-    """Return HyperFrames child-process TEMP/TMP directory, defaulting to D:\\hyperframes-tmp."""
+    """Return HyperFrames child-process TEMP/TMP directory on D:, defaulting to <ROOT_DIR>/_tmp/hyperframes."""
     raw = os.getenv("HYPERFRAMES_TMP_DIR", "").strip()
-    p = Path(raw) if raw else Path(r"D:\hyperframes-tmp")
+    p = Path(raw) if raw else (ROOT_DIR / "_tmp" / "hyperframes")
     p.mkdir(parents=True, exist_ok=True)
     return p
 

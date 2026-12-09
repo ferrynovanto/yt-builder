@@ -328,8 +328,8 @@ def main(argv: list[str] | None = None) -> int:
     ch_p.add_argument("slug")
 
     # prep-cutouts
-    pc_p = sub.add_parser("prep-cutouts", help="Convert 05_visuals/props_raw -> transparent torn-paper PNGs in props_cut")
-    pc_p.add_argument("slug")
+    pc_p = sub.add_parser("prep-cutouts", help="Convert shared brand/assets/props_raw -> props_cut PNGs")
+    pc_p.add_argument("slug", nargs="?", default=None)
     pc_p.add_argument("--border-px", type=int, default=14)
     pc_p.add_argument("--no-torn-edge", action="store_true")
     pc_p.add_argument("--force", action="store_true")
@@ -519,13 +519,12 @@ def main(argv: list[str] | None = None) -> int:
         console.print(res)
         return 0
     if args.cmd == "prep-cutouts":
-        from .config import project_dir
+        from .config import SHARED_PROPS_CUT_DIR, SHARED_PROPS_RAW_DIR
         from .prep_cutouts import process_directory
 
-        pdir = project_dir(args.slug)
         outs = process_directory(
-            pdir / "05_visuals" / "props_raw",
-            pdir / "05_visuals" / "props_cut",
+            SHARED_PROPS_RAW_DIR,
+            SHARED_PROPS_CUT_DIR,
             torn_edge=not bool(args.no_torn_edge),
             border_px=args.border_px,
             force=bool(args.force),
