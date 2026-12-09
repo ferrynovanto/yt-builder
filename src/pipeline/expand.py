@@ -3030,9 +3030,9 @@ def import_gemini_web_expand_json(
             logger.warning("Could not update bank status for '%s': %s", vid, exc)
 
     try:
-        from .flow_pack import generate_flow_pack
+        from .choreography import generate_choreography
 
-        generate_flow_pack(project_slug, use_llm=False)
+        generate_choreography(project_slug)
     except Exception as exc:
         logger.warning("Auto-compile flow pack after Gemini Web import skipped for '%s': %s", project_slug, exc)
 

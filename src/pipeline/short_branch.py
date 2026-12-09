@@ -37,7 +37,7 @@ from .expand import (
     normalize_spoken_text,
     scrub_display_text,
 )
-from .flow_pack import (
+from .legacy_shims import (
     ACCENTS,
     ROTATE_VERBS_RE,
     _chapter_background_tail,
@@ -53,11 +53,7 @@ from .flow_pack import (
 )
 from .gemini_client import generate_structured_with_fallback, synthesize_tts
 from .hyperframes_render import (
-    _hero_motion_for_shot,
-    _parse_srt_entries,
-    _run_hf_render,
     _stage_file,
-    build_hyperframes_short,
     default_hyperframes_workers,
 )
 from .media import (

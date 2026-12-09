@@ -57,7 +57,7 @@ from ..factcheck import (
     import_gemini_web_factcheck_json,
     run_factcheck,
 )
-from ..flow_pack import (
+from ..legacy_shims import (
     ASSET_LIB_DIR,
     DEFAULT_THEME,
     _load_asset_index,

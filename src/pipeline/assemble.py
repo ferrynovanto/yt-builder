@@ -524,6 +524,17 @@ def assemble_project(
 ) -> dict[str, Any]:
     """Assemble final_16x9.mp4 (and optionally short_9x16.mp4) from 04_audio/ and 05_visuals/."""
     run_ctx = ctx or NOOP_CTX
+    if engine == "vox" and not preview_placeholders:
+        from .vox_engine import compile_choreography_to_hyperframes, render_vox_prototype
+
+        pdir = project_dir(slug)
+        comp = compile_choreography_to_hyperframes(slug)
+        out_mp4 = pdir / "06_render" / "final_16x9.mp4"
+        out_mp4.parent.mkdir(parents=True, exist_ok=True)
+        res = render_vox_prototype(Path(comp["out_dir"]), out_mp4, quality=quality)
+        res.update({"engine": "vox", "scene_count": comp["scene_count"], "duration_sec": comp["duration_sec"]})
+        return res
+
     if engine == "hyperframes" and not preview_placeholders:
         from .hyperframes_render import render_hyperframes_project
 

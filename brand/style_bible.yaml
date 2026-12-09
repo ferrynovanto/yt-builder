@@ -4,11 +4,21 @@ default_theme: "paper-philosophy-editorial"
 
 palette:
   cream_paper: "#F3EBDD"
+  parchment_desk: "#EFE6D3"
+  sticker_paper: "#FAF6EE"
   terracotta: "#C4684A"
   charcoal_ink: "#2B2B2B"
   sage_green: "#8FA88A"
   mustard_gold: "#D4A23C"
   ochre: "#D4A23C"
+
+editorial_accents:
+  desk_base: "#EFE6D3"
+  torn_border: "#FAF6EE"
+  terracotta_arrow: "#C4684A"
+  terracotta_stamp: "#C4684A"
+  ochre_highlighter: "#D4A23C"
+  masking_tape: "rgba(232, 217, 184, 0.78)"
 
 typography:
   heading_font: "Playfair Display"

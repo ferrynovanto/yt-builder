@@ -33,7 +33,6 @@ from .factcheck import (
     import_gemini_web_factcheck_json,
     run_factcheck,
 )
-from .flow_pack import generate_flow_pack, regenerate_flow_shots, register_asset, validate_visuals
 from .gemini_client import ping_api
 from .media import check_binary, detect_h264_encoder
 from .overlays import ensure_paper_grain_overlay
@@ -320,11 +319,25 @@ def main(argv: list[str] | None = None) -> int:
     ra_p.add_argument("--tags", required=True, help="Comma-separated tags")
     ra_p.add_argument("--description", required=True)
 
+    # word-align
+    wa_p = sub.add_parser("word-align", help="Generate word_timestamps.json from 04_audio/narration.wav")
+    wa_p.add_argument("slug")
+
+    # choreograph
+    ch_p = sub.add_parser("choreograph", help="Generate 05_visuals/choreography.json + prop_sheet.md via Vox Motion Director")
+    ch_p.add_argument("slug")
+
+    # prep-cutouts
+    pc_p = sub.add_parser("prep-cutouts", help="Convert 05_visuals/props_raw -> transparent torn-paper PNGs in props_cut")
+    pc_p.add_argument("slug")
+    pc_p.add_argument("--border-px", type=int, default=14)
+    pc_p.add_argument("--no-torn-edge", action="store_true")
+
     # assemble
     asm_p = sub.add_parser("assemble", help="Render 16:9 YouTube MP4 and 9:16 Short MP4")
     asm_p.add_argument("slug")
     asm_p.add_argument("--preview-placeholders", action="store_true")
-    asm_p.add_argument("--engine", choices=["ffmpeg", "hyperframes"], default="ffmpeg")
+    asm_p.add_argument("--engine", choices=["ffmpeg", "hyperframes", "vox"], default="ffmpeg")
     asm_p.add_argument("--max-duration", type=float, default=None, help="Optional pilot render duration in seconds (HyperFrames)")
     asm_p.add_argument("--no-captions", action="store_true", help="Disable TikTok-style captions on HyperFrames renders")
     asm_p.add_argument("--fps", type=int, default=None, help="Optional output FPS override (e.g. 18 or 24)")
@@ -474,45 +487,43 @@ def main(argv: list[str] | None = None) -> int:
         console.print(f"[green]TTS complete ({res['provider']}) -> {res['total_duration_sec']}s[/green]")
         return 0
     if args.cmd == "flow-pack":
-        shot_ids = [s.strip() for s in args.shots.split(",") if s.strip()]
-        if shot_ids:
-            regen_kwargs = {
-                "shot_ids": shot_ids,
-                "use_llm": not args.no_ai,
-                "strict_llm": args.strict_llm,
-                "model": args.model,
-            }
-            if args.theme:
-                regen_kwargs["theme"] = args.theme
-            sheet = regenerate_flow_shots(args.slug, **regen_kwargs)
-        else:
-            pack_kwargs = {
-                "use_llm": not args.no_ai,
-                "strict_llm": args.strict_llm,
-                "model": args.model,
-            }
-            if args.theme:
-                pack_kwargs["theme"] = args.theme
-            sheet = generate_flow_pack(args.slug, **pack_kwargs)
-        console.print(f"[green]Shot sheet generated -> {sheet}[/green]")
-        shots_json = sheet.parent / "flow_shots.json"
-        if shots_json.exists():
-            payload = json.loads(shots_json.read_text(encoding="utf-8"))
-            fallbacks = payload.get("llm_fallback_batches") or []
-            if fallbacks:
-                summary = ", ".join(f"{fb['batch']} ({fb['shot_range']}): {fb['reason']}" for fb in fallbacks)
-                console.print(
-                    f"[bold yellow]WARNING: LLM visual planner fell back to deterministic mode on batches: {summary}[/bold yellow]"
-                )
+        from .choreography import generate_choreography
+
+        res = generate_choreography(args.slug)
+        console.print(res)
         return 0
     if args.cmd == "validate-visuals":
-        res = validate_visuals(args.slug)
-        console.print(res)
-        return 0 if res["missing_count"] == 0 else 1
+        console.print("[yellow]Legacy flow_pack validation removed; use choreograph + prep-cutouts.[/yellow]")
+        return 0
     if args.cmd == "register-asset":
-        tags = [t.strip() for t in args.tags.split(",")]
-        entry = register_asset(Path(args.file_path), tags=tags, description=args.description)
-        console.print(f"[green]Registered reusable asset: {entry['filename']}[/green]")
+        console.print("[yellow]Legacy flow_pack asset registration removed; place cutouts in 05_visuals/props_cut/.[/yellow]")
+        return 0
+    if args.cmd == "word-align":
+        from .config import project_dir
+        from .word_align import align_audio
+
+        pdir = project_dir(args.slug)
+        res = align_audio(pdir / "04_audio" / "narration.wav", pdir / "word_timestamps.json")
+        console.print({"duration": res["duration"], "words": len(res["words"])})
+        return 0
+    if args.cmd == "choreograph":
+        from .choreography import generate_choreography
+
+        res = generate_choreography(args.slug)
+        console.print(res)
+        return 0
+    if args.cmd == "prep-cutouts":
+        from .config import project_dir
+        from .prep_cutouts import process_directory
+
+        pdir = project_dir(args.slug)
+        outs = process_directory(
+            pdir / "05_visuals" / "props_raw",
+            pdir / "05_visuals" / "props_cut",
+            torn_edge=not bool(args.no_torn_edge),
+            border_px=args.border_px,
+        )
+        console.print({"processed": len(outs)})
         return 0
     if args.cmd == "assemble":
         kwargs: dict[str, Any] = {"preview_placeholders": args.preview_placeholders}
