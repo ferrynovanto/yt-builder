@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "philosophy-youtube-pipeline"
+version = "0.1.0"
+description = "TikTok transcript bank to 8-minute fact-checked YouTube & Shorts paper-collage pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=3.5.0",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "yt-dlp>=2025.1.0",
+    "edge-tts>=7.0.0",
+    "rich>=13.0",
+    "pillow>=11.0",
+    "numpy>=2.0",
+    "google-api-python-client>=2.100",
+    "google-auth-oauthlib>=1.2",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "python-multipart>=0.0.12",
+]
+
+[project.scripts]
+ytpipe = "pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "--basetemp=.pytest_tmp"

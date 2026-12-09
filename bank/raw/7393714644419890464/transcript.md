@@ -1,0 +1,18 @@
+# I admit that some people will find this a bit dry. Because today we'r...
+
+- **Video ID:** `7393714644419890464`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7393714644419890464
+- **Upload Date:** 20240720
+- **Duration:** 89.0s
+- **Views / Likes:** 43500 / 1736
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+I admit that some people will find this a bit dry. Because today we're going to dive into the peculiar and sticky pools of #analytic #philosophy to look at Bertrand Russell’s ‘Theory of Descriptions.’  #Russell was determined to clear up any ambiguity in #logic , and hoped that doing so would resolve a great many arguments. One infuriating ambiguity comes in the use of descriptions rather than proper names. Here are two examples:  ‘The present king of France is bald.’  ‘The Chancellor of Germany is a man.’  In one way, the two sentences are doing the same thing. They pick someone out in the world and they tell you a bit about them. In philosophical language, they ‘denote.’ But the problem is that they denote in different ways. The first one denotes a non-existent being and the second one denotes someone real. How are we to make sense of the #truth or falsity of these claims? How are we to separate nonsense from sense when the two are grammatically identical?  Russell's answer is known as the ‘Theory of Descriptions.’ Here he says a sentence like ‘the present king of France is bald’ contains three elements. First, that there is a present King of France. Second, all present kings of France are this one King of France, which explains the definite article ‘the.’ Finally, that whatever that thing is, it is bald.  What Russell did was try to unpack our #language . And while his theory of descriptions might be somewhat abstract, the wider wisdom is that everything we say, every utterance we give, is never simple. #linguistics #education #learning #mathematics
+
+## Transcript
+
+I admit that some people will find this a bit dry. Because today we're going to dive into the peculiar and sticky pools of #analytic #philosophy to look at Bertrand Russell’s ‘Theory of Descriptions.’  #Russell was determined to clear up any ambiguity in #logic , and hoped that doing so would resolve a great many arguments. One infuriating ambiguity comes in the use of descriptions rather than proper names. Here are two examples:  ‘The present king of France is bald.’  ‘The Chancellor of Germany is a man.’  In one way, the two sentences are doing the same thing. They pick someone out in the world and they tell you a bit about them. In philosophical language, they ‘denote.’ But the problem is that they denote in different ways. The first one denotes a non-existent being and the second one denotes someone real. How are we to make sense of the #truth or falsity of these claims? How are we to separate nonsense from sense when the two are grammatically identical?  Russell's answer is known as the ‘Theory of Descriptions.’ Here he says a sentence like ‘the present king of France is bald’ contains three elements. First, that there is a present King of France. Second, all present kings of France are this one King of France, which explains the definite article ‘the.’ Finally, that whatever that thing is, it is bald.  What Russell did was try to unpack our #language . And while his theory of descriptions might be somewhat abstract, the wider wisdom is that everything we say, every utterance we give, is never simple. #linguistics #education #learning #mathematics

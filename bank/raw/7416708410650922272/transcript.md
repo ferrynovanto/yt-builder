@@ -1,0 +1,18 @@
+# Has there ever been moments in your life when the path just ran out? ...
+
+- **Video ID:** `7416708410650922272`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7416708410650922272
+- **Upload Date:** 20240920
+- **Duration:** 90.0s
+- **Views / Likes:** 49300 / 4268
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Has there ever been moments in your life when the path just ran out? It might be after finishing #school , or starting a new job, or ending a relationship, but there are times when the possibilities stretch so far that it can feel disorientating.  This is a good way to understand Kierkegaard's idea of ‘the dizziness of freedom.’  #Kierkegaard believed that for most of us, for much of our life, we are like characters moving along in a pre-established story. We are puppets to somebody else's life plan. It could be the school, job, #marriage , mortgage, kids, retirement, death arc that modern life defines as being the only one. And faced with this, it's ‘as if you lost yourself, as if you ceased to be.’  Kierkegaard was aware that it's easier ‘to be like others, to be an imitation, a number, a cipher in the crowd.’ It's easier to go along with somebody else's decision than to take responsibility for your own. If you let go of your parent's hand, who will hold you up? If you're not told how to behave, what will you do first? In short, when we appreciate how much choice we actually have over our lives, we can be crippled by indecision. We’re made dizzy by freedom.  Kierkegaard leaves us few easy options. Either we're a leaf blown about or a pawn to somebody else's plan, or we are baffled, and anxious, and paralyzed by the immensity of our freedom. But Kierkegaard leaves us a question, a mortal question. And he says: Is it better to stay safely anchored to shore or to risk exploring the great unknown? #existentialism #chooselife #choice #beyourself
+
+## Transcript
+
+Has there ever been moments in your life when the path just ran out? It might be after finishing #school , or starting a new job, or ending a relationship, but there are times when the possibilities stretch so far that it can feel disorientating.  This is a good way to understand Kierkegaard's idea of ‘the dizziness of freedom.’  #Kierkegaard believed that for most of us, for much of our life, we are like characters moving along in a pre-established story. We are puppets to somebody else's life plan. It could be the school, job, #marriage , mortgage, kids, retirement, death arc that modern life defines as being the only one. And faced with this, it's ‘as if you lost yourself, as if you ceased to be.’  Kierkegaard was aware that it's easier ‘to be like others, to be an imitation, a number, a cipher in the crowd.’ It's easier to go along with somebody else's decision than to take responsibility for your own. If you let go of your parent's hand, who will hold you up? If you're not told how to behave, what will you do first? In short, when we appreciate how much choice we actually have over our lives, we can be crippled by indecision. We’re made dizzy by freedom.  Kierkegaard leaves us few easy options. Either we're a leaf blown about or a pawn to somebody else's plan, or we are baffled, and anxious, and paralyzed by the immensity of our freedom. But Kierkegaard leaves us a question, a mortal question. And he says: Is it better to stay safely anchored to shore or to risk exploring the great unknown? #existentialism #chooselife #choice #beyourself

@@ -1,0 +1,18 @@
+# We hardly ever focus on empty space. But every letter, word, shape, a...
+
+- **Video ID:** `7397076005262855456`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7397076005262855456
+- **Upload Date:** 20240729
+- **Duration:** 88.0s
+- **Views / Likes:** 22400 / 1287
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+We hardly ever focus on empty space. But every letter, word, shape, and object is defined by the space which surrounds it. But more than this, your ideas, your thoughts, and your relationships are defined by the space which you give them.  This is the idea behind the #Japanese concept of ‘Ma,’ or negative space. Ma is the space that we give to disconnected things so that they can exist and make sense. In design terms, this may mean what space we give between two shapes. Artists, from painters to interior designers, give huge thought to the role of space. But Ma is just as relevant in #philosophical terms. In Japan, temples often appear at the end of a gruelling path because the journey is seen as a necessary clearing of the mind. It's making space. Likewise, conversations in #Japan can often involve long pauses, leaving things unsaid, which can make Western counterparts feel a bit awkward. Attentive #listening and reflection are valued as much as sharing your opinion or filling these ‘uncomfortable silences.’ These are examples of Ma.  Ma is the recognition that space and #silence have a huge power of their own. A conversation is best when we pause to listen to the other. Better still, if we take time to reflect on what we've heard. Today, we talk about #headspace or downtime, and this encapsulates an element of Ma. But Ma is everywhere. It's the void which defines a circle, and it's what separates the individual from a crowd. It's the silence after this video which allows you to think. Ma is not an absence, it's the garden in which everything can grow. #philosophy #meditation #reflection #growth
+
+## Transcript
+
+We hardly ever focus on empty space. But every letter, word, shape, and object is defined by the space which surrounds it. But more than this, your ideas, your thoughts, and your relationships are defined by the space which you give them.  This is the idea behind the #Japanese concept of ‘Ma,’ or negative space. Ma is the space that we give to disconnected things so that they can exist and make sense. In design terms, this may mean what space we give between two shapes. Artists, from painters to interior designers, give huge thought to the role of space. But Ma is just as relevant in #philosophical terms. In Japan, temples often appear at the end of a gruelling path because the journey is seen as a necessary clearing of the mind. It's making space. Likewise, conversations in #Japan can often involve long pauses, leaving things unsaid, which can make Western counterparts feel a bit awkward. Attentive #listening and reflection are valued as much as sharing your opinion or filling these ‘uncomfortable silences.’ These are examples of Ma.  Ma is the recognition that space and #silence have a huge power of their own. A conversation is best when we pause to listen to the other. Better still, if we take time to reflect on what we've heard. Today, we talk about #headspace or downtime, and this encapsulates an element of Ma. But Ma is everywhere. It's the void which defines a circle, and it's what separates the individual from a crowd. It's the silence after this video which allows you to think. Ma is not an absence, it's the garden in which everything can grow. #philosophy #meditation #reflection #growth

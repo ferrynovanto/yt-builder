@@ -1,0 +1,18 @@
+# Why are we so tolerant of people being wrong? Why do we shrug off wil...
+
+- **Video ID:** `7667213958008376578`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7667213958008376578
+- **Upload Date:** 20260727
+- **Duration:** 96.0s
+- **Views / Likes:** 69000 / 8302
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Why are we so tolerant of people being wrong? Why do we shrug off wilful ignorance, or somebody being pig-headed? We often say, ‘It’s not their fault,’ or that, ‘They are misunderstood.’ But, according to the philosopher Quassim Cassam, we should take more seriously what he called epistemic vices.  A vice is a kind of character fault that’s usually seen in moral terms. So, cowardice, cruelty, and selfishness are vices, and, in each case, we call them out. We say it’s bad to be selfish. We teach kids not to be cruel. We tend to punish moral vices, either socially, through things like exclusion, or through our legal systems. And Cassam asks why it is we don’t do the same thing with epistemic vices. If somebody is wilfully ignorant —they don’t care about the truth, or about finding out an answer — why do we not call that out? Why do we not punish somebody who is stubborn, arrogant, or utterly unwilling to entertain alternative beliefs?  Cassam argues that intellectual vices are wrong because they prevent us from making better real-life decisions based upon accurate beliefs. He cites the Bush administration’s epistemic arrogance as a reason for the disastrous post-invasion administration of Iraq. He thinks that the closed-mindedness and wishful thinking of conspiracy theorists prevents us from real solutions to real problems. For Cassam, we shouldn’t just laugh off, or shrug away, intellectual vices. We should hold people blameworthy and accountable. Because, if we don’t do that, then we will all suffer under the consequences of ill-thought-out and foolish decisions from people out of touch with the world.
+
+## Transcript
+
+Why are we so tolerant of people being wrong? Why do we shrug off wilful ignorance, or somebody being pig-headed? We often say, ‘It’s not their fault,’ or that, ‘They are misunderstood.’ But, according to the philosopher Quassim Cassam, we should take more seriously what he called epistemic vices.  A vice is a kind of character fault that’s usually seen in moral terms. So, cowardice, cruelty, and selfishness are vices, and, in each case, we call them out. We say it’s bad to be selfish. We teach kids not to be cruel. We tend to punish moral vices, either socially, through things like exclusion, or through our legal systems. And Cassam asks why it is we don’t do the same thing with epistemic vices. If somebody is wilfully ignorant —they don’t care about the truth, or about finding out an answer — why do we not call that out? Why do we not punish somebody who is stubborn, arrogant, or utterly unwilling to entertain alternative beliefs?  Cassam argues that intellectual vices are wrong because they prevent us from making better real-life decisions based upon accurate beliefs. He cites the Bush administration’s epistemic arrogance as a reason for the disastrous post-invasion administration of Iraq. He thinks that the closed-mindedness and wishful thinking of conspiracy theorists prevents us from real solutions to real problems. For Cassam, we shouldn’t just laugh off, or shrug away, intellectual vices. We should hold people blameworthy and accountable. Because, if we don’t do that, then we will all suffer under the consequences of ill-thought-out and foolish decisions from people out of touch with the world.

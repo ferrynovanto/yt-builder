@@ -1,0 +1,18 @@
+# In 2004, the psychologist Barry Schwartz argued there are two differe...
+
+- **Video ID:** `7630474809218026774`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7630474809218026774
+- **Upload Date:** 20260419
+- **Duration:** 88.0s
+- **Views / Likes:** 83100 / 7768
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+In 2004, the psychologist Barry Schwartz argued there are two different kinds of people. There are ‘maximisers’ and ‘satisficers.’ Maximisers need the best thing, whereas satisficers are okay with a good enough thing. And study after study shows that satisficers are happier, not because they have the best things, but because they are not tortured by the want of what they do not have or what they did not do.  For example, suppose that Joe the maximiser flops on to the sofa. He opens Netflix and he is confronted with 5000 movies to choose from. He clicks on one, he reads the description, and goes, ‘erm, no'. He watches a trailer and thinks, 'umm no'. He ums and ahs his way through so many movies that by the time he comes to choose one, it is too late to actually watch it. The story shows that sometimes too much choice is a crippling thing. We are anxious by too much freedom.  In his book The Paradox of Choice, Schwartz argues that when we are confronted with too many options, we do one of two things: The first is we are crippled by indecision. There are so many choices, we do not know which one to pick, and we worry we will pick the wrong one anyway. But the second and worst thing is that if we do choose something, we end up less happy with it. We spend all of our time wondering if the other options would make us happier, or they would have been better. Every unchosen option becomes a ghost haunting the one you actually picked.  So are you a maximiser or a satisficer? Are you constantly wondering if the grass is greener on the other side, or are you happy with your world as you have it?
+
+## Transcript
+
+In 2004, the psychologist Barry Schwartz argued there are two different kinds of people. There are ‘maximisers’ and ‘satisficers.’ Maximisers need the best thing, whereas satisficers are okay with a good enough thing. And study after study shows that satisficers are happier, not because they have the best things, but because they are not tortured by the want of what they do not have or what they did not do.  For example, suppose that Joe the maximiser flops on to the sofa. He opens Netflix and he is confronted with 5000 movies to choose from. He clicks on one, he reads the description, and goes, ‘erm, no'. He watches a trailer and thinks, 'umm no'. He ums and ahs his way through so many movies that by the time he comes to choose one, it is too late to actually watch it. The story shows that sometimes too much choice is a crippling thing. We are anxious by too much freedom.  In his book The Paradox of Choice, Schwartz argues that when we are confronted with too many options, we do one of two things: The first is we are crippled by indecision. There are so many choices, we do not know which one to pick, and we worry we will pick the wrong one anyway. But the second and worst thing is that if we do choose something, we end up less happy with it. We spend all of our time wondering if the other options would make us happier, or they would have been better. Every unchosen option becomes a ghost haunting the one you actually picked.  So are you a maximiser or a satisficer? Are you constantly wondering if the grass is greener on the other side, or are you happy with your world as you have it?

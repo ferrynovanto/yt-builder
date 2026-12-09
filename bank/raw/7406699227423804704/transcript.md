@@ -1,0 +1,18 @@
+# Imagine there are two anthropologists, Willard and Orman, and they st...
+
+- **Video ID:** `7406699227423804704`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7406699227423804704
+- **Upload Date:** 20240824
+- **Duration:** 91.0s
+- **Views / Likes:** 21600 / 1139
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Imagine there are two anthropologists, Willard and Orman, and they stumble across a never before seen tribe. Their first job is to decipher and determine this tribe's language. One day they're out on a walk and a tribesman sees a rabbit and points "Gavagai." "Aha!" Orman shouts. "We now know that 'gavagai' is their word for rabbit," he concludes. "Not so fast, Orman," Willard says, "Gavagai might mean rabbit, yes, but it could also mean rabbit leg or rabbit at speed. In fact, it could mean any number of weird things. A demon in rabbit form, a rabbit God, or perhaps even tonight's dinner." "Ah, darn," Orman says, "You're right." This thought experiment, which goes back to Quine, is designed to show us the peculiarities of #language . Every word that we use or imagine is because of a certain life history which has given rise to it. Our parents said it and our #culture repeated it, and we see examples of it in our surroundings. If I ask you to imagine a dog, for example, what comes to mind, ask someone around you, and what does their #dog look like? The word and concept you have of dog probably owes itself to some childhood pet or formative #childhood experience of dogs. Most of the time, it isn't an issue. We can all talk about buses and dogs or India pretty well. But what about concepts which can't be so easily defined? What about things like #love or a #happy relationship? Where does your idea of that come from? Is it a #Disney movie, a romance novel, or your parent modeling of that behavior? When it comes to language, nothing can ever be easily assumed.  #philosophy #linguistics #anthropology
+
+## Transcript
+
+Imagine there are two anthropologists, Willard and Orman, and they stumble across a never before seen tribe. Their first job is to decipher and determine this tribe's language. One day they're out on a walk and a tribesman sees a rabbit and points "Gavagai." "Aha!" Orman shouts. "We now know that 'gavagai' is their word for rabbit," he concludes. "Not so fast, Orman," Willard says, "Gavagai might mean rabbit, yes, but it could also mean rabbit leg or rabbit at speed. In fact, it could mean any number of weird things. A demon in rabbit form, a rabbit God, or perhaps even tonight's dinner." "Ah, darn," Orman says, "You're right." This thought experiment, which goes back to Quine, is designed to show us the peculiarities of #language . Every word that we use or imagine is because of a certain life history which has given rise to it. Our parents said it and our #culture repeated it, and we see examples of it in our surroundings. If I ask you to imagine a dog, for example, what comes to mind, ask someone around you, and what does their #dog look like? The word and concept you have of dog probably owes itself to some childhood pet or formative #childhood experience of dogs. Most of the time, it isn't an issue. We can all talk about buses and dogs or India pretty well. But what about concepts which can't be so easily defined? What about things like #love or a #happy relationship? Where does your idea of that come from? Is it a #Disney movie, a romance novel, or your parent modeling of that behavior? When it comes to language, nothing can ever be easily assumed.  #philosophy #linguistics #anthropology

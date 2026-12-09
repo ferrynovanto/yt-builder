@@ -1,0 +1,18 @@
+# People will often describe certain #feelings as negative. So, if you ...
+
+- **Video ID:** `7468302010706677024`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7468302010706677024
+- **Upload Date:** 20250206
+- **Duration:** 89.0s
+- **Views / Likes:** 53200 / 5037
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+People will often describe certain #feelings as negative. So, if you drew up a list of all of our emotions, we would label some as good and some as bad. #Happiness is good. #Anxiety is bad. Feeling #stressed is bad, but feeling relaxed is good. And so much is said about how we should rid or avoid these negative emotions.  But according to the #philosopher Krista Thomason in her book dancing with the devil, we should pull in and examine these #emotions closely.  The ‘sapiens’ in Homo sapiens is all about being rational. We can think, deliberate, and reason our way to almost anything. All of our decisions depend upon our thinking things through, from going to the shops to choosing to leave your job.  The problem is that in any given situation, there are millions and millions of possibilities to weigh up. For instance, now you could carry on watching me where you could make a cup of tea, or you could run a bath, but you could also smash a window, run outside naked, or scream at a cloud. Because, according to Tomasson, our emotions are what filter and focus our decision making. They simplify our choices.  And so, all of our so-called negative emotions are not negative at all, but hugely useful tools. They are like a red warning light in the car. They are telling you something and you need to address it. And this reframing of so-called negative emotions helps us deal with them better. Anxiety, for example, is no longer something to suffocate under. It's a diagnostic tool to put onto the table and to study. It's a letter from a concerned friend. Emotions, all of our emotions, are on our side. #psyhology #therapy
+
+## Transcript
+
+People will often describe certain #feelings as negative. So, if you drew up a list of all of our emotions, we would label some as good and some as bad. #Happiness is good. #Anxiety is bad. Feeling #stressed is bad, but feeling relaxed is good. And so much is said about how we should rid or avoid these negative emotions.  But according to the #philosopher Krista Thomason in her book dancing with the devil, we should pull in and examine these #emotions closely.  The ‘sapiens’ in Homo sapiens is all about being rational. We can think, deliberate, and reason our way to almost anything. All of our decisions depend upon our thinking things through, from going to the shops to choosing to leave your job.  The problem is that in any given situation, there are millions and millions of possibilities to weigh up. For instance, now you could carry on watching me where you could make a cup of tea, or you could run a bath, but you could also smash a window, run outside naked, or scream at a cloud. Because, according to Tomasson, our emotions are what filter and focus our decision making. They simplify our choices.  And so, all of our so-called negative emotions are not negative at all, but hugely useful tools. They are like a red warning light in the car. They are telling you something and you need to address it. And this reframing of so-called negative emotions helps us deal with them better. Anxiety, for example, is no longer something to suffocate under. It's a diagnostic tool to put onto the table and to study. It's a letter from a concerned friend. Emotions, all of our emotions, are on our side. #psyhology #therapy

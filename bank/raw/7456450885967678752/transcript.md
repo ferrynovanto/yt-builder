@@ -1,0 +1,18 @@
+# You can give somebody the best genetic advantage in the world. You ca...
+
+- **Video ID:** `7456450885967678752`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7456450885967678752
+- **Upload Date:** 20250105
+- **Duration:** 88.0s
+- **Views / Likes:** 99200 / 8271
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You can give somebody the best genetic advantage in the world. You can make them strong, healthy, good-looking, intelligent, or whatever. But if you put them in a place that oppresses or suffocates them, they will not thrive. Humans, like any living thing, need the right conditions to #grow .  So, if you want to do something good, we should allow other people to thrive. This is what Martha Nussbaum’s capability theory is all about. Nussbaum’s theory borrows a bit from #Aristotle and a bit from #Kant. It argues that there is a universal kind of human flourishing. It says that there is a proper way for humans to function, and when we don’t do that, we will not be happy. The capabilities approach argues that there are certain basic or threshold capabilities that we all need if we are to #thrive . So, what are those capabilities? Well, Nussbaum’s list changes a bit over the years, but they tend to hover around ten. Here are three examples: First, bodily health: we need to be able to move from one place to another and be free of assault and violence.  Second, affiliation: we need to live with and toward other human beings. We need to show concern for other humans and have humans show concern for us too.  Third, our relationship with other species: we need to enjoy and respect the natural world—to see, touch, or play with animals and #nature . For Nussbaum, an action is good if it protects or reinforces these capabilities; it is bad if it deprives them.  So, what do you think of the basic capabilities required for any human being to thrive? #philosophy
+
+## Transcript
+
+You can give somebody the best genetic advantage in the world. You can make them strong, healthy, good-looking, intelligent, or whatever. But if you put them in a place that oppresses or suffocates them, they will not thrive. Humans, like any living thing, need the right conditions to #grow .  So, if you want to do something good, we should allow other people to thrive. This is what Martha Nussbaum’s capability theory is all about. Nussbaum’s theory borrows a bit from #Aristotle and a bit from #Kant. It argues that there is a universal kind of human flourishing. It says that there is a proper way for humans to function, and when we don’t do that, we will not be happy. The capabilities approach argues that there are certain basic or threshold capabilities that we all need if we are to #thrive . So, what are those capabilities? Well, Nussbaum’s list changes a bit over the years, but they tend to hover around ten. Here are three examples: First, bodily health: we need to be able to move from one place to another and be free of assault and violence.  Second, affiliation: we need to live with and toward other human beings. We need to show concern for other humans and have humans show concern for us too.  Third, our relationship with other species: we need to enjoy and respect the natural world—to see, touch, or play with animals and #nature . For Nussbaum, an action is good if it protects or reinforces these capabilities; it is bad if it deprives them.  So, what do you think of the basic capabilities required for any human being to thrive? #philosophy

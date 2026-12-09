@@ -1,0 +1,18 @@
+# The biologist Edward Wilson argued that the trouble with humans is th...
+
+- **Video ID:** `7565908175355170051`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7565908175355170051
+- **Upload Date:** 20251027
+- **Duration:** 89.0s
+- **Views / Likes:** 235900 / 25700
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The biologist Edward Wilson argued that the trouble with humans is that we have Paleolithic emotions, with medieval institutions, and godlike technology. And in this week's Mini Philosophy newsletter, Toby Ord argues that the problem isn't theoretical, it's existential.  In his book Precipice, Ord argues that we've reached a turning point. For 300,000 years, we were powerless, yet safe. Yes, nature would kill us off, and we would kill each other, over and over again, but we couldn't kill off the entire species.  Now, nuclear weapons, artificial intelligence, and synthetic biology have the power to wipe out not just the human race, but to make the planet uninhabitable.  And yet, the systems which govern us – nation states, and rival blocs, and slow bureaucracies – are built with a medieval mindset. They are built to accommodate agrarian societies with limited suffrage, and without the internet. And the people within those societies have a Stone Age psychology.  We are built to gossip, and to take revenge, and to live in small groups. Ord points out it's not that we are evil, but it's that our tools have outrun our evolutionary biology. Our brains still chase dominance hierarchies, while our technologies can erase the species.  But Ord is not a pessimist. He believes that we still have the capabilities to develop a species-wide consciousness, and the intelligence to build institutions that match our technology.  But the question is whether we will realise this in time, or whether the wrong person, with the wrong mindset, will push the big red button long before that.
+
+## Transcript
+
+The biologist Edward Wilson argued that the trouble with humans is that we have Paleolithic emotions, with medieval institutions, and godlike technology. And in this week's Mini Philosophy newsletter, Toby Ord argues that the problem isn't theoretical, it's existential.  In his book Precipice, Ord argues that we've reached a turning point. For 300,000 years, we were powerless, yet safe. Yes, nature would kill us off, and we would kill each other, over and over again, but we couldn't kill off the entire species.  Now, nuclear weapons, artificial intelligence, and synthetic biology have the power to wipe out not just the human race, but to make the planet uninhabitable.  And yet, the systems which govern us – nation states, and rival blocs, and slow bureaucracies – are built with a medieval mindset. They are built to accommodate agrarian societies with limited suffrage, and without the internet. And the people within those societies have a Stone Age psychology.  We are built to gossip, and to take revenge, and to live in small groups. Ord points out it's not that we are evil, but it's that our tools have outrun our evolutionary biology. Our brains still chase dominance hierarchies, while our technologies can erase the species.  But Ord is not a pessimist. He believes that we still have the capabilities to develop a species-wide consciousness, and the intelligence to build institutions that match our technology.  But the question is whether we will realise this in time, or whether the wrong person, with the wrong mindset, will push the big red button long before that.

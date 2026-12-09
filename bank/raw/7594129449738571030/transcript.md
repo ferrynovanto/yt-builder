@@ -1,0 +1,18 @@
+# Be careful around anyone who thinks they are the pure ones. Be carefu...
+
+- **Video ID:** `7594129449738571030`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7594129449738571030
+- **Upload Date:** 20260111
+- **Duration:** 89.0s
+- **Views / Likes:** 318800 / 42400
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Be careful around anyone who thinks they are the pure ones. Be careful around anyone who thinks that their tribe, their people, are the righteous ones. Because, as Bertrand Russell once argued, anyone who is willing to divide the world into the righteous and the unrighteous are just a small push away from some terrible brutality. According to Russell, when we divide the world into pure and impure, saints and sinners, we are simply creating an elaborate system of ethics where the herd justifies itself in wreaking punishment upon things it dislikes. When you simply disagree with someone, you probably treat them with respect, and if you have a problem with your neighbour, you usually settle it peacefully. But if somebody labels their neighbour as a monster, or their rivals as subhuman, they usually do so because they want to inflict punishment and pain upon them. They create an outlet for their sadism and mask cruelty, as Justice Russell argues. This is one of the biggest problems with certain kinds of religion, because any religion that divides the world into a chosen, God-loved people, and then those who are the outcast sinners or heathens, does so to allow lynching, crusades, and murder. As Pascal put it, 'Men never do evil so completely, and cheerfully, it's when they do it from religious conviction.' Russell's point is that we can all disagree without abusing each other. We can have enemies without killing them. When we reduce people to labels, and divide the world into pure and impure, clean and unclean, righteous and unrighteous, we make the world far more brutal, cruel, and dangerous.
+
+## Transcript
+
+Be careful around anyone who thinks they are the pure ones. Be careful around anyone who thinks that their tribe, their people, are the righteous ones. Because, as Bertrand Russell once argued, anyone who is willing to divide the world into the righteous and the unrighteous are just a small push away from some terrible brutality. According to Russell, when we divide the world into pure and impure, saints and sinners, we are simply creating an elaborate system of ethics where the herd justifies itself in wreaking punishment upon things it dislikes. When you simply disagree with someone, you probably treat them with respect, and if you have a problem with your neighbour, you usually settle it peacefully. But if somebody labels their neighbour as a monster, or their rivals as subhuman, they usually do so because they want to inflict punishment and pain upon them. They create an outlet for their sadism and mask cruelty, as Justice Russell argues. This is one of the biggest problems with certain kinds of religion, because any religion that divides the world into a chosen, God-loved people, and then those who are the outcast sinners or heathens, does so to allow lynching, crusades, and murder. As Pascal put it, 'Men never do evil so completely, and cheerfully, it's when they do it from religious conviction.' Russell's point is that we can all disagree without abusing each other. We can have enemies without killing them. When we reduce people to labels, and divide the world into pure and impure, clean and unclean, righteous and unrighteous, we make the world far more brutal, cruel, and dangerous.

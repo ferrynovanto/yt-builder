@@ -1,0 +1,18 @@
+# Imagine a world where there is no pain, no struggle, and no suffering...
+
+- **Video ID:** `7469785732702358816`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7469785732702358816
+- **Upload Date:** 20250210
+- **Duration:** 89.0s
+- **Views / Likes:** 46700 / 3506
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Imagine a world where there is no pain, no struggle, and no suffering. Where everything is sanitized and we value safety more than adventure. This is what Aldous #Huxley imagined in his 1932 book  #BraveNewWorld , and he thought it was terrifying.  In Huxley's world, if we’re upset about anything at all, we can take Soma, a morphine like drug which will level your mood and create a happy, mindless stupor. But it's unlikely you'll need even this, because this is a place full of easy sex and TV-like feelies, which are an explosion of colour and sound designed to hypnotize you. #marriagee and monogamy are banned because we might fight over our partners, and books are banned because of the ideas they contain. If something is broken or doesn't work properly, then throw it away and just buy a new one. It's not worth the effort to fix it. Life is a never-ending treadmill of easy pleasures and trivialities. It's all small talk and never debate.  But how far away is Huxley's vision? We have more drugs available to us today than at any time in human #history , and we all carry with us a #dopamine gadget, conditioning us to distraction. They’re pocket-sized feelies designed to make us zone out and double tap to like. We'll buy new shoes rather than bothering to research the nearest cobbler and pleasure is quick and easy.  So, Huxley leaves us with a question: Which world would you rather have? One with war, struggle and suffering, but also heroism, #Shakespeare , and #love ? Or one with morphine, small talk, and consumerism, but easy sex, #pleasure , and calm. #philosophy #literature
+
+## Transcript
+
+Imagine a world where there is no pain, no struggle, and no suffering. Where everything is sanitized and we value safety more than adventure. This is what Aldous #Huxley imagined in his 1932 book  #BraveNewWorld , and he thought it was terrifying.  In Huxley's world, if we’re upset about anything at all, we can take Soma, a morphine like drug which will level your mood and create a happy, mindless stupor. But it's unlikely you'll need even this, because this is a place full of easy sex and TV-like feelies, which are an explosion of colour and sound designed to hypnotize you. #marriagee and monogamy are banned because we might fight over our partners, and books are banned because of the ideas they contain. If something is broken or doesn't work properly, then throw it away and just buy a new one. It's not worth the effort to fix it. Life is a never-ending treadmill of easy pleasures and trivialities. It's all small talk and never debate.  But how far away is Huxley's vision? We have more drugs available to us today than at any time in human #history , and we all carry with us a #dopamine gadget, conditioning us to distraction. They’re pocket-sized feelies designed to make us zone out and double tap to like. We'll buy new shoes rather than bothering to research the nearest cobbler and pleasure is quick and easy.  So, Huxley leaves us with a question: Which world would you rather have? One with war, struggle and suffering, but also heroism, #Shakespeare , and #love ? Or one with morphine, small talk, and consumerism, but easy sex, #pleasure , and calm. #philosophy #literature

@@ -1,0 +1,18 @@
+# The problem with any “what would you do?” scenario is that hardly any...
+
+- **Video ID:** `7482318641401203991`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7482318641401203991
+- **Upload Date:** 20250316
+- **Duration:** 89.0s
+- **Views / Likes:** 62000 / 6766
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The problem with any “what would you do?” scenario is that hardly any of us actually know. When we answer these questions, we do so in the calm and rational light of day, but if you ever found yourself in a war zone or in any life-or-death situation, there is very little that is rational. What we think we’ll do now and what we would actually do are worlds apart.  This is a tension explored well in the movie and graphic novel #vforvendetta V for #Vendetta is set in a dystopian future where a totalitarian government called Norsefire runs the country with fear, propaganda, and brutality. Into this comes V, a freedom-fighting #antihero in a #GuyFawkes mask. Near the end of the #movie , V says, “Beneath this mask is more than flesh.” He follows this with, “Beneath this mask, there is an idea, and ideas are bulletproof.” History is punctuated by these real-life courageous examples of individuals who place an idea above their own lives. Almost every #freedom we enjoy today owes itself to an ancestor who fought and died to provide it. Thomas #Jefferson once said, “The tree of liberty must be refreshed from time to time with the blood of patriots and tyrants,” but he was not cackling in bloodthirsty relish. He was admitting that nothing good in life is given. Ideas need constant defending. #MalcolmXwas no stranger to fighting for an idea, and he wrote that "if somebody tells you they believe in freedom but tells you in the next breath what they won’t do to get it, then they don’t believe in freedom." Because the question “What would you die for?” is a very hard question indeed.
+
+## Transcript
+
+The problem with any “what would you do?” scenario is that hardly any of us actually know. When we answer these questions, we do so in the calm and rational light of day, but if you ever found yourself in a war zone or in any life-or-death situation, there is very little that is rational. What we think we’ll do now and what we would actually do are worlds apart.  This is a tension explored well in the movie and graphic novel #vforvendetta V for #Vendetta is set in a dystopian future where a totalitarian government called Norsefire runs the country with fear, propaganda, and brutality. Into this comes V, a freedom-fighting #antihero in a #GuyFawkes mask. Near the end of the #movie , V says, “Beneath this mask is more than flesh.” He follows this with, “Beneath this mask, there is an idea, and ideas are bulletproof.” History is punctuated by these real-life courageous examples of individuals who place an idea above their own lives. Almost every #freedom we enjoy today owes itself to an ancestor who fought and died to provide it. Thomas #Jefferson once said, “The tree of liberty must be refreshed from time to time with the blood of patriots and tyrants,” but he was not cackling in bloodthirsty relish. He was admitting that nothing good in life is given. Ideas need constant defending. #MalcolmXwas no stranger to fighting for an idea, and he wrote that "if somebody tells you they believe in freedom but tells you in the next breath what they won’t do to get it, then they don’t believe in freedom." Because the question “What would you die for?” is a very hard question indeed.

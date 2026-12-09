@@ -1,0 +1,18 @@
+# When you woke up this morning, you woke up to an impossible task. You...
+
+- **Video ID:** `7384808371150458145`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7384808371150458145
+- **Upload Date:** 20240626
+- **Duration:** 82.0s
+- **Views / Likes:** 35700 / 2074
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+When you woke up this morning, you woke up to an impossible task. You were expected to satisfy every single one of your desires. You have to run from pillar to post from sun up to sundown to meet all of your whims. And each time you satisfy a desire, your brain will deign to sprinkle a little sugar your way. A kick of dopamine. A wave of serotonin. Pleasure hormones for being a good little lab rat.  According to Buddhism, this is a fool's game. It's an unwinnable game. In #Buddhism the craving we have for things is known as ‘taṇhā.’ It might be the craving for a drink of water, but also to punch the annoying coworker who always puts you down. It's the desire to sleep in past your alarm clock but it's also the look you gave that good-looking person on the subway. The problem that the #Buddha pointed out is that while you might sate one desire, you can never sate all of your desires. Every day is like an impossible whack-a-mole with a million desires in every moment. Even if we had all the time in the universe and the wealth of Elon Musk, we could never be able to satisfy our taṇhā. It's like drinking salted water; It might feel very good, but it leaves you wanting more and more and more.  The solution is to abandon #taṇha altogether. Get rid of your desires. But this is no easy thing to do and requires the Eightfold Path. But the first step is recognizing that the dice are rigged, that you can never satisfy all of your desires and that if you are to be #happy it must be found outside of your craving. So, meditate, reflect, and look deeper. #philosophy #thegoodlife #wisdom
+
+## Transcript
+
+When you woke up this morning, you woke up to an impossible task. You were expected to satisfy every single one of your desires. You have to run from pillar to post from sun up to sundown to meet all of your whims. And each time you satisfy a desire, your brain will deign to sprinkle a little sugar your way. A kick of dopamine. A wave of serotonin. Pleasure hormones for being a good little lab rat.  According to Buddhism, this is a fool's game. It's an unwinnable game. In #Buddhism the craving we have for things is known as ‘taṇhā.’ It might be the craving for a drink of water, but also to punch the annoying coworker who always puts you down. It's the desire to sleep in past your alarm clock but it's also the look you gave that good-looking person on the subway. The problem that the #Buddha pointed out is that while you might sate one desire, you can never sate all of your desires. Every day is like an impossible whack-a-mole with a million desires in every moment. Even if we had all the time in the universe and the wealth of Elon Musk, we could never be able to satisfy our taṇhā. It's like drinking salted water; It might feel very good, but it leaves you wanting more and more and more.  The solution is to abandon #taṇha altogether. Get rid of your desires. But this is no easy thing to do and requires the Eightfold Path. But the first step is recognizing that the dice are rigged, that you can never satisfy all of your desires and that if you are to be #happy it must be found outside of your craving. So, meditate, reflect, and look deeper. #philosophy #thegoodlife #wisdom

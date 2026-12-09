@@ -1,0 +1,18 @@
+# In 2017, a pair of students pulled a #prank at the #SanFrancisco #Mod...
+
+- **Video ID:** `7419983636448988449`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7419983636448988449
+- **Upload Date:** 20241004
+- **Duration:** 88.0s
+- **Views / Likes:** 99100 / 6902
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+In 2017, a pair of students pulled a #prank at the #SanFrancisco #ModernArt Gallery. They found an empty space set against a white wall, and they put down a pair of glasses. Within a few hours, people thought that the glasses were art. People gathered closely to take photos of the glasses. They debated what the glasses represent. What the prank shows is how easily we’re told what to see.  And it's a good way to introduce Jacques Rancière’s idea of the ‘distribution of the sensible.’  According to Rancière, society will tell us what should be visible or not, and what should be enjoyed or not. A museum will lay a rope around an artwork and say, ‘Look, this is to be enjoyed.’ But it's not just the physical act of seeing, but how we talk about things, too. Societal structures will lay out the rules for how and when we should talk about things.  But Rancière’s idea goes beyond art. He argues that our #political judgments are also narrowly defined. Right-wing and left-wing #media might differ in many ways, but they all operate within a range of normal and acceptable discourse.  Likewise, our values in life are defined by this ’distribution of the sensible.’ For example, why do we judge a country by GDP? Why does a certain career path make you a celebrity and others not? Why is your wardrobe predominantly the same range of shades and designs?  At some point, certain parts of our life are roped off and given a neon sign saying look here! But sometimes it's good to look beyond what we're told to see and explore the world just a bit. #postmodern #frenchphilosophy
+
+## Transcript
+
+In 2017, a pair of students pulled a #prank at the #SanFrancisco #ModernArt Gallery. They found an empty space set against a white wall, and they put down a pair of glasses. Within a few hours, people thought that the glasses were art. People gathered closely to take photos of the glasses. They debated what the glasses represent. What the prank shows is how easily we’re told what to see.  And it's a good way to introduce Jacques Rancière’s idea of the ‘distribution of the sensible.’  According to Rancière, society will tell us what should be visible or not, and what should be enjoyed or not. A museum will lay a rope around an artwork and say, ‘Look, this is to be enjoyed.’ But it's not just the physical act of seeing, but how we talk about things, too. Societal structures will lay out the rules for how and when we should talk about things.  But Rancière’s idea goes beyond art. He argues that our #political judgments are also narrowly defined. Right-wing and left-wing #media might differ in many ways, but they all operate within a range of normal and acceptable discourse.  Likewise, our values in life are defined by this ’distribution of the sensible.’ For example, why do we judge a country by GDP? Why does a certain career path make you a celebrity and others not? Why is your wardrobe predominantly the same range of shades and designs?  At some point, certain parts of our life are roped off and given a neon sign saying look here! But sometimes it's good to look beyond what we're told to see and explore the world just a bit. #postmodern #frenchphilosophy

@@ -1,0 +1,18 @@
+# Happy Fathers’ Day to everyone. I have an amazing father and I love m...
+
+- **Video ID:** `7381134767980432673`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7381134767980432673
+- **Upload Date:** 20240616
+- **Duration:** 80.0s
+- **Views / Likes:** 4883 / 223
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Happy Fathers’ Day to everyone. I have an amazing father and I love my him very much. There's a quote that I like which says that ‘children are great imitators, so give them something great to imitate.’ Because however much #children might ignore what you say, and however often they'll challenge rebel, and subvert whatever you want, they will take form in your shadow. Your way of living is the default and how you talk, walk, play, cry, laugh, and love becomes the normal.  #Mencius was a Confucian sage who emphasised the role of the moral exemplar. And for him, that was the parent, who should support and guide us in becoming a good person. Do not try to be who your parents wanted you to be, but try to be the kind of person you want the children of today to see and to become. Mencius compared the parents’ role to that of a #tree trunk supporting its branches. So, the branches grow, bud and flower in an explosion of brilliance, but they only do so thanks to the stolid, reliable presence of the trunk. As Mencius wrote, ‘When the root is firm, the branches will flourish.’ A #parent is a sanctuary and a refuge. It is the safe place in which a child can experiment, learn, and so grow.  It's not so common these days to believe that we have an innately calibrated moral compass, or that evolution has bestowed upon us a universal conscience. Our morality, and our sense of right and wrong, and how we should and should not behave has to come from somewhere. And it doesn't take a cigar chomping psychoanalyst to recognize the role of parents in that formulation. #philosophy #confucius #fathersday #children
+
+## Transcript
+
+Happy Fathers’ Day to everyone. I have an amazing father and I love my him very much. There's a quote that I like which says that ‘children are great imitators, so give them something great to imitate.’ Because however much #children might ignore what you say, and however often they'll challenge rebel, and subvert whatever you want, they will take form in your shadow. Your way of living is the default and how you talk, walk, play, cry, laugh, and love becomes the normal.  #Mencius was a Confucian sage who emphasised the role of the moral exemplar. And for him, that was the parent, who should support and guide us in becoming a good person. Do not try to be who your parents wanted you to be, but try to be the kind of person you want the children of today to see and to become. Mencius compared the parents’ role to that of a #tree trunk supporting its branches. So, the branches grow, bud and flower in an explosion of brilliance, but they only do so thanks to the stolid, reliable presence of the trunk. As Mencius wrote, ‘When the root is firm, the branches will flourish.’ A #parent is a sanctuary and a refuge. It is the safe place in which a child can experiment, learn, and so grow.  It's not so common these days to believe that we have an innately calibrated moral compass, or that evolution has bestowed upon us a universal conscience. Our morality, and our sense of right and wrong, and how we should and should not behave has to come from somewhere. And it doesn't take a cigar chomping psychoanalyst to recognize the role of parents in that formulation. #philosophy #confucius #fathersday #children

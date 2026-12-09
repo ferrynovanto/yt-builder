@@ -1,0 +1,18 @@
+# Somebody is having a heart attack on a plane. And so the steward says...
+
+- **Video ID:** `7484649412627680534`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7484649412627680534
+- **Upload Date:** 20250322
+- **Duration:** 89.0s
+- **Views / Likes:** 62400 / 5638
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Somebody is having a heart attack on a plane. And so the steward says, "Is there a doctor on board?"  Somebody raises their hand and walks to the front, but then just sits there and stares into space.  "What are you doing? Why aren’t you helping them?" the steward says.  "Oh, I’m not a medical doctor. I’m a #philosopher " "A philosopher?! But he’s dying!"  The philosopher pauses meaningfully.  "But did he ever truly live?" The joke pokes fun at one of the most famous quotations in all of philosophy, and it comes from #socrates : "The unexamined life is not worth living."  Next week is the start of the #British Philosophy Fortnight in the UK, and as part of the awareness, asking why it is that philosophy is important. Why is the examined life so important? Well, I think there are three reasons.  First, if you want to live a full and meaningful life, you have to know as much as possible about yourself and about others. You have to know what you value. You have to know what makes you happy, and you have to discover what gets you out of bed in the morning. Second, the process of doing philosophy reveals truths that lie buried. When you talk, discuss, and debate, you occasionally find a glimmer of insight that can utterly upend and reorientate how you live your life.  Finally, not least for me, philosophy is fun. There is a great and lasting intellectual pleasure that comes from discussing ideas with people, and philosophising with others will bring you closer to them. I am proud to support the British Philosophy Fortnight, and I hope we can all do a bit more philosophy more often.
+
+## Transcript
+
+Somebody is having a heart attack on a plane. And so the steward says, "Is there a doctor on board?"  Somebody raises their hand and walks to the front, but then just sits there and stares into space.  "What are you doing? Why aren’t you helping them?" the steward says.  "Oh, I’m not a medical doctor. I’m a #philosopher " "A philosopher?! But he’s dying!"  The philosopher pauses meaningfully.  "But did he ever truly live?" The joke pokes fun at one of the most famous quotations in all of philosophy, and it comes from #socrates : "The unexamined life is not worth living."  Next week is the start of the #British Philosophy Fortnight in the UK, and as part of the awareness, asking why it is that philosophy is important. Why is the examined life so important? Well, I think there are three reasons.  First, if you want to live a full and meaningful life, you have to know as much as possible about yourself and about others. You have to know what you value. You have to know what makes you happy, and you have to discover what gets you out of bed in the morning. Second, the process of doing philosophy reveals truths that lie buried. When you talk, discuss, and debate, you occasionally find a glimmer of insight that can utterly upend and reorientate how you live your life.  Finally, not least for me, philosophy is fun. There is a great and lasting intellectual pleasure that comes from discussing ideas with people, and philosophising with others will bring you closer to them. I am proud to support the British Philosophy Fortnight, and I hope we can all do a bit more philosophy more often.

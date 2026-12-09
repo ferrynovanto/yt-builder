@@ -1,0 +1,18 @@
+# For all of the many wonders of physics, its conclusions are pretty de...
+
+- **Video ID:** `7413363155419548961`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7413363155419548961
+- **Upload Date:** 20240911
+- **Duration:** 91.0s
+- **Views / Likes:** 36100 / 2215
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+For all of the many wonders of physics, its conclusions are pretty depressing. Because #physics teaches us that nothing is beyond its iron fist. Nothing and no one can operate outside of the universal laws of nature. The sway of the leaves, the breeze on your face, and the nerves in your skin are all bound up by the laws of #science   And if your entire #brain and body is just another puppet to physics, what does it mean to say that you have #freewill? This is what Laplace talks about with his demon.  #Laplace asks us to imagine a being of such supreme #intelligence that it knows every possible fact about the universe, it knows everything there is to know about every particle there is. Now, if physics can offer a full account of how these particles interact and behave, Laplace postulated that this #demon could use its intellect to predict every future event with 100% accuracy. If a demon knows everything that exists and also knows all of the laws of physics, what's to stop it from knowing how everything will be?  The demon will know that when a butterfly flaps its wings, it'll cause a hurricane over there. It'll know how a sea bed becomes a mountain, and it'll know how a planet will eventually give rise to carbon-based lifeforms.  The demon will see the cells making a foetus, a foetus becoming a boy, a boy's brain learning from a closed world, and that boy becoming a man who is talking to you right now. And it was always going to be this way.  So, in the #scientific world, and with Laplace's demon hovering about, what does it actually mean to have free will? #philosophy
+
+## Transcript
+
+For all of the many wonders of physics, its conclusions are pretty depressing. Because #physics teaches us that nothing is beyond its iron fist. Nothing and no one can operate outside of the universal laws of nature. The sway of the leaves, the breeze on your face, and the nerves in your skin are all bound up by the laws of #science   And if your entire #brain and body is just another puppet to physics, what does it mean to say that you have #freewill? This is what Laplace talks about with his demon.  #Laplace asks us to imagine a being of such supreme #intelligence that it knows every possible fact about the universe, it knows everything there is to know about every particle there is. Now, if physics can offer a full account of how these particles interact and behave, Laplace postulated that this #demon could use its intellect to predict every future event with 100% accuracy. If a demon knows everything that exists and also knows all of the laws of physics, what's to stop it from knowing how everything will be?  The demon will know that when a butterfly flaps its wings, it'll cause a hurricane over there. It'll know how a sea bed becomes a mountain, and it'll know how a planet will eventually give rise to carbon-based lifeforms.  The demon will see the cells making a foetus, a foetus becoming a boy, a boy's brain learning from a closed world, and that boy becoming a man who is talking to you right now. And it was always going to be this way.  So, in the #scientific world, and with Laplace's demon hovering about, what does it actually mean to have free will? #philosophy

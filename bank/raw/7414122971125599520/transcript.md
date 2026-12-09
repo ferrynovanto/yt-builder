@@ -1,0 +1,18 @@
+# I have a special relationship with a tree. I use that word,’relations...
+
+- **Video ID:** `7414122971125599520`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7414122971125599520
+- **Upload Date:** 20240913
+- **Duration:** 91.0s
+- **Views / Likes:** 19000 / 1259
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+I have a special relationship with a tree. I use that word,’relationship,’ very carefully. The tree in question is a vast, centuries-old chestnut #tree and it dwarfs everything nearby. My four-year-old son has taken to calling it ‘Our Guardian Tree,’ because we say it’ll protect him from bad dreams, and so far it has. When I find myself suffocating inside my head, I will often attend Our Guardian Tree. It’ll usually push its roots inside my densely packed thoughts and loosen the soil a bit. That word, ‘attending,’ is not a common one. And when the philosopher Iris #Murdoch says ‘attending to things,’ it’s different to simply seeing them. Murdoch refers to it as a ‘just and loving gaze’ that involves a kind of unselfing. When you attend to something, you leave behind your own life and your own problems to reorientate yourself entirely to focus on what’s in front of you. No roaming eyes or cheeky glances at your phone. Attending is undistracted focus. It’s a kind of gift. It’s that sounds a lot like #love; it’s not without cause. Because Murdoch believes that attending to someone is the first step to loving them. In a recent essay I wrote in collaboration with Commune, I explore how far we can attend to things. Yes, we attend our loved ones, but we can also attend the #natural world. To love a tree is an odd thing to say, and that’s because we don’t talk like that anymore. We don’t #animate the world, and we don’t ensoul it. And in my opinion, I think we’re much worse off because of it. #philosophy #phenomenology #relationships #nature #getoutdoors
+
+## Transcript
+
+I have a special relationship with a tree. I use that word,’relationship,’ very carefully. The tree in question is a vast, centuries-old chestnut #tree and it dwarfs everything nearby. My four-year-old son has taken to calling it ‘Our Guardian Tree,’ because we say it’ll protect him from bad dreams, and so far it has. When I find myself suffocating inside my head, I will often attend Our Guardian Tree. It’ll usually push its roots inside my densely packed thoughts and loosen the soil a bit. That word, ‘attending,’ is not a common one. And when the philosopher Iris #Murdoch says ‘attending to things,’ it’s different to simply seeing them. Murdoch refers to it as a ‘just and loving gaze’ that involves a kind of unselfing. When you attend to something, you leave behind your own life and your own problems to reorientate yourself entirely to focus on what’s in front of you. No roaming eyes or cheeky glances at your phone. Attending is undistracted focus. It’s a kind of gift. It’s that sounds a lot like #love; it’s not without cause. Because Murdoch believes that attending to someone is the first step to loving them. In a recent essay I wrote in collaboration with Commune, I explore how far we can attend to things. Yes, we attend our loved ones, but we can also attend the #natural world. To love a tree is an odd thing to say, and that’s because we don’t talk like that anymore. We don’t #animate the world, and we don’t ensoul it. And in my opinion, I think we’re much worse off because of it. #philosophy #phenomenology #relationships #nature #getoutdoors

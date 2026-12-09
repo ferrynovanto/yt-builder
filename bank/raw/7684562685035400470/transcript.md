@@ -1,0 +1,18 @@
+# You don't need to look to the stars to find an alien intelligence. Yo...
+
+- **Video ID:** `7684562685035400470`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7684562685035400470
+- **Upload Date:** 20260912
+- **Duration:** 90.0s
+- **Views / Likes:** 36200 / 3470
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You don't need to look to the stars to find an alien intelligence. You don't need to invent Jabba the Hutt or the Klingon, because according to Peter Godfrey-Smith, in his book Other Minds, you can find an alien intelligence here on Earth, in our oceans. You can find it in cephalopods.  Humans are a highly centralised intelligence with a vertebrate nervous system. We have a brain connected to a spinal cord, with our nerves spanning out across our body. The brain does an enormous amount of processing and coordination. And so, we experience ourselves as this unified self in command of all of these moving parts.  Cephalopods, though, arrived at their intelligence via a different evolutionary path. Their intelligence is distributed throughout their body, and an octopus's limbs can technically have a will of their own. They can think for themselves, and they can behave quite independently of any central governor. They can do their own thing, though, in practice, they tend to listen to the brain because it's better to coordinate most of the time.  Looking at other minds is a great way to understand our own. For example, Godfrey-Smith argues that our consciousness might have arisen for the need of the brain to coordinate our internal and external environments. It's a kind of sensory loop.  So, if you ever do meet an alien life form, it's almost certainly going to be different to the ones we imagine in science fiction, because we project our own intelligence onto what we create, and we are only one kind of intelligence. So, we should all watch the movie Arrival because. It's great.
+
+## Transcript
+
+You don't need to look to the stars to find an alien intelligence. You don't need to invent Jabba the Hutt or the Klingon, because according to Peter Godfrey-Smith, in his book Other Minds, you can find an alien intelligence here on Earth, in our oceans. You can find it in cephalopods.  Humans are a highly centralised intelligence with a vertebrate nervous system. We have a brain connected to a spinal cord, with our nerves spanning out across our body. The brain does an enormous amount of processing and coordination. And so, we experience ourselves as this unified self in command of all of these moving parts.  Cephalopods, though, arrived at their intelligence via a different evolutionary path. Their intelligence is distributed throughout their body, and an octopus's limbs can technically have a will of their own. They can think for themselves, and they can behave quite independently of any central governor. They can do their own thing, though, in practice, they tend to listen to the brain because it's better to coordinate most of the time.  Looking at other minds is a great way to understand our own. For example, Godfrey-Smith argues that our consciousness might have arisen for the need of the brain to coordinate our internal and external environments. It's a kind of sensory loop.  So, if you ever do meet an alien life form, it's almost certainly going to be different to the ones we imagine in science fiction, because we project our own intelligence onto what we create, and we are only one kind of intelligence. So, we should all watch the movie Arrival because. It's great.

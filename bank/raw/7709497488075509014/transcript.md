@@ -1,0 +1,17 @@
+# If somebody insults you, you do not have to react. You do not have to...
+
+- **Video ID:** `7709497488075509014`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7709497488075509014
+- **Upload Date:** 20261118
+- **Duration:** 94.0s
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+If somebody insults you, you do not have to react. You do not have to get upset or angry. And there is an ancient technique that you can use to deal with the rude or the mean people in your life. Two and a half thousand years ago, a man stormed up to the Buddha and called him every name under the sun. But the Buddha waited patiently and then asked him a question. He said, ‘If you put food out on a table and the guest doesn't eat it, who owns the food?’ ‘Well, of course I own the food,’ the man said. ‘So too with insults,’ the Buddha said. ‘You've laid them out on the table, and I will not accept them. They are yours to keep.’ It's all to do with what an insult is trying to do. An insult is when somebody is trying to make you see yourself a certain way: that you are small, you are stupid and you are worthless. They create a costume and they want you to wear it home. And it often works, because we internalise those insults and we feel sad and angry. But the Buddha points out that you don't have to accept that narrative. You can turn down the costume, and you can leave the insult in the air, where it will evaporate. Of course, some insults sting because they might contain a hard truth we do not want to hear, or they might reflect a problem in a relationship. Who says something is just as important as what they say. But you are still in control of how you take what they say. And so the next time somebody lays out an insult on the table, don't eat it and don't throw it back. Just simply say, ‘No, thank you. That is yours to keep.’
+
+## Transcript
+
+If somebody insults you, you do not have to react. You do not have to get upset or angry. And there is an ancient technique that you can use to deal with the rude or the mean people in your life. Two and a half thousand years ago, a man stormed up to the Buddha and called him every name under the sun. But the Buddha waited patiently and then asked him a question. He said, ‘If you put food out on a table and the guest doesn't eat it, who owns the food?’ ‘Well, of course I own the food,’ the man said. ‘So too with insults,’ the Buddha said. ‘You've laid them out on the table, and I will not accept them. They are yours to keep.’ It's all to do with what an insult is trying to do. An insult is when somebody is trying to make you see yourself a certain way: that you are small, you are stupid and you are worthless. They create a costume and they want you to wear it home. And it often works, because we internalise those insults and we feel sad and angry. But the Buddha points out that you don't have to accept that narrative. You can turn down the costume, and you can leave the insult in the air, where it will evaporate. Of course, some insults sting because they might contain a hard truth we do not want to hear, or they might reflect a problem in a relationship. Who says something is just as important as what they say. But you are still in control of how you take what they say. And so the next time somebody lays out an insult on the table, don't eat it and don't throw it back. Just simply say, ‘No, thank you. That is yours to keep.’

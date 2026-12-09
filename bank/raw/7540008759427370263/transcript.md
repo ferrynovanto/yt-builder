@@ -1,0 +1,18 @@
+# If you want to be better today than you were yesterday, you can try W...
+
+- **Video ID:** `7540008759427370263`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7540008759427370263
+- **Upload Date:** 20250818
+- **Duration:** 79.0s
+- **Views / Likes:** 39800 / 2992
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+If you want to be better today than you were yesterday, you can try Waking Up for free via the code in my bio. Honestly, it's time well spent. Here's this week's transcript: ----- The Stoic philosopher Seneca argued that none of us will ever be perfect. There is no such thing as the perfectly wise, hardworking, resilient, or even happy individual. In fact, the pursuit and obsession with perfection is itself damaging, because tilting at windmills and chasing rainbows will always lead to disappointment. It's easier to quit when you know there's no chance of winning.  Instead of being perfect, Seneca thought we should aim to be better. We should devote a bit of time and effort each day to be better today than we were yesterday.I hear Seneca's wisdom a lot these days as I open one of my favourite apps. It's called Waking Up, and it's created by Sam Harris, a man who knows his philosophy as much as his neuroscience, and it's intentionally designed to make us a bit better every day.  Waking Up is not only about meditation — although you can find meditation if you want — it's about sitting down and deciding how and where you want to improve.It might be that you want to develop your moral character with Rutger Bregman, or how to attend to the world better with David Whyte, or understand the mechanisms of resilience with Amanda Knox. You choose how you want to be better, and you walk towards that vision of yourself.  So, if you want to be better today than you were yesterday, there is a code to try the app for free in my bio. If you do, let me know how you get on. I'd love to hear what nooks of the app you would recommend.
+
+## Transcript
+
+If you want to be better today than you were yesterday, you can try Waking Up for free via the code in my bio. Honestly, it's time well spent. Here's this week's transcript: ----- The Stoic philosopher Seneca argued that none of us will ever be perfect. There is no such thing as the perfectly wise, hardworking, resilient, or even happy individual. In fact, the pursuit and obsession with perfection is itself damaging, because tilting at windmills and chasing rainbows will always lead to disappointment. It's easier to quit when you know there's no chance of winning.  Instead of being perfect, Seneca thought we should aim to be better. We should devote a bit of time and effort each day to be better today than we were yesterday.I hear Seneca's wisdom a lot these days as I open one of my favourite apps. It's called Waking Up, and it's created by Sam Harris, a man who knows his philosophy as much as his neuroscience, and it's intentionally designed to make us a bit better every day.  Waking Up is not only about meditation — although you can find meditation if you want — it's about sitting down and deciding how and where you want to improve.It might be that you want to develop your moral character with Rutger Bregman, or how to attend to the world better with David Whyte, or understand the mechanisms of resilience with Amanda Knox. You choose how you want to be better, and you walk towards that vision of yourself.  So, if you want to be better today than you were yesterday, there is a code to try the app for free in my bio. If you do, let me know how you get on. I'd love to hear what nooks of the app you would recommend.

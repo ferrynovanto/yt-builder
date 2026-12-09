@@ -1,0 +1,18 @@
+# One of the first things that any artist will learn is the ‘rule of th...
+
+- **Video ID:** `7467563038648913185`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7467563038648913185
+- **Upload Date:** 20250204
+- **Duration:** 89.0s
+- **Views / Likes:** 45600 / 3291
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+One of the first things that any artist will learn is the ‘rule of thirds.’ The rule of thirds is where you divide your artwork into three, and you decide where you want people to focus it. It’s seen in #photography , classic paintings, and in #fashion . But the rule of thirds is just one example of ‘formalism’ in the philosophy of art. #Formalism is the idea that we can explain why anything is beautiful by pointing at the various technical elements that make it up. Most #philosophers accept a degree of formalism, but Marcus du Sautoy is an extreme kind of formalist because he believes that beauty can be explained almost entirely by mathematics. Du Sautoy believes that the universe is made up of structures, and #mathematics is the language that we have to express those structures. And beauty, as part of the universe, is no different. We find things beautiful because it alludes to or expresses the underlying structures. Here are two examples of the mathematics of #beauty . First, the golden ratio. #Mozart , da Vinci, Debussy and Bartok all loved the idea of the golden ratio. It's found regularly in nature, and using it can make an artwork feel natural and calming. Second, poets and writers like #Shakespeare have great fun with beat. Shakespeare is famous for writing in iambic pentameter, but many lines, including his most famous ‘To be or not to be,’ will add a jarring, startling extra beat. It's maths in art and it works. So, do you think that art can be explained by maths or its formal techniques, or do you think there is something to beauty which goes beyond all human languages? #philosophy #art #aesthetics
+
+## Transcript
+
+One of the first things that any artist will learn is the ‘rule of thirds.’ The rule of thirds is where you divide your artwork into three, and you decide where you want people to focus it. It’s seen in #photography , classic paintings, and in #fashion . But the rule of thirds is just one example of ‘formalism’ in the philosophy of art. #Formalism is the idea that we can explain why anything is beautiful by pointing at the various technical elements that make it up. Most #philosophers accept a degree of formalism, but Marcus du Sautoy is an extreme kind of formalist because he believes that beauty can be explained almost entirely by mathematics. Du Sautoy believes that the universe is made up of structures, and #mathematics is the language that we have to express those structures. And beauty, as part of the universe, is no different. We find things beautiful because it alludes to or expresses the underlying structures. Here are two examples of the mathematics of #beauty . First, the golden ratio. #Mozart , da Vinci, Debussy and Bartok all loved the idea of the golden ratio. It's found regularly in nature, and using it can make an artwork feel natural and calming. Second, poets and writers like #Shakespeare have great fun with beat. Shakespeare is famous for writing in iambic pentameter, but many lines, including his most famous ‘To be or not to be,’ will add a jarring, startling extra beat. It's maths in art and it works. So, do you think that art can be explained by maths or its formal techniques, or do you think there is something to beauty which goes beyond all human languages? #philosophy #art #aesthetics

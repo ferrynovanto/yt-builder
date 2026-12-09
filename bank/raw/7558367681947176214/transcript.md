@@ -1,0 +1,18 @@
+# In the Iliad, Achilles is given a choice: would he rather have a quie...
+
+- **Video ID:** `7558367681947176214`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7558367681947176214
+- **Upload Date:** 20251007
+- **Duration:** 90.0s
+- **Views / Likes:** 202000 / 18800
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+In the Iliad, Achilles is given a choice: would he rather have a quiet and long life that is quickly forgotten, or a short life with immortal fame? If you were given the same choice, what would you pick? The writer Ernest Hemingway is often credited with saying that everyone has two deaths. The first is when they are buried in the ground, and the second is the last time somebody mentions their name.  In this way, some people can be immortal.  The point is that while we all must die, our legends can live on through what Ernest Becker called immortality projects. When people name a building, an invention, or a discovery after themselves, they are seeking immortality projects. The idea is to plant a tree, the shade of which you will never enjoy.  But for Becker, the most common example of an immortality project is when people have children. People seek immortality through the genes of their progeny.  But despite our best efforts, all humans will die—your children, your grandchildren, and your millennia descendants. And so, when we seek these immortality projects, we are only postponing the inevitable. At the very least, a sun will eventually supernova, destroying the entire planet. But I suspect that the tree you planted will die long before that.  Still, there is a small glimmer of hope, and that’s to see your actions as a tiny drop in the vast, swirling ocean of the universe. No matter what comes after us, the fact of our existence cannot be taken away. I would always have made this video, and you will always have watched it. And in this, we are bound together in the forever story of the universe.
+
+## Transcript
+
+In the Iliad, Achilles is given a choice: would he rather have a quiet and long life that is quickly forgotten, or a short life with immortal fame? If you were given the same choice, what would you pick? The writer Ernest Hemingway is often credited with saying that everyone has two deaths. The first is when they are buried in the ground, and the second is the last time somebody mentions their name.  In this way, some people can be immortal.  The point is that while we all must die, our legends can live on through what Ernest Becker called immortality projects. When people name a building, an invention, or a discovery after themselves, they are seeking immortality projects. The idea is to plant a tree, the shade of which you will never enjoy.  But for Becker, the most common example of an immortality project is when people have children. People seek immortality through the genes of their progeny.  But despite our best efforts, all humans will die—your children, your grandchildren, and your millennia descendants. And so, when we seek these immortality projects, we are only postponing the inevitable. At the very least, a sun will eventually supernova, destroying the entire planet. But I suspect that the tree you planted will die long before that.  Still, there is a small glimmer of hope, and that’s to see your actions as a tiny drop in the vast, swirling ocean of the universe. No matter what comes after us, the fact of our existence cannot be taken away. I would always have made this video, and you will always have watched it. And in this, we are bound together in the forever story of the universe.

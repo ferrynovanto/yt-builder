@@ -1,0 +1,18 @@
+# The fundamental #forces are some of the most remarkable things we tak...
+
+- **Video ID:** `7394433878552890656`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7394433878552890656
+- **Upload Date:** 20240722
+- **Duration:** 87.0s
+- **Views / Likes:** 24100 / 1121
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The fundamental #forces are some of the most remarkable things we take for granted. They are like a structural lattice that runs through everything. Everything that could possibly be is wound up and tied together by these forces. Humans are just as much a part of this lattice as deep-sea fish, sound waves, and #stardust thousands of galaxies away. We are all united by forces.  This is a good way to introduce Spinoza's ‘monism.’  Around the same time as Spinoza, #Descartes was making his name by arguing that the universe is made up of three: physical stuff, mental stuff, and #God . But #Spinoza disagreed. Because, he argued, if we're to make sense of anything – if the idea of substance is to be intelligible – we have to be a part of it. We must be related to this substance in some way. Spinoza's answer, therefore, is to say that all of nature must be the same fundamental substance, including things like our thoughts.  This substance takes form in many different ways in what he calls ‘modes,’ but everything is still, at its core, the same thing. We are physical, mental, but we are also divine. But so is everything. Everything is the same substance, and this is called ‘monism.’  Spinoza believed that the reason why we don't recognize this universal substance is because of our fallible, narrow minded human condition; our short-sightedness fails to see the full picture. But it's interesting that the more that we learn about #science , the more we see that things are starting to join up. We are starting to see the totality amid the fragments. #philosophy #physics #metaphysics
+
+## Transcript
+
+The fundamental #forces are some of the most remarkable things we take for granted. They are like a structural lattice that runs through everything. Everything that could possibly be is wound up and tied together by these forces. Humans are just as much a part of this lattice as deep-sea fish, sound waves, and #stardust thousands of galaxies away. We are all united by forces.  This is a good way to introduce Spinoza's ‘monism.’  Around the same time as Spinoza, #Descartes was making his name by arguing that the universe is made up of three: physical stuff, mental stuff, and #God . But #Spinoza disagreed. Because, he argued, if we're to make sense of anything – if the idea of substance is to be intelligible – we have to be a part of it. We must be related to this substance in some way. Spinoza's answer, therefore, is to say that all of nature must be the same fundamental substance, including things like our thoughts.  This substance takes form in many different ways in what he calls ‘modes,’ but everything is still, at its core, the same thing. We are physical, mental, but we are also divine. But so is everything. Everything is the same substance, and this is called ‘monism.’  Spinoza believed that the reason why we don't recognize this universal substance is because of our fallible, narrow minded human condition; our short-sightedness fails to see the full picture. But it's interesting that the more that we learn about #science , the more we see that things are starting to join up. We are starting to see the totality amid the fragments. #philosophy #physics #metaphysics

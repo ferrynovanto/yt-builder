@@ -1,0 +1,18 @@
+# The law of reversed effort is an idea first coined by the writer Aldo...
+
+- **Video ID:** `7502049303012166934`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7502049303012166934
+- **Upload Date:** 20250508
+- **Duration:** 88.0s
+- **Views / Likes:** 105700 / 7231
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The law of reversed effort is an idea first coined by the writer Aldous #Huxley , but it's the reworking of an ancient idea found in many traditions, such as #Stoicism and #Daoism . The basic idea is that the more you try to do some things, the more you will fail at them. Here's an example. Imagine you were lying in bed, staring at the ceiling, desperately willing yourself to sleep. You've been like that for hours, and so you shut your eyes and you say to yourself, 'Go to sleep.' You force your body into such a relaxed state that surely slumber must follow. But of course, nothing happens. You cannot will yourself to go to sleep. #Sleep is something that happens to those who let their mind wander, and those who focus on anything but the sleep itself. This is how Huxley describes the law of reversed effort: 'The harder we try with the conscious will to do something, the less we shall succeed. Proficiency comes only to those who have learned the paradoxical art of doing and not doing, or combining relaxation with activity, of #lettinggo as a person in order that some unknown quantity may take hold.' There are many moments in life when trying harder will actually make things worse. If you have a mosquito bite, a nosebleed, or a broken bone, then you let it be. Because picking, probing, and meddling will exacerbate an existing problem. And the same is often true in life. Sometimes a relationship, a job, or a new home demands an element of reversed effort. So, when have you tried it? When have you tried to let go of something, and found things much better for it? #psychology #wuwei #philosophy
+
+## Transcript
+
+The law of reversed effort is an idea first coined by the writer Aldous #Huxley , but it's the reworking of an ancient idea found in many traditions, such as #Stoicism and #Daoism . The basic idea is that the more you try to do some things, the more you will fail at them. Here's an example. Imagine you were lying in bed, staring at the ceiling, desperately willing yourself to sleep. You've been like that for hours, and so you shut your eyes and you say to yourself, 'Go to sleep.' You force your body into such a relaxed state that surely slumber must follow. But of course, nothing happens. You cannot will yourself to go to sleep. #Sleep is something that happens to those who let their mind wander, and those who focus on anything but the sleep itself. This is how Huxley describes the law of reversed effort: 'The harder we try with the conscious will to do something, the less we shall succeed. Proficiency comes only to those who have learned the paradoxical art of doing and not doing, or combining relaxation with activity, of #lettinggo as a person in order that some unknown quantity may take hold.' There are many moments in life when trying harder will actually make things worse. If you have a mosquito bite, a nosebleed, or a broken bone, then you let it be. Because picking, probing, and meddling will exacerbate an existing problem. And the same is often true in life. Sometimes a relationship, a job, or a new home demands an element of reversed effort. So, when have you tried it? When have you tried to let go of something, and found things much better for it? #psychology #wuwei #philosophy

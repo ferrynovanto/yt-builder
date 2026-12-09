@@ -1,0 +1,18 @@
+# A lot is said about #truth these days, because it's often thought tha...
+
+- **Video ID:** `7422541588460473633`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7422541588460473633
+- **Upload Date:** 20241006
+- **Duration:** 86.0s
+- **Views / Likes:** 25100 / 1650
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A lot is said about #truth these days, because it's often thought that we live in a post-truth world where facts don't matter. But if you say to somebody ‘That's not true!’ then that means something to most people. Because most people care about the truth and they care about being seen as truthful. But the problem is an ancient one, and it's when Pontius Pilate turns to Jesus and says, ‘What is truth?’ #Jesus voices no answer, but many philosophers have. One of the most common answers is known as the ‘correspondence #theory of truth.’ The correspondence theory of truth says something is true if it matches up with the real world. #Aristotle laid the groundwork, but #Aquinas states it most clearly when he says ‘A judgment is said to be true when it conforms to the external reality.’ The correspondence theory of truth essentially divides truth into two. First, there's a statement or judgment, such as ‘Jonny has brown hair.’ And then there is the fact or state of affairs, which is known as the truth maker. In this case, the fact that Jonny has brown hair. Of course there are problems with this, and the first is that it seems to limit truth only to the sciences or that which can be experienced. It says nothing about #moral facts or #religious facts. The second is how we can access this world of facts, because there is no objective way to tell that our sentences are conforming with a real world. For all that the correspondence theory is commonsense and practical, and having our statements match up with the facts should be more important than ever. #epistemology #metaphysics #logic #philosophy
+
+## Transcript
+
+A lot is said about #truth these days, because it's often thought that we live in a post-truth world where facts don't matter. But if you say to somebody ‘That's not true!’ then that means something to most people. Because most people care about the truth and they care about being seen as truthful. But the problem is an ancient one, and it's when Pontius Pilate turns to Jesus and says, ‘What is truth?’ #Jesus voices no answer, but many philosophers have. One of the most common answers is known as the ‘correspondence #theory of truth.’ The correspondence theory of truth says something is true if it matches up with the real world. #Aristotle laid the groundwork, but #Aquinas states it most clearly when he says ‘A judgment is said to be true when it conforms to the external reality.’ The correspondence theory of truth essentially divides truth into two. First, there's a statement or judgment, such as ‘Jonny has brown hair.’ And then there is the fact or state of affairs, which is known as the truth maker. In this case, the fact that Jonny has brown hair. Of course there are problems with this, and the first is that it seems to limit truth only to the sciences or that which can be experienced. It says nothing about #moral facts or #religious facts. The second is how we can access this world of facts, because there is no objective way to tell that our sentences are conforming with a real world. For all that the correspondence theory is commonsense and practical, and having our statements match up with the facts should be more important than ever. #epistemology #metaphysics #logic #philosophy

@@ -1,0 +1,18 @@
+# Ralph is feeling anxious and unhappy, and so he booked himself an exp...
+
+- **Video ID:** `7430106508865686816`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7430106508865686816
+- **Upload Date:** 20241026
+- **Duration:** 89.0s
+- **Views / Likes:** 62000 / 4129
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Ralph is feeling anxious and unhappy, and so he booked himself an expensive holiday. He spends a month's salary at a travel agent and soon finds himself on a plane to the tropics. But as he's on the beach, holding a cocktail, surrounded by people, Ralph realizes something strange: he's still unhappy. There, Ralph realizes that if he cannot respect or rely on himself, then he will always be unhappy.  These are some of the best-known themes of the #American #philosopher Ralph Waldo Emerson. It's so easy to be pulled along by things. Humans are sociable animals, and it's an evolutionary need to fit in and be liked. Without this sociable drive, Homo sapiens wouldn't have flourished the way they have. And yet it's only you inside your head.  No matter where you go or who you are with, you always bring yourself to the party. You have only your thoughts and can control only your actions. Interwoven as we might be into this tight mesh of society, it's only you, the individual, who shuts your eyes at night to go to sleep. So, everything good or bad starts with you. There is no change that needs to be done that shouldn't be done by you.  As Emerson puts it, ‘Nobody can bring you peace but yourself.’ And for him, this starts with self-reliance and trusting in your own abilities. It comes in having the courage to think and to change your mind, if need be. Of course, we live in relationships, and we have to compromise in those #relationships . But according to #Emerson, if you rely on other people for your happiness, you'll never be truly #happy . #philosophy #selfreliance #independent
+
+## Transcript
+
+Ralph is feeling anxious and unhappy, and so he booked himself an expensive holiday. He spends a month's salary at a travel agent and soon finds himself on a plane to the tropics. But as he's on the beach, holding a cocktail, surrounded by people, Ralph realizes something strange: he's still unhappy. There, Ralph realizes that if he cannot respect or rely on himself, then he will always be unhappy.  These are some of the best-known themes of the #American #philosopher Ralph Waldo Emerson. It's so easy to be pulled along by things. Humans are sociable animals, and it's an evolutionary need to fit in and be liked. Without this sociable drive, Homo sapiens wouldn't have flourished the way they have. And yet it's only you inside your head.  No matter where you go or who you are with, you always bring yourself to the party. You have only your thoughts and can control only your actions. Interwoven as we might be into this tight mesh of society, it's only you, the individual, who shuts your eyes at night to go to sleep. So, everything good or bad starts with you. There is no change that needs to be done that shouldn't be done by you.  As Emerson puts it, ‘Nobody can bring you peace but yourself.’ And for him, this starts with self-reliance and trusting in your own abilities. It comes in having the courage to think and to change your mind, if need be. Of course, we live in relationships, and we have to compromise in those #relationships . But according to #Emerson, if you rely on other people for your happiness, you'll never be truly #happy . #philosophy #selfreliance #independent

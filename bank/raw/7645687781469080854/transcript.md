@@ -1,0 +1,18 @@
+# There's no joke that says there are three kinds of lies: there are li...
+
+- **Video ID:** `7645687781469080854`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7645687781469080854
+- **Upload Date:** 20260530
+- **Duration:** 88.0s
+- **Views / Likes:** 130800 / 13500
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+There's no joke that says there are three kinds of lies: there are lies, damned lies, and statistics. And in 1954, the journalist Darrell Huff wrote a book calling out all of the ways that people manipulate us using percentages, numbers, and statistics. Here are two examples.  Suppose you read an advert for a toothpaste that says it reduces cavities by about 23%. That's impressive. It's a percentage wrapped in a scientific study, and we love those. Except what you don't know is that this study is so small that the results are, statistically speaking, meaningless. If you repeated the same study 100 times, you would get different results. Except you pick the right study, you advertise it, and suddenly you have a fact. The statistic isn't false per se. It's just a coin flipped dressed up as evidence.  Or take any headline that features the word average. Let's say you read about a community where the average salary is $50,000. That sounds like a comfortable and affluent place to live, but what you don't know is that figure is actually a mean where two millionaires in the neighbourhood have skewed the result upwards. But the median, which is how most people are actually living, is far lower than that number. You have the same town, you have the same data, but they are wrapped in two completely different stories depending on what average means.  The problem with numbers and statistics is that people tend to view them as being objective and unfailing. But the problem is not with numbers in themselves. The problem is the stories that gave rise to them and the humans that frame them.
+
+## Transcript
+
+There's no joke that says there are three kinds of lies: there are lies, damned lies, and statistics. And in 1954, the journalist Darrell Huff wrote a book calling out all of the ways that people manipulate us using percentages, numbers, and statistics. Here are two examples.  Suppose you read an advert for a toothpaste that says it reduces cavities by about 23%. That's impressive. It's a percentage wrapped in a scientific study, and we love those. Except what you don't know is that this study is so small that the results are, statistically speaking, meaningless. If you repeated the same study 100 times, you would get different results. Except you pick the right study, you advertise it, and suddenly you have a fact. The statistic isn't false per se. It's just a coin flipped dressed up as evidence.  Or take any headline that features the word average. Let's say you read about a community where the average salary is $50,000. That sounds like a comfortable and affluent place to live, but what you don't know is that figure is actually a mean where two millionaires in the neighbourhood have skewed the result upwards. But the median, which is how most people are actually living, is far lower than that number. You have the same town, you have the same data, but they are wrapped in two completely different stories depending on what average means.  The problem with numbers and statistics is that people tend to view them as being objective and unfailing. But the problem is not with numbers in themselves. The problem is the stories that gave rise to them and the humans that frame them.

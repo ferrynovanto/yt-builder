@@ -1,0 +1,18 @@
+# We live in the age of the narcissist. We see it in our toxic ex-partn...
+
+- **Video ID:** `7599730443042458903`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7599730443042458903
+- **Upload Date:** 20260126
+- **Duration:** 89.0s
+- **Views / Likes:** 62700 / 6395
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+We live in the age of the narcissist. We see it in our toxic ex-partners, in pouting influencers, and arrogant bosses. It's vanity, but on steroids. And at the same time, we live in an age of powerlessness. We feel that our voices and our actions don't count for anything, and so we don't protest, we don't vote, and we don't care. And according to Christopher Lasch, these are not unrelated facts. Lasch argues that rather than criticising and mocking the individual narcissist, we should point, aim at what he calls The Culture of Narcissism. Because Lasch argues that when a society loses its sense of the future, when we no longer believe we can build a better tomorrow, we retreat into a kind of survivalist mindset, and we turn inward. For Lasch, the modern narcissist isn't somebody who is in love with themselves, but somebody who is terrified, because we obsess about our social media feed, our image, and our career because it is something that we can affect, and something we can change. When we cannot change our government, the climate, or all of those big, scary things out there, we change those things that we can. We fixate on our personal brand. But the problem is a vicious circle, because we feel powerless, we obsess over ourselves because that's where we have power. But it's only when we come together and work in groups and communities that we can have power beyond this. A world of narcissists locked in their bunkered individualism is a powerless and toothless one. Power is not found in the mirror. It's found in the eyes and the arms of other people.
+
+## Transcript
+
+We live in the age of the narcissist. We see it in our toxic ex-partners, in pouting influencers, and arrogant bosses. It's vanity, but on steroids. And at the same time, we live in an age of powerlessness. We feel that our voices and our actions don't count for anything, and so we don't protest, we don't vote, and we don't care. And according to Christopher Lasch, these are not unrelated facts. Lasch argues that rather than criticising and mocking the individual narcissist, we should point, aim at what he calls The Culture of Narcissism. Because Lasch argues that when a society loses its sense of the future, when we no longer believe we can build a better tomorrow, we retreat into a kind of survivalist mindset, and we turn inward. For Lasch, the modern narcissist isn't somebody who is in love with themselves, but somebody who is terrified, because we obsess about our social media feed, our image, and our career because it is something that we can affect, and something we can change. When we cannot change our government, the climate, or all of those big, scary things out there, we change those things that we can. We fixate on our personal brand. But the problem is a vicious circle, because we feel powerless, we obsess over ourselves because that's where we have power. But it's only when we come together and work in groups and communities that we can have power beyond this. A world of narcissists locked in their bunkered individualism is a powerless and toothless one. Power is not found in the mirror. It's found in the eyes and the arms of other people.

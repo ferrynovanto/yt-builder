@@ -1,0 +1,18 @@
+# We rarely consider the importance of #manners . Why should #philosoph...
+
+- **Video ID:** `7510519776557403414`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7510519776557403414
+- **Upload Date:** 20250531
+- **Duration:** 87.0s
+- **Views / Likes:** 62900 / 6436
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+We rarely consider the importance of #manners . Why should #philosophy care if I say thank you? Or if I let an old lady take my seat, or if I don't swear in front of children? These are as boringly commonplace as scratching an itch, or tying a shoe. But for the #philosopher Edmund #Burke , manners are one of the most important things about modern #society , and without them, things start to break down. According to Burke, manners are of more importance than laws, because upon them, laws depend. Manners are the unwritten expectations that allow society to function, and they are the rules by which we cooperate with each other. Manners are everywhere, there in how you eat in public, and how you negotiate the family film at the weekend. And for Burke, manners are important because they hand responsibility to the individual, and not to the state, or the police. You don't have to hold the door open for somebody, or help somebody with their luggage, but when you do so, you do so from your own values. If these were made laws, they would strip them of the responsibility that made them special and moral. Burke believed that manners reflect the virtues that political institutions need to function, because without things like civility, tolerance, and self-restraint, democracies cannot function. We need to work with each other, and we need to talk with each other. Today, we often assume that legislation and contracts are king. But for Burke, these are rigid, and take away personal responsibility. All of which is to say that if you are polite, then things just work better.
+
+## Transcript
+
+We rarely consider the importance of #manners . Why should #philosophy care if I say thank you? Or if I let an old lady take my seat, or if I don't swear in front of children? These are as boringly commonplace as scratching an itch, or tying a shoe. But for the #philosopher Edmund #Burke , manners are one of the most important things about modern #society , and without them, things start to break down. According to Burke, manners are of more importance than laws, because upon them, laws depend. Manners are the unwritten expectations that allow society to function, and they are the rules by which we cooperate with each other. Manners are everywhere, there in how you eat in public, and how you negotiate the family film at the weekend. And for Burke, manners are important because they hand responsibility to the individual, and not to the state, or the police. You don't have to hold the door open for somebody, or help somebody with their luggage, but when you do so, you do so from your own values. If these were made laws, they would strip them of the responsibility that made them special and moral. Burke believed that manners reflect the virtues that political institutions need to function, because without things like civility, tolerance, and self-restraint, democracies cannot function. We need to work with each other, and we need to talk with each other. Today, we often assume that legislation and contracts are king. But for Burke, these are rigid, and take away personal responsibility. All of which is to say that if you are polite, then things just work better.

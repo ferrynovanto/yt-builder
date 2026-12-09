@@ -1,0 +1,18 @@
+# What would you consider to be an 'extreme' or ' #radical ' #political...
+
+- **Video ID:** `7497908922355928342`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7497908922355928342
+- **Upload Date:** 20250427
+- **Duration:** 83.0s
+- **Views / Likes:** 55900 / 4858
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+What would you consider to be an 'extreme' or ' #radical ' #political view, and what views do you call 'mainstream'? If I were to ask you those questions even a generation ago, your answers would likely be different. And if we time travelled forward 50 years, your answers would be different again. Because what is radical today might be mainstream tomorrow, and what is normal today might be seen as weird to the future. This idea is known as the 'Overton Window.' Joseph #Overton argued that every generation has what it deems to be an acceptable range of political or #moral opinions. Or, in other words, there are some things which are considered to be so obviously true or right, that no normal person would dare to question them. For example, up until the 20th century, homosexuality was seen as so obviously wrong that no one took seriously the idea of gay rights. But the Overton Window is not about #controversy . It's not about #climatechange, government corruption, or vaccines. Those are all well within the Overton Window, because people can, and do, often debate them in the public sphere. The Overton Window is about those things which are invisible. It's about those topics where we think the issue is so settled, that we can't see the point in raising it again. But of course, over time, the Overton Window shifts, and a new thing comes to light, and new ideas are seen as acceptable. So, where do you think the Overton Window lies today, and what things do you think we consider to be radical now will one day be considered to be normal? #philosophy #debate #media #freespeech
+
+## Transcript
+
+What would you consider to be an 'extreme' or ' #radical ' #political view, and what views do you call 'mainstream'? If I were to ask you those questions even a generation ago, your answers would likely be different. And if we time travelled forward 50 years, your answers would be different again. Because what is radical today might be mainstream tomorrow, and what is normal today might be seen as weird to the future. This idea is known as the 'Overton Window.' Joseph #Overton argued that every generation has what it deems to be an acceptable range of political or #moral opinions. Or, in other words, there are some things which are considered to be so obviously true or right, that no normal person would dare to question them. For example, up until the 20th century, homosexuality was seen as so obviously wrong that no one took seriously the idea of gay rights. But the Overton Window is not about #controversy . It's not about #climatechange, government corruption, or vaccines. Those are all well within the Overton Window, because people can, and do, often debate them in the public sphere. The Overton Window is about those things which are invisible. It's about those topics where we think the issue is so settled, that we can't see the point in raising it again. But of course, over time, the Overton Window shifts, and a new thing comes to light, and new ideas are seen as acceptable. So, where do you think the Overton Window lies today, and what things do you think we consider to be radical now will one day be considered to be normal? #philosophy #debate #media #freespeech

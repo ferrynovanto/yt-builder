@@ -1,0 +1,17 @@
+# Friendships often start not because you like the same thing, but beca...
+
+- **Video ID:** `7709865767315016982`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7709865767315016982
+- **Upload Date:** 20261119
+- **Duration:** 90.0s
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Friendships often start not because you like the same thing, but because you love to hate the same thing. For example, people are often closest to those they moan to. They swear, they roll their eyes and they say, ‘I can't believe they've done it again.’ They are trauma-bonded by a horrible assignment, a terrible boss or an incompetent colleague. Well, in 1851 the German philosopher Arthur Schopenhauer gave a name for this. For Schopenhauer, life is mostly suffering. We want something, we strive for it, we get it, and then we want something else. And so happiness is just a short pause in the pain. And so he thought we can't really share others' joy, but we can share in their suffering. His word for this was Mitleid, which means ‘suffering with’, and he thought it was the foundation of morality and friendship, because when your pain becomes my pain, the wall between us thins. Imagine there are two colleagues called Lily and Jan, and they both have to work with somebody called Claudia, who is lazy and incompetent. And so Lily and Jan have to spend time and mental labour fixing, checking and chasing up on what Claudia has done. And so as they go to get a drink on Friday, Lily and Jan are closer than ever. They are sisters in suffering. They have been through it together. So the next time you have a gossip or a moan with your best friend at work, remember Schopenhauer, because they are your fellow sufferer. They walk the same hard road as you, and having a friend on that road is what makes it all the more bearable.
+
+## Transcript
+
+Friendships often start not because you like the same thing, but because you love to hate the same thing. For example, people are often closest to those they moan to. They swear, they roll their eyes and they say, ‘I can't believe they've done it again.’ They are trauma-bonded by a horrible assignment, a terrible boss or an incompetent colleague. Well, in 1851 the German philosopher Arthur Schopenhauer gave a name for this. For Schopenhauer, life is mostly suffering. We want something, we strive for it, we get it, and then we want something else. And so happiness is just a short pause in the pain. And so he thought we can't really share others' joy, but we can share in their suffering. His word for this was Mitleid, which means ‘suffering with’, and he thought it was the foundation of morality and friendship, because when your pain becomes my pain, the wall between us thins. Imagine there are two colleagues called Lily and Jan, and they both have to work with somebody called Claudia, who is lazy and incompetent. And so Lily and Jan have to spend time and mental labour fixing, checking and chasing up on what Claudia has done. And so as they go to get a drink on Friday, Lily and Jan are closer than ever. They are sisters in suffering. They have been through it together. So the next time you have a gossip or a moan with your best friend at work, remember Schopenhauer, because they are your fellow sufferer. They walk the same hard road as you, and having a friend on that road is what makes it all the more bearable.

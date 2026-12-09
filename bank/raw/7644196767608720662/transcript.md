@@ -1,0 +1,18 @@
+# The modern world has a problem. Few people identify with their workpl...
+
+- **Video ID:** `7644196767608720662`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7644196767608720662
+- **Upload Date:** 20260526
+- **Duration:** 83.0s
+- **Views / Likes:** 199800 / 21300
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The modern world has a problem. Few people identify with their workplace, we feel disconnected from our politicians, and the only time you see somebody beyond your immediate family is often at the weekends, and only for a few hours. We feel lonely. We feel adrift. We feel what Émile Durkheim called ‘anomie.’  Anomie is the sense that you do not belong. It's when you are around other people, but you feel no actual connection to them. And the modern world suffers from this in two ways.  The first is that we are still forced to be around other people. We go to the shops, we go to the airport, and we have to go to meetings at work. But none of these build a relationship. It's like living alongside somebody without being connected to them.  And the second is that a lot of interactions happen over the internet, or are squeezed into a few hours each week. And this is not lasting, deep, or meaningful enough to establish a sense of belonging. For Durkheim, we need to bring back something called the ‘mechanically integrated group.’ This is when a group comes together for some shared purpose or objective, and there is a sense of solidarity. It's when people become friends, and when connection becomes something like comradeship.  Durkheim warns that if we don't take our hobbies, our clubs, our societies, or our groups seriously, then we'll be forever lost in anomie. We'll feel sad and unmoored. If we want to feel better about ourselves, we need to spend more time around other people, and we need to work towards a purpose that goes beyond just who we are.
+
+## Transcript
+
+The modern world has a problem. Few people identify with their workplace, we feel disconnected from our politicians, and the only time you see somebody beyond your immediate family is often at the weekends, and only for a few hours. We feel lonely. We feel adrift. We feel what Émile Durkheim called ‘anomie.’  Anomie is the sense that you do not belong. It's when you are around other people, but you feel no actual connection to them. And the modern world suffers from this in two ways.  The first is that we are still forced to be around other people. We go to the shops, we go to the airport, and we have to go to meetings at work. But none of these build a relationship. It's like living alongside somebody without being connected to them.  And the second is that a lot of interactions happen over the internet, or are squeezed into a few hours each week. And this is not lasting, deep, or meaningful enough to establish a sense of belonging. For Durkheim, we need to bring back something called the ‘mechanically integrated group.’ This is when a group comes together for some shared purpose or objective, and there is a sense of solidarity. It's when people become friends, and when connection becomes something like comradeship.  Durkheim warns that if we don't take our hobbies, our clubs, our societies, or our groups seriously, then we'll be forever lost in anomie. We'll feel sad and unmoored. If we want to feel better about ourselves, we need to spend more time around other people, and we need to work towards a purpose that goes beyond just who we are.

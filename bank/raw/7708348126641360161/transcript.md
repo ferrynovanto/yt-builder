@@ -1,0 +1,17 @@
+# If it's meant to be, it'll happen. It is what it is. You've probably ...
+
+- **Video ID:** `7708348126641360161`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7708348126641360161
+- **Upload Date:** 20261115
+- **Duration:** 92.0s
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+If it's meant to be, it'll happen. It is what it is. You've probably heard somebody say this a hundred times. You might have said it yourself about a job, a person or an exam. But 2,000 years ago, the Stoic philosopher Chrysippus called this the lazy argument. Suppose that somebody says that they are fated to recover from an illness or not, and so there is no point in going to a doctor. Or suppose that somebody believes that whether they have a child or not is in the hands of fate, and so they don't go on dating apps, they don't bother flirting and they don't meet other people. The strange thing is that Chrysippus actually believed in fate, because the Stoics thought that everything was determined, and so Chrysippus had to show why this argument was wrong without giving up his idea of fate. And so he argued that some things are co-fated. Your recovery isn't fated on its own, but it's fated together with your calling a doctor. Laius wasn't fated to have a child, he was fated to have sex with his wife, which gave him a child. The Greeks call this a lazy argument because we are trying to philosophise away our need to actually put in some effort. We think that we are due something, or we are entitled to something, or that if we sit back long enough, all of the good things in life will come to us. But we are a part of nature, we are a part of fate, and what we do affects what we get. And so even if the result is fated, so too is our effort. And so we need to call upon all of the power, freedom and intelligence that we are born with.
+
+## Transcript
+
+If it's meant to be, it'll happen. It is what it is. You've probably heard somebody say this a hundred times. You might have said it yourself about a job, a person or an exam. But 2,000 years ago, the Stoic philosopher Chrysippus called this the lazy argument. Suppose that somebody says that they are fated to recover from an illness or not, and so there is no point in going to a doctor. Or suppose that somebody believes that whether they have a child or not is in the hands of fate, and so they don't go on dating apps, they don't bother flirting and they don't meet other people. The strange thing is that Chrysippus actually believed in fate, because the Stoics thought that everything was determined, and so Chrysippus had to show why this argument was wrong without giving up his idea of fate. And so he argued that some things are co-fated. Your recovery isn't fated on its own, but it's fated together with your calling a doctor. Laius wasn't fated to have a child, he was fated to have sex with his wife, which gave him a child. The Greeks call this a lazy argument because we are trying to philosophise away our need to actually put in some effort. We think that we are due something, or we are entitled to something, or that if we sit back long enough, all of the good things in life will come to us. But we are a part of nature, we are a part of fate, and what we do affects what we get. And so even if the result is fated, so too is our effort. And so we need to call upon all of the power, freedom and intelligence that we are born with.

@@ -1,0 +1,18 @@
+# You probably have fewer friends than your grandparents did. Because, ...
+
+- **Video ID:** `7425686447853784353`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7425686447853784353
+- **Upload Date:** 20241014
+- **Duration:** 88.0s
+- **Views / Likes:** 88000 / 6095
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You probably have fewer friends than your grandparents did. Because, there's evidence to show that we are getting lonelier and more #isolated than ever. Study after study across a range of very different countries show that people have fewer #friends than previous generations, and they see those friends far less often. And one of the reasons commonly cited is the decline in what Ray #Oldenburg called ‘the third space.’ In the late 1980s, Oldenburg defined the #thirdspace as anywhere you get to meet other humans which isn't your home or the workplace. At #home , your first space, you live with your #family or housemates. At #work , your second space, you talk with colleagues and go to meetings. In both settings, there is a prescribed way of talking, a way of doing things, and even a way of feeling. Both, of course, have their place. First and second places are essential to thriving. We need family and we need to work. But we also need a third place. We need a playing field, a coffee shop or a pub – a place where we can meet other people and exchange ideas. In other words, we need somewhere which isn't the home or the workplace where we can shoot the breeze and relax a little. The problem, though, is that thanks to technology and various political or cultural reasons, third spaces are dwindling or dying. We use social media, gaming, or text messages as a surrogate for the third place, but it's insufficient. It's not the same as a neutral third space. In short, we need some reason other than work to get out of the house now and then. #sociology #philosophy #modernlife #epidemicsound
+
+## Transcript
+
+You probably have fewer friends than your grandparents did. Because, there's evidence to show that we are getting lonelier and more #isolated than ever. Study after study across a range of very different countries show that people have fewer #friends than previous generations, and they see those friends far less often. And one of the reasons commonly cited is the decline in what Ray #Oldenburg called ‘the third space.’ In the late 1980s, Oldenburg defined the #thirdspace as anywhere you get to meet other humans which isn't your home or the workplace. At #home , your first space, you live with your #family or housemates. At #work , your second space, you talk with colleagues and go to meetings. In both settings, there is a prescribed way of talking, a way of doing things, and even a way of feeling. Both, of course, have their place. First and second places are essential to thriving. We need family and we need to work. But we also need a third place. We need a playing field, a coffee shop or a pub – a place where we can meet other people and exchange ideas. In other words, we need somewhere which isn't the home or the workplace where we can shoot the breeze and relax a little. The problem, though, is that thanks to technology and various political or cultural reasons, third spaces are dwindling or dying. We use social media, gaming, or text messages as a surrogate for the third place, but it's insufficient. It's not the same as a neutral third space. In short, we need some reason other than work to get out of the house now and then. #sociology #philosophy #modernlife #epidemicsound

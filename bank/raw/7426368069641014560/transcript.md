@@ -1,0 +1,18 @@
+# Lorraine is a meat eater. She loves a lamb curry, a rare cooked steak...
+
+- **Video ID:** `7426368069641014560`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7426368069641014560
+- **Upload Date:** 20241016
+- **Duration:** 89.0s
+- **Views / Likes:** 66900 / 4315
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Lorraine is a meat eater. She loves a lamb curry, a rare cooked steak, and chicken nuggets when she's drunk. And Lorrine is having a debate with Kyle, who's a vegetarian.  ‘Don't you know that animals feel pain?’ Kyle says. ‘They get stressed and anxious and experience fear. Doesn't that bother you?’  ‘No. Not really,’ Lorraine says, and Kyle gasps and shows Lorraine a picture of a battery farm.  ‘But isn't this horrible? Isn't this evil?’  ‘I don't really care about cows, to be honest,’ Lorraine says.  The debate highlights a stubborn problem in #moral #philosophy which is that no matter how many facts about the natural world you present somebody, you can never justify a moral conclusion. Or, as #philosophers like to put it, you cannot derive an ‘ought’ from an ‘is.’  The problem goes back to David #Hume who highlighted that so many moral theories will list a series of facts about the world, like ‘This causes pain,’ and then jump to a conclusion that we should therefore not do it. But a jump is not good philosophy; it's an assumption. Like Kyle and Lorraine, we can present as many facts as we want about the natural world, but we cannot conclude those are moral facts or not. You might cringe at Lorraine's lack of animal care, but you cannot say why animal misery makes it immoral.  The conclusion people normally take from Hume is that moral statements, like ‘It's wrong to kill animals,’ are not facts but expressions of emotion or ways of #controlling behaviour. When we #debate right and wrong, we're not debating scientific #facts ; we're just clashing in our opinions.
+
+## Transcript
+
+Lorraine is a meat eater. She loves a lamb curry, a rare cooked steak, and chicken nuggets when she's drunk. And Lorrine is having a debate with Kyle, who's a vegetarian.  ‘Don't you know that animals feel pain?’ Kyle says. ‘They get stressed and anxious and experience fear. Doesn't that bother you?’  ‘No. Not really,’ Lorraine says, and Kyle gasps and shows Lorraine a picture of a battery farm.  ‘But isn't this horrible? Isn't this evil?’  ‘I don't really care about cows, to be honest,’ Lorraine says.  The debate highlights a stubborn problem in #moral #philosophy which is that no matter how many facts about the natural world you present somebody, you can never justify a moral conclusion. Or, as #philosophers like to put it, you cannot derive an ‘ought’ from an ‘is.’  The problem goes back to David #Hume who highlighted that so many moral theories will list a series of facts about the world, like ‘This causes pain,’ and then jump to a conclusion that we should therefore not do it. But a jump is not good philosophy; it's an assumption. Like Kyle and Lorraine, we can present as many facts as we want about the natural world, but we cannot conclude those are moral facts or not. You might cringe at Lorraine's lack of animal care, but you cannot say why animal misery makes it immoral.  The conclusion people normally take from Hume is that moral statements, like ‘It's wrong to kill animals,’ are not facts but expressions of emotion or ways of #controlling behaviour. When we #debate right and wrong, we're not debating scientific #facts ; we're just clashing in our opinions.

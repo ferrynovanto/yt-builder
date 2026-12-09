@@ -1,0 +1,18 @@
+# The problem with #children is that they are not grown up enough. They...
+
+- **Video ID:** `7493838388559219991`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7493838388559219991
+- **Upload Date:** 20250416
+- **Duration:** 89.0s
+- **Views / Likes:** 79300 / 7544
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The problem with #children is that they are not grown up enough. They are always making noise when they shouldn't be there, never sleeping when they ought to, and they always have those silly questions. Why are they always running about outside when they should be reading a good book or something?  This is exactly the attitude that Jean-Jacques #Rousseau took on in his book, Emile.  Rousseau firmly believed that humans are at their core and by nature kind, gentle and noble. It's society that corrupts — #society with its egoism and narcissism mutates our nature. Children, though, are the uncorrupted proof of this. They are the purest and the best of us. So, society and the education we give children should nurture that.  Childhood should not be viewed as an inferior and necessary step towards adulthood, but revered in its own right. Why should we cram a child's mind with irrelevant trivia and insist they be silent and still? This is what adults do. Instead, Rousseau believed that children should not read a book until they are twelve. They should play, explore, and run wild, but also fail, struggle, and pick themselves up.  Children should not be viewed as immature adults, and if we roll our eyes at the child's silliness, Rousseau asks, 'What is wrong with that?' When did #happiness become something to grow out of? Yes, society demands maturity and life is not a game. But Rousseau, centuries before #Freud , was arguing that a child's early life will define their later temperament. If a child is loved and given space to grow, they will develop into a happy and secure person. #parenting #education #philosophy
+
+## Transcript
+
+The problem with #children is that they are not grown up enough. They are always making noise when they shouldn't be there, never sleeping when they ought to, and they always have those silly questions. Why are they always running about outside when they should be reading a good book or something?  This is exactly the attitude that Jean-Jacques #Rousseau took on in his book, Emile.  Rousseau firmly believed that humans are at their core and by nature kind, gentle and noble. It's society that corrupts — #society with its egoism and narcissism mutates our nature. Children, though, are the uncorrupted proof of this. They are the purest and the best of us. So, society and the education we give children should nurture that.  Childhood should not be viewed as an inferior and necessary step towards adulthood, but revered in its own right. Why should we cram a child's mind with irrelevant trivia and insist they be silent and still? This is what adults do. Instead, Rousseau believed that children should not read a book until they are twelve. They should play, explore, and run wild, but also fail, struggle, and pick themselves up.  Children should not be viewed as immature adults, and if we roll our eyes at the child's silliness, Rousseau asks, 'What is wrong with that?' When did #happiness become something to grow out of? Yes, society demands maturity and life is not a game. But Rousseau, centuries before #Freud , was arguing that a child's early life will define their later temperament. If a child is loved and given space to grow, they will develop into a happy and secure person. #parenting #education #philosophy

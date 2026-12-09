@@ -1,0 +1,18 @@
+# The paradox of Santa’s list is a philosophical problem to do with mor...
+
+- **Video ID:** `7587434623781588246`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7587434623781588246
+- **Upload Date:** 20251224
+- **Duration:** 90.0s
+- **Views / Likes:** 36300 / 2872
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The paradox of Santa’s list is a philosophical problem to do with moral motivation. It goes like this. Imagine there are three children playing in the playground. There’s Abby, Bobby, and Charlie. Suddenly, Bobby falls over and hurts himself. Charlie, who is a kind boy, rushes over to help Bobby. But Abby pauses a bit, and she thinks to herself, ’Well, next week is Christmas, and Santa is watching. So if I want to get onto his good list, I better help Bobby.’ And so, she rushes over to help as well. The problem of moral motivation is whether we can call any action truly good if it’s only done because we want presents from Santa. If Abby only does something because she wants a Paw Patrol cruiser, is it actually a good act? Immanuel Kant once argued that for an action to be good, it has to be ‘categorical’ — which means for its own sake, rather than for any future reward. And in Catholic theology, an ‘imperfect contrition’ is when somebody confesses their sins from fear of hell or want of heaven, rather than genuine remorse. But the question is how realistic, or how possible, is this? Because David Hume, for example, argued that whenever we do anything, we have to be motivated by a passion. We have to want something. The idea of always and unavoidably doing the good, as Kant or Plato thought, misunderstands how humans work, because we always want something. So, is knowing about Santa’s list actually a curse? Because doing something to get on his good list paradoxically throws you off it. Or are we expected to lie and pretend we know nothing about it at all?
+
+## Transcript
+
+The paradox of Santa’s list is a philosophical problem to do with moral motivation. It goes like this. Imagine there are three children playing in the playground. There’s Abby, Bobby, and Charlie. Suddenly, Bobby falls over and hurts himself. Charlie, who is a kind boy, rushes over to help Bobby. But Abby pauses a bit, and she thinks to herself, ’Well, next week is Christmas, and Santa is watching. So if I want to get onto his good list, I better help Bobby.’ And so, she rushes over to help as well. The problem of moral motivation is whether we can call any action truly good if it’s only done because we want presents from Santa. If Abby only does something because she wants a Paw Patrol cruiser, is it actually a good act? Immanuel Kant once argued that for an action to be good, it has to be ‘categorical’ — which means for its own sake, rather than for any future reward. And in Catholic theology, an ‘imperfect contrition’ is when somebody confesses their sins from fear of hell or want of heaven, rather than genuine remorse. But the question is how realistic, or how possible, is this? Because David Hume, for example, argued that whenever we do anything, we have to be motivated by a passion. We have to want something. The idea of always and unavoidably doing the good, as Kant or Plato thought, misunderstands how humans work, because we always want something. So, is knowing about Santa’s list actually a curse? Because doing something to get on his good list paradoxically throws you off it. Or are we expected to lie and pretend we know nothing about it at all?

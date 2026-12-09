@@ -1,0 +1,19 @@
+{
+  "name": "youtube",
+  "version": "1.0.0",
+  "description": "End-to-end pipeline that mirrors `@philosophyminis` into a local SQLite Transcript Bank, paraphrases & adds a brand-new YouTube retention hook into an 8-minute essay, fact-checks claims & quote attributions via Google Search grounding, synthesizes free TTS voiceover, compiles visually consistent **Paper Cut-Out / Collage** prompts for Google Flow, and renders/publishes both **16:9 YouTube** and **9:16 YouTube Shorts**.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "hyperframes": "^0.10.19"
+  }
+}

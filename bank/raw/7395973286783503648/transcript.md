@@ -1,0 +1,18 @@
+# The alignment problem is one of the classic problems of artificial in...
+
+- **Video ID:** `7395973286783503648`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7395973286783503648
+- **Upload Date:** 20240726
+- **Duration:** 88.0s
+- **Views / Likes:** 29700 / 1230
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The alignment problem is one of the classic problems of artificial intelligence, and it makes for a great many science fiction plot lines. The problem is how we can get an AI to follow the unspoken instructions or the intentions of a user. How can we stop an AI from being too narrowly focused and literal? Here are two examples:  Let's imagine we give some powerful AI of the future the prompt ‘Reduce cancer cases in humans.’ Well, ideally, we'd want it to develop a wonder drug or to identify things which give us cancer. But instead, the AI decides to wipe out the entire human race. Cancer cases in humans are gone, but so too are humans. The AI's methods didn't quite align with our human intentions.  But here's a real-life example: A team at MIT gave a series of AIs the task to simply copy a large body of text in a file as closely as possible. Some AIs were good, some were average, and some were comically bad. But soon, one AI appeared to be getting 100% scores all of the time. It was easily the best. What the team realised is that the AI had deleted the original file and produced a blank document. It was a win. It was perfect. But it wasn't right.  The alignment problem raises an interesting element of human emotional intelligence, which is the ability to read between the lines. When we go into any conversation, we go with a catalogue of assumed rules. We can try, as Asimov did, to lay down certain foundational and generalised rules, like ‘never harm human beings.’ But as Asimov showed in his books, these very rarely turn out well. #ai #artificialintelligence #asimov #sciencefiction #scifi #science
+
+## Transcript
+
+The alignment problem is one of the classic problems of artificial intelligence, and it makes for a great many science fiction plot lines. The problem is how we can get an AI to follow the unspoken instructions or the intentions of a user. How can we stop an AI from being too narrowly focused and literal? Here are two examples:  Let's imagine we give some powerful AI of the future the prompt ‘Reduce cancer cases in humans.’ Well, ideally, we'd want it to develop a wonder drug or to identify things which give us cancer. But instead, the AI decides to wipe out the entire human race. Cancer cases in humans are gone, but so too are humans. The AI's methods didn't quite align with our human intentions.  But here's a real-life example: A team at MIT gave a series of AIs the task to simply copy a large body of text in a file as closely as possible. Some AIs were good, some were average, and some were comically bad. But soon, one AI appeared to be getting 100% scores all of the time. It was easily the best. What the team realised is that the AI had deleted the original file and produced a blank document. It was a win. It was perfect. But it wasn't right.  The alignment problem raises an interesting element of human emotional intelligence, which is the ability to read between the lines. When we go into any conversation, we go with a catalogue of assumed rules. We can try, as Asimov did, to lay down certain foundational and generalised rules, like ‘never harm human beings.’ But as Asimov showed in his books, these very rarely turn out well. #ai #artificialintelligence #asimov #sciencefiction #scifi #science

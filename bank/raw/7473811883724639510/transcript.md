@@ -1,0 +1,18 @@
+# You will disappoint somebody at some point because everybody has diff...
+
+- **Video ID:** `7473811883724639510`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7473811883724639510
+- **Upload Date:** 20250221
+- **Duration:** 88.0s
+- **Views / Likes:** 169400 / 20200
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You will disappoint somebody at some point because everybody has different expectations of you. For most people, this starts with your parents. Then later, it means your friends, your work, and your community. You will be pulled five different ways and expected to be three different people at once, and so you will fall short eventually. It's this feeling which gets to the heart of one of the most famous novels in #literature , #Kafka The #Metamorphosis The Metamorphosis is about an unexceptional 9-to-5 salesman named Gregor, who has a family to feed and a mortgage to pay, and one day Gregor wakes up as an #insect . As you can expect, everyone is repulsed by Insect Gregor, as I suspect all of us would be. If your spouse or parents suddenly grew salivating mandibles and four extra legs, how far do you think you could continue to be around them? Kafka's novel is undeniably weird, but it's meant to be. It's jarring, awkward, and absurd because it's about being alienated from everything you've ever grown up with. It's about disappointing others’ expectations—and your own. It’s any moment in life when you may find yourself vilified and despised for choosing a path which is unacceptable. Kafka's novel ends darkly because Gregor cannot find his space in the world. He is just as revolted by himself as others are by him. He cannot exist as he is. The world today is perhaps not so bleak. It's much easier to find your niche, not least on the internet. But Kafka's novel does raise an interesting question: how far do we actually accept someone's metamorphosis? #book #philosophy #existentialism #acceptance
+
+## Transcript
+
+You will disappoint somebody at some point because everybody has different expectations of you. For most people, this starts with your parents. Then later, it means your friends, your work, and your community. You will be pulled five different ways and expected to be three different people at once, and so you will fall short eventually. It's this feeling which gets to the heart of one of the most famous novels in #literature , #Kafka The #Metamorphosis The Metamorphosis is about an unexceptional 9-to-5 salesman named Gregor, who has a family to feed and a mortgage to pay, and one day Gregor wakes up as an #insect . As you can expect, everyone is repulsed by Insect Gregor, as I suspect all of us would be. If your spouse or parents suddenly grew salivating mandibles and four extra legs, how far do you think you could continue to be around them? Kafka's novel is undeniably weird, but it's meant to be. It's jarring, awkward, and absurd because it's about being alienated from everything you've ever grown up with. It's about disappointing others’ expectations—and your own. It’s any moment in life when you may find yourself vilified and despised for choosing a path which is unacceptable. Kafka's novel ends darkly because Gregor cannot find his space in the world. He is just as revolted by himself as others are by him. He cannot exist as he is. The world today is perhaps not so bleak. It's much easier to find your niche, not least on the internet. But Kafka's novel does raise an interesting question: how far do we actually accept someone's metamorphosis? #book #philosophy #existentialism #acceptance

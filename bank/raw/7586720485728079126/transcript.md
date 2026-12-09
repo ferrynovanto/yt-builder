@@ -1,0 +1,18 @@
+# A few days ago, I asked you for ideas about what would be a good pres...
+
+- **Video ID:** `7586720485728079126`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7586720485728079126
+- **Upload Date:** 20251222
+- **Duration:** 89.0s
+- **Views / Likes:** 117400 / 12000
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A few days ago, I asked you for ideas about what would be a good present to buy a philosopher, and I got a lot of replies. Martim said a 'job application,' which is very funny, and Diane said 'a girlfriend,' which is also very good. But one answer really got me thinking, because quite a few people said something like 'purpose,' or 'meaning.' And so I was wondering, what present would you have to open at Christmas to give you a sense of meaning? In his book Mortal Questions, Thomas Nagel argues that the philosopher's search for meaning is a fool's errand, because Nagel asks us what exactly would we need to give us meaning? Suppose, for example, you're gifted a potion that makes you the size of the universe. You are no longer a tiny, insignificant speck. You are the universe. But does the universe have any more purpose than the items within it? Nagel thinks not. Or imagine you open a box and inside is an amulet that gives you immortality. You are no longer finite and perishable, but you will go on and on forever. Is that existence any more meaningful than the one you have right now? Or finally, imagine you get a card from some super-intelligent aliens, and it says, 'Well, yes, Earth is actually a kind of battery farm. We breed you to kill you, and then eat you. It's a bit like that Matrix, actually.' Would you feel as though your life has more meaning now that you know you are being bred as food for a different species? So, what do you think? What present do you think you could possibly open at Christmas that would give you meaning and a sense of purpose?
+
+## Transcript
+
+A few days ago, I asked you for ideas about what would be a good present to buy a philosopher, and I got a lot of replies. Martim said a 'job application,' which is very funny, and Diane said 'a girlfriend,' which is also very good. But one answer really got me thinking, because quite a few people said something like 'purpose,' or 'meaning.' And so I was wondering, what present would you have to open at Christmas to give you a sense of meaning? In his book Mortal Questions, Thomas Nagel argues that the philosopher's search for meaning is a fool's errand, because Nagel asks us what exactly would we need to give us meaning? Suppose, for example, you're gifted a potion that makes you the size of the universe. You are no longer a tiny, insignificant speck. You are the universe. But does the universe have any more purpose than the items within it? Nagel thinks not. Or imagine you open a box and inside is an amulet that gives you immortality. You are no longer finite and perishable, but you will go on and on forever. Is that existence any more meaningful than the one you have right now? Or finally, imagine you get a card from some super-intelligent aliens, and it says, 'Well, yes, Earth is actually a kind of battery farm. We breed you to kill you, and then eat you. It's a bit like that Matrix, actually.' Would you feel as though your life has more meaning now that you know you are being bred as food for a different species? So, what do you think? What present do you think you could possibly open at Christmas that would give you meaning and a sense of purpose?

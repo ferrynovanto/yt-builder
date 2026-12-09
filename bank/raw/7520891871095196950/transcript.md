@@ -1,0 +1,18 @@
+# Everyone in life needs a friend like William Molyneux. When the philo...
+
+- **Video ID:** `7520891871095196950`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7520891871095196950
+- **Upload Date:** 20250628
+- **Duration:** 88.0s
+- **Views / Likes:** 41300 / 3399
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Everyone in life needs a friend like William Molyneux. When the philosopher John Locke would rant and lecture on some topic, good old Bill Molyneux would be there to politely and gently challenge him. 'John, have you thought about the possibility that you might be wrong about this?' John Locke was an empiricist, and he believed that all of our knowledge came to us through our senses. You have to experience something to know it. And as part of his theory, he thought that we often recalibrate our current experience based upon previous experience. So if I look at a building, for example, I might see only a square with a triangular top. But because I've previously experienced things called 'houses,' my understanding corrects the sense data to be called a 'house.' Molyneux, reading this, posed an interesting thought experiment which is with us still today. Imagine that somebody is born blind, and so they learn to tell the difference between a cube and a sphere by touch alone. Now imagine that one day they can miraculously see. Would they be able to tell the difference between the two by sight alone? John Locke thought not, because he thought that everything we know has to be experienced, and they hadn't seen the sphere or the cube. But rationalists like Descartes might object, because they thought that our mind can correct or discover truths by pure and a priori intellect. The once blind person can rationally discern that the sphere is the same by sight alone. So what do you think the answer is? It's by no means intuitive, and the answer that you have might depend upon how empiricist, or otherwise, you are.
+
+## Transcript
+
+Everyone in life needs a friend like William Molyneux. When the philosopher John Locke would rant and lecture on some topic, good old Bill Molyneux would be there to politely and gently challenge him. 'John, have you thought about the possibility that you might be wrong about this?' John Locke was an empiricist, and he believed that all of our knowledge came to us through our senses. You have to experience something to know it. And as part of his theory, he thought that we often recalibrate our current experience based upon previous experience. So if I look at a building, for example, I might see only a square with a triangular top. But because I've previously experienced things called 'houses,' my understanding corrects the sense data to be called a 'house.' Molyneux, reading this, posed an interesting thought experiment which is with us still today. Imagine that somebody is born blind, and so they learn to tell the difference between a cube and a sphere by touch alone. Now imagine that one day they can miraculously see. Would they be able to tell the difference between the two by sight alone? John Locke thought not, because he thought that everything we know has to be experienced, and they hadn't seen the sphere or the cube. But rationalists like Descartes might object, because they thought that our mind can correct or discover truths by pure and a priori intellect. The once blind person can rationally discern that the sphere is the same by sight alone. So what do you think the answer is? It's by no means intuitive, and the answer that you have might depend upon how empiricist, or otherwise, you are.

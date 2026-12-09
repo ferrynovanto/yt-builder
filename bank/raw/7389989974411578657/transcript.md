@@ -1,0 +1,18 @@
+# This is the story of Maggie, whose father is dying. She's sitting by ...
+
+- **Video ID:** `7389989974411578657`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7389989974411578657
+- **Upload Date:** 20240710
+- **Duration:** 89.0s
+- **Views / Likes:** 47900 / 1933
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+This is the story of Maggie, whose father is dying. She's sitting by his deathbed, holding his hand, and they're both saying everything that needs to be said. One day, her father turns to her and says, ‘Maggie, promise me one thing. Bury me next to your mother when I die.’ Maggie cries and she promises she will. She swears to him she will. Her dad dies later that week, and Maggie starts arranging the funeral. And she looks at how eye wateringly huge the burial costs will be. The church her mum is buried in is 200 miles overseas, and she hasn't got the money or the effort to fulfil her promise. So, Maggie cremates her dad and scatters his ashes over her back garden.  So, is Maggie wrong? I suspect that most people would think so, because there's something distasteful about breaking a vow to someone so recently deceased. But why? Let's suppose that Maggie's dad had no real friends, and no one really cares if he was buried or cremated. So, by consequentialism, Maggie and her family are actually better off by cremating him. It's cheaper, easier, and far more convenient. But one reason why we might find it so distasteful comes from Kant. #Kant believed that a moral act is one which obeys the moral law. So, promise keeping is an obligation. It's a duty that exists as part of an abstract moral code. When Maggie violates her promise, she violates the moral law of promise keeping. Kant believed that Maggie does not harm her dad, because her dad is dead, but Maggie harms humanity as a whole. Morality is duty, and duty transcends life and death. #ethics #philosophy #dead #duties
+
+## Transcript
+
+This is the story of Maggie, whose father is dying. She's sitting by his deathbed, holding his hand, and they're both saying everything that needs to be said. One day, her father turns to her and says, ‘Maggie, promise me one thing. Bury me next to your mother when I die.’ Maggie cries and she promises she will. She swears to him she will. Her dad dies later that week, and Maggie starts arranging the funeral. And she looks at how eye wateringly huge the burial costs will be. The church her mum is buried in is 200 miles overseas, and she hasn't got the money or the effort to fulfil her promise. So, Maggie cremates her dad and scatters his ashes over her back garden.  So, is Maggie wrong? I suspect that most people would think so, because there's something distasteful about breaking a vow to someone so recently deceased. But why? Let's suppose that Maggie's dad had no real friends, and no one really cares if he was buried or cremated. So, by consequentialism, Maggie and her family are actually better off by cremating him. It's cheaper, easier, and far more convenient. But one reason why we might find it so distasteful comes from Kant. #Kant believed that a moral act is one which obeys the moral law. So, promise keeping is an obligation. It's a duty that exists as part of an abstract moral code. When Maggie violates her promise, she violates the moral law of promise keeping. Kant believed that Maggie does not harm her dad, because her dad is dead, but Maggie harms humanity as a whole. Morality is duty, and duty transcends life and death. #ethics #philosophy #dead #duties

@@ -1,0 +1,18 @@
+# Sylvia #Plath once imagined herself looking up at a fig tree, where e...
+
+- **Video ID:** `7511715625392295190`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7511715625392295190
+- **Upload Date:** 20250603
+- **Duration:** 89.0s
+- **Views / Likes:** 269200 / 26500
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Sylvia #Plath once imagined herself looking up at a fig tree, where each fig represented a possible future, but she could only pick one. In one life, she had a family and lots of children, and in another life, she travelled the world with a backpack as a home. In another, she led a high-octane career as a lawyer or a scientist, perhaps. But as she looks on, dithering over her choice, the figs wither up and they fall away. This is one of the many things I spoke to Oliver Burkeman about in this week's Mini #Philosophy interview. In Burkeman's book, Time Management for Mortals, he makes a disarmingly simple point. You will not get everything done. The average human will live for around 4,000 weeks, and most of our ambitions, desires, and unreplied emails will go unfinished. So the question then becomes not 'How do I do more?' but 'What can I afford to care about?' There is a paradox here, and that is that I will be most free when I recognise how limited I am, because I will not be able to do everything. I will not be able to experience everything in life, and satisfy all of my dreams. If I have only 4,000 weeks, and every week is like a coin to spend, and eventually the coins will run out, accepting this is liberating. It means we can stop seeking perfection all of the time, and we can stop this relentless need to optimise every aspect of our being. Once we recognise our limit, and our finitude, you can stop trying to live a thousand lives at once. We can go back to living our own. We can devote our 4,000 weeks in a way that matters. #literature #mementomori
+
+## Transcript
+
+Sylvia #Plath once imagined herself looking up at a fig tree, where each fig represented a possible future, but she could only pick one. In one life, she had a family and lots of children, and in another life, she travelled the world with a backpack as a home. In another, she led a high-octane career as a lawyer or a scientist, perhaps. But as she looks on, dithering over her choice, the figs wither up and they fall away. This is one of the many things I spoke to Oliver Burkeman about in this week's Mini #Philosophy interview. In Burkeman's book, Time Management for Mortals, he makes a disarmingly simple point. You will not get everything done. The average human will live for around 4,000 weeks, and most of our ambitions, desires, and unreplied emails will go unfinished. So the question then becomes not 'How do I do more?' but 'What can I afford to care about?' There is a paradox here, and that is that I will be most free when I recognise how limited I am, because I will not be able to do everything. I will not be able to experience everything in life, and satisfy all of my dreams. If I have only 4,000 weeks, and every week is like a coin to spend, and eventually the coins will run out, accepting this is liberating. It means we can stop seeking perfection all of the time, and we can stop this relentless need to optimise every aspect of our being. Once we recognise our limit, and our finitude, you can stop trying to live a thousand lives at once. We can go back to living our own. We can devote our 4,000 weeks in a way that matters. #literature #mementomori

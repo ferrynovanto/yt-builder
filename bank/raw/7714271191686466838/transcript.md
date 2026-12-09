@@ -1,0 +1,18 @@
+# What does it actually mean to be tolerant? It's often seen as being o...
+
+- **Video ID:** `7714271191686466838`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7714271191686466838
+- **Upload Date:** 20261201
+- **Duration:** 98.0s
+- **Views / Likes:** 1 / 1
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+What does it actually mean to be tolerant? It's often seen as being open-minded, easy-going and fine with whatever anybody else wants to do, but this is almost the opposite of what it actually means. The word tolerant comes from Latin, where it means to put up with or to suffer. In 1598, the Edict of Nantes tolerated France's Protestants, but it didn't say that they were right. It said that the Catholic kingdom would put up with them under certain conditions. The German philosopher Rainer Forst argues that this is still how the idea works. In his book Toleration in Conflict, Forst argues that tolerance comes in two stages. First, there has to be an objection, where we think that this thing is wrong or not for me. For instance, I think that painting your house completely pink is a garish disaster. But second, there has to be acceptance, which is where we have a reason to put up with it anyway. I accept that you are allowed to do what you want to your own house. In other words, the person who doesn't care about what you believe, eat or wear isn't tolerating you, because they just don't care. Toleration is when you don't like something, don't want it or even hate it, but allow it to happen anyway. The vegan is tolerant of the meat-eater, the believer is tolerant of the atheist, the right-winger is tolerant of the left-winger. And so tolerance was never meant to be a warm feeling of liking everything and everyone. Tolerance has to mean something. It has to feel awkward and feel hard or even painful. We disagree with what somebody is doing, but we protect their right to do it.
+
+## Transcript
+
+What does it actually mean to be tolerant? It's often seen as being open-minded, easy-going and fine with whatever anybody else wants to do, but this is almost the opposite of what it actually means. The word tolerant comes from Latin, where it means to put up with or to suffer. In 1598, the Edict of Nantes tolerated France's Protestants, but it didn't say that they were right. It said that the Catholic kingdom would put up with them under certain conditions. The German philosopher Rainer Forst argues that this is still how the idea works. In his book Toleration in Conflict, Forst argues that tolerance comes in two stages. First, there has to be an objection, where we think that this thing is wrong or not for me. For instance, I think that painting your house completely pink is a garish disaster. But second, there has to be acceptance, which is where we have a reason to put up with it anyway. I accept that you are allowed to do what you want to your own house. In other words, the person who doesn't care about what you believe, eat or wear isn't tolerating you, because they just don't care. Toleration is when you don't like something, don't want it or even hate it, but allow it to happen anyway. The vegan is tolerant of the meat-eater, the believer is tolerant of the atheist, the right-winger is tolerant of the left-winger. And so tolerance was never meant to be a warm feeling of liking everything and everyone. Tolerance has to mean something. It has to feel awkward and feel hard or even painful. We disagree with what somebody is doing, but we protect their right to do it.

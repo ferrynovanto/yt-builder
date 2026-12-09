@@ -1,0 +1,18 @@
+# There are some people in life who seem to have a gravitational pull. ...
+
+- **Video ID:** `7497664669537045782`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7497664669537045782
+- **Upload Date:** 20250426
+- **Duration:** 87.0s
+- **Views / Likes:** 64000 / 6183
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+There are some people in life who seem to have a gravitational pull. I'm sure you know the type. These are those people who have such a strength of character that they will inspire you with a single word, and they will lift you up with a small gesture. Often, this comes with age or authority, but when somebody you respect says something, it carries a certain weight.  Sometimes this can be used for bad, such as in those thoughtless 'banality of evil' moments that come in 'just following orders.' At other times, these people can inspire us to greatness simply by their being great. When a person demonstrates courage, wisdom, or goodness, they pull us along with them.  This is the truth found in the #poem 'Our Greatest Fear' by Marianne #williamson .   Almost all societies have some conception of the moral exemplar. In Confucianism, it's known as the 'Junzi.' In #Daoism , it's the 'sage.' In #buddhism  , it's the ' #bodhisattva ,' and in the #greek  tradition, it's the 'hero.' These are those people who lead from the front, and bring people along with them. But in her poem, Williamson argues that we all have the power to be these moral exemplars.  And she puts it like this: 'As we let our own light shine, we unconsciously give other people permission to do the same. As we are liberated from our own fear, our presence automatically liberates others.'   If you don't have anybody in your life who lifts you up, then find them, either real, fictional, or historical. Because being around greatness makes you great. And if you spend time in the lightness of others, you too will shine. #philosophy #society #psychology #poetry
+
+## Transcript
+
+There are some people in life who seem to have a gravitational pull. I'm sure you know the type. These are those people who have such a strength of character that they will inspire you with a single word, and they will lift you up with a small gesture. Often, this comes with age or authority, but when somebody you respect says something, it carries a certain weight.  Sometimes this can be used for bad, such as in those thoughtless 'banality of evil' moments that come in 'just following orders.' At other times, these people can inspire us to greatness simply by their being great. When a person demonstrates courage, wisdom, or goodness, they pull us along with them.  This is the truth found in the #poem 'Our Greatest Fear' by Marianne #williamson .   Almost all societies have some conception of the moral exemplar. In Confucianism, it's known as the 'Junzi.' In #Daoism , it's the 'sage.' In #buddhism  , it's the ' #bodhisattva ,' and in the #greek  tradition, it's the 'hero.' These are those people who lead from the front, and bring people along with them. But in her poem, Williamson argues that we all have the power to be these moral exemplars.  And she puts it like this: 'As we let our own light shine, we unconsciously give other people permission to do the same. As we are liberated from our own fear, our presence automatically liberates others.'   If you don't have anybody in your life who lifts you up, then find them, either real, fictional, or historical. Because being around greatness makes you great. And if you spend time in the lightness of others, you too will shine. #philosophy #society #psychology #poetry

@@ -1,0 +1,18 @@
+# Sometimes in life you will meet a person who believes something that ...
+
+- **Video ID:** `7557327775955258646`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7557327775955258646
+- **Upload Date:** 20251004
+- **Duration:** 89.0s
+- **Views / Likes:** 366900 / 33600
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Sometimes in life you will meet a person who believes something that is wrong. Worse, they might even believe something that is damaging to either themselves or to other people. And in those situations, what do you do? If you've ever tried to change somebody's beliefs, you'll realise how difficult it is to do, because rational discussion often collapses into confrontational argument. But in 2024, a team from the University of Pennsylvania offered a possible solution, and it's called the bypassing technique. Bypassing is where, instead of providing some negative takedown of an argument, you instead provide positive counterclaims about the topic. For example, imagine somebody says to you that 'GMOs cause allergies.' Well, you could say to them that 'the health bodies of all the G7 countries agree that GMOs do not cause allergies.' And this might work, but rarely, because it's confrontational, and it'll force people to entrench in their positions. The bypassing technique asks you to pick out something positive about GMOs instead. Say something like, 'Well, did you know that GMOs actually alleviate world hunger, and they keep hundreds of thousands of people alive every year?' You haven't criticised somebody, you haven't made them feel silly, and you've recognised them as a rational, intelligent human being. Combatting misinformation is a complicated psychological topic, and there is no one-size-fits-all. But the bypassing technique might be one more weapon to add to the arsenal. Don't fact-check, don't correct people, don't fight the battle on their terms. Make the case for the other side seem so much better.
+
+## Transcript
+
+Sometimes in life you will meet a person who believes something that is wrong. Worse, they might even believe something that is damaging to either themselves or to other people. And in those situations, what do you do? If you've ever tried to change somebody's beliefs, you'll realise how difficult it is to do, because rational discussion often collapses into confrontational argument. But in 2024, a team from the University of Pennsylvania offered a possible solution, and it's called the bypassing technique. Bypassing is where, instead of providing some negative takedown of an argument, you instead provide positive counterclaims about the topic. For example, imagine somebody says to you that 'GMOs cause allergies.' Well, you could say to them that 'the health bodies of all the G7 countries agree that GMOs do not cause allergies.' And this might work, but rarely, because it's confrontational, and it'll force people to entrench in their positions. The bypassing technique asks you to pick out something positive about GMOs instead. Say something like, 'Well, did you know that GMOs actually alleviate world hunger, and they keep hundreds of thousands of people alive every year?' You haven't criticised somebody, you haven't made them feel silly, and you've recognised them as a rational, intelligent human being. Combatting misinformation is a complicated psychological topic, and there is no one-size-fits-all. But the bypassing technique might be one more weapon to add to the arsenal. Don't fact-check, don't correct people, don't fight the battle on their terms. Make the case for the other side seem so much better.

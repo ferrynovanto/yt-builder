@@ -1,0 +1,18 @@
+# You don't have to lie to deceive anybody. There are some people in li...
+
+- **Video ID:** `7528371380555992342`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7528371380555992342
+- **Upload Date:** 20250718
+- **Duration:** 82.0s
+- **Views / Likes:** 347700 / 37000
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You don't have to lie to deceive anybody. There are some people in life who will use slippery words to try and manipulate you. They will use ambiguous language to hide their true meaning, and to speak without saying anything. One example of this is what the philosopher Justin D'Ambrosio calls manipulative under specification.  Manipulative under specification is when you deliberately leave your meaning open, and let the listener or the reader fill in the details for you. For example, if I say, 'You going to the party later?' and you say, 'Well, I'll try my best,' that's not a yes, and it's not a no, and I'm left colouring in the details.  This is not especially new. George Orwell, for example, argued that words like 'democracy,' 'socialism,' 'patriotic,' 'realistic,' and 'justice' are intentionally under specified. It might be that the speaker has an understanding of those words, but they want the listeners to fill in the details. Politicians, of course, love the manipulative under specification. If they say, 'Let's make this country great again,' they let you colour in the details of what greatness means. Or if they say, 'Let's make the legal or the housing system fairer,' then you have to add your own understanding of fairness.  People under specify because it gives them an element of plausible deniability. They can always say, 'Well, that's not what I meant,' if things go wrong or you challenge them. People also under specify because it can sometimes be easier, or safer. At other times, it's just plain manipulation, and it needs to be called out for what it is.
+
+## Transcript
+
+You don't have to lie to deceive anybody. There are some people in life who will use slippery words to try and manipulate you. They will use ambiguous language to hide their true meaning, and to speak without saying anything. One example of this is what the philosopher Justin D'Ambrosio calls manipulative under specification.  Manipulative under specification is when you deliberately leave your meaning open, and let the listener or the reader fill in the details for you. For example, if I say, 'You going to the party later?' and you say, 'Well, I'll try my best,' that's not a yes, and it's not a no, and I'm left colouring in the details.  This is not especially new. George Orwell, for example, argued that words like 'democracy,' 'socialism,' 'patriotic,' 'realistic,' and 'justice' are intentionally under specified. It might be that the speaker has an understanding of those words, but they want the listeners to fill in the details. Politicians, of course, love the manipulative under specification. If they say, 'Let's make this country great again,' they let you colour in the details of what greatness means. Or if they say, 'Let's make the legal or the housing system fairer,' then you have to add your own understanding of fairness.  People under specify because it gives them an element of plausible deniability. They can always say, 'Well, that's not what I meant,' if things go wrong or you challenge them. People also under specify because it can sometimes be easier, or safer. At other times, it's just plain manipulation, and it needs to be called out for what it is.

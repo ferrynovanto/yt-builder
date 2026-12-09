@@ -1,0 +1,18 @@
+# Today, the word ‘selfish’ is an insult. If you're told that you are #...
+
+- **Video ID:** `7393332826374032672`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7393332826374032672
+- **Upload Date:** 20240719
+- **Duration:** 92.0s
+- **Views / Likes:** 21600 / 977
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Today, the word ‘selfish’ is an insult. If you're told that you are #selfish , there's an implicit command to change your ways. We should look after other people and give a bit of ourselves.  But for the philosopher Ayn Rand, this is just a performative virtue signalling of modernity. It's a world which describes any self-concern or self-interest as evil and only things that benefit others can be good. #Rand argues that so many of our supposed values today actually serve to stifle our ‘moral existence.’ The values we live by ought to benefit us. We ought to look after ourselves. And yet we bow to various warped virtues which look to make us suffer, and which ‘permit no concept of a self-respecting, self-supporting man.’  Rand gives two examples: ‘Today an industrialist who produces a fortune and a #gangster who robs a bank are regarded as equally immoral, since they both sought well for their own selfish benefit. A young man who gives up his career in order to support his parents is regarded as morally superior to a young man who endures an excruciating struggle and achieves his personal #ambition ’ Both are examples of a broken system.  For Rand, we’re torn between cynicism and guilt. We're cynical because we don't actually believe or act by these values. We just stick to performative social media posts and sing from the same hymn sheet. But we're also guilty because we want to stand up and assert something different, but we feel we can't. For Rand, the first step in changing this is to assert our right to ‘moral existence’ and to fulfil our own lives as we see fit. #selfrespect #independence  #ambitious #philosophy
+
+## Transcript
+
+Today, the word ‘selfish’ is an insult. If you're told that you are #selfish , there's an implicit command to change your ways. We should look after other people and give a bit of ourselves.  But for the philosopher Ayn Rand, this is just a performative virtue signalling of modernity. It's a world which describes any self-concern or self-interest as evil and only things that benefit others can be good. #Rand argues that so many of our supposed values today actually serve to stifle our ‘moral existence.’ The values we live by ought to benefit us. We ought to look after ourselves. And yet we bow to various warped virtues which look to make us suffer, and which ‘permit no concept of a self-respecting, self-supporting man.’  Rand gives two examples: ‘Today an industrialist who produces a fortune and a #gangster who robs a bank are regarded as equally immoral, since they both sought well for their own selfish benefit. A young man who gives up his career in order to support his parents is regarded as morally superior to a young man who endures an excruciating struggle and achieves his personal #ambition ’ Both are examples of a broken system.  For Rand, we’re torn between cynicism and guilt. We're cynical because we don't actually believe or act by these values. We just stick to performative social media posts and sing from the same hymn sheet. But we're also guilty because we want to stand up and assert something different, but we feel we can't. For Rand, the first step in changing this is to assert our right to ‘moral existence’ and to fulfil our own lives as we see fit. #selfrespect #independence  #ambitious #philosophy

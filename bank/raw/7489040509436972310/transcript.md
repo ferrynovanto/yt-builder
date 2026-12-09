@@ -1,0 +1,18 @@
+# A lot of people have had an out-of-body experience. The data varies a...
+
+- **Video ID:** `7489040509436972310`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7489040509436972310
+- **Upload Date:** 20250403
+- **Duration:** 89.0s
+- **Views / Likes:** 32500 / 2301
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A lot of people have had an out-of-body experience. The data varies a little bit, but it's thought that roughly 20% of the general public have had some kind of experience that they say puts them in a perspective beyond their own. And that's important because humans learn about the world from experience. Our beliefs are formed by what we see and feel. So, if somebody has a spiritual experience, does that prove the spiritual? If an #experience cannot be explained by this world, does that point to another world beyond us? In this week's Mini Philosophy newsletter, I spoke with Susan Blackmore about #consciousness , drugs and the #paranormal . When Blackmore was a student at #Oxford , she had a particularly intense and profound out-of-body experience. It was so profound that it inspired her to a life studying the paranormal. But Blackmore came to conclude that out-of-body experiences do not prove the metaphysical, but can be entirely explained by our biology. We can even stimulate these #spiritual experiences in the laboratory, and they fit perfectly well within our existing neuroscientific framework for consciousness. And so if we have natural explanations for natural phenomena, we don't need to use #supernatural ones. Blackmore is keen to point out that this doesn't change how important these experiences can be. Drug-induced #hallucinations and out-of-body experiences can be positively life-changing. They are key moments in people's lives so we can still seek them out and enjoy them. But we don't need to recourse to the metaphysical. They are just one of the many wondrous things that the mind can offer.
+
+## Transcript
+
+A lot of people have had an out-of-body experience. The data varies a little bit, but it's thought that roughly 20% of the general public have had some kind of experience that they say puts them in a perspective beyond their own. And that's important because humans learn about the world from experience. Our beliefs are formed by what we see and feel. So, if somebody has a spiritual experience, does that prove the spiritual? If an #experience cannot be explained by this world, does that point to another world beyond us? In this week's Mini Philosophy newsletter, I spoke with Susan Blackmore about #consciousness , drugs and the #paranormal . When Blackmore was a student at #Oxford , she had a particularly intense and profound out-of-body experience. It was so profound that it inspired her to a life studying the paranormal. But Blackmore came to conclude that out-of-body experiences do not prove the metaphysical, but can be entirely explained by our biology. We can even stimulate these #spiritual experiences in the laboratory, and they fit perfectly well within our existing neuroscientific framework for consciousness. And so if we have natural explanations for natural phenomena, we don't need to use #supernatural ones. Blackmore is keen to point out that this doesn't change how important these experiences can be. Drug-induced #hallucinations and out-of-body experiences can be positively life-changing. They are key moments in people's lives so we can still seek them out and enjoy them. But we don't need to recourse to the metaphysical. They are just one of the many wondrous things that the mind can offer.

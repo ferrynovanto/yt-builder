@@ -1,0 +1,18 @@
+# In #Russia, the sky is not blue, at least not in the same way as it i...
+
+- **Video ID:** `7428228446259547425`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7428228446259547425
+- **Upload Date:** 20241021
+- **Duration:** 89.0s
+- **Views / Likes:** 79100 / 4146
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+In #Russia, the sky is not blue, at least not in the same way as it is in London or New York. Because in Moscow, they don't just have one blue, they have two: dark blue and light blue. And if you ever find yourself needing directions from the Pormpuraaw people of #Australia , you'd better know your compass points because the Pormpuraaw don’t use ‘left’ and ‘right.’ They use navigational directions. These are examples of what's known as ‘linguistic relativity’ — a popular, if controversial, idea in the philosophy of language. In the early 20th century, Benjamin Lee Whorf and Edward Sapir suggested that the words we use will determine how we think. Our #language determines how we #experience the world. So, if you're learning #Chinese or #French or #Māori , you're not just learning new sounds, but rather a way to experience the world. But since then, the Sapir-Whorf hypothesis has come under scrutiny. Because, while Russians do seem to appreciate a wider range of blues, a Russian eye and the Russian brain is no different to a Kenyan’s or a Mexican’s. Almost all humans can learn how to experience things as other humans do. So, while a strong version of linguistic relativism might not be right, a weaker version might still be true. This is where words don't define how we think, but they might influence how we think. For example, when the #Japanese have a word like wabi-sabi for the beauty in broken, impermanent things, that means they are more inclined to recognise that, not that you or I can't. So, do your words define how you think? And are there any examples in your own language? #philosophy
+
+## Transcript
+
+In #Russia, the sky is not blue, at least not in the same way as it is in London or New York. Because in Moscow, they don't just have one blue, they have two: dark blue and light blue. And if you ever find yourself needing directions from the Pormpuraaw people of #Australia , you'd better know your compass points because the Pormpuraaw don’t use ‘left’ and ‘right.’ They use navigational directions. These are examples of what's known as ‘linguistic relativity’ — a popular, if controversial, idea in the philosophy of language. In the early 20th century, Benjamin Lee Whorf and Edward Sapir suggested that the words we use will determine how we think. Our #language determines how we #experience the world. So, if you're learning #Chinese or #French or #Māori , you're not just learning new sounds, but rather a way to experience the world. But since then, the Sapir-Whorf hypothesis has come under scrutiny. Because, while Russians do seem to appreciate a wider range of blues, a Russian eye and the Russian brain is no different to a Kenyan’s or a Mexican’s. Almost all humans can learn how to experience things as other humans do. So, while a strong version of linguistic relativism might not be right, a weaker version might still be true. This is where words don't define how we think, but they might influence how we think. For example, when the #Japanese have a word like wabi-sabi for the beauty in broken, impermanent things, that means they are more inclined to recognise that, not that you or I can't. So, do your words define how you think? And are there any examples in your own language? #philosophy

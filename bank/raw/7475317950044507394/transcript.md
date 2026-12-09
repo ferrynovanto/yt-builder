@@ -1,0 +1,18 @@
+# It's a beautiful, cheerful day and there's nobody in the park but you...
+
+- **Video ID:** `7475317950044507394`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7475317950044507394
+- **Upload Date:** 20250225
+- **Duration:** 89.0s
+- **Views / Likes:** 58900 / 5955
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+It's a beautiful, cheerful day and there's nobody in the park but you. And so, having a moment, you decide to do a jaunty skip and sing a silly song. You are lost in a mad joy. Suddenly, you see a man on a bench up ahead. He's trying to look away, but you both know that he's seen you. You cringe, you’re embarrassed, and your cheeks turn red. This is an example of what Jean-Paul #Sartre called ‘the look.’ In his book Being and Nothingness, Sartre makes a distinction between ‘en-soi’ and ‘pour-soi.’ En-soi is anything that is fixed and defined; it's usually the objects we #experience . Pour-soi, though, is your dynamic #consciousness directed out at the world. It's the me recording this video now, and it's the you watching me in some future now. For Sartre, the gaze of ‘the other’ will force me to look on myself as if from outside. It turns me from a subject into an object, and it fixes me. When somebody looks at you in this way, it will change how you perceive yourself. For example, you will become acutely aware of your body. When I'm alone, I hardly ever think about my body. It's something I ignore because it's just an extension of me. If somebody looks at me, though, my body becomes an object. It's something to be examined and judged. We can all relate to the look. It's the shame of being spotted doing something silly, crude, or wrong. It's the self-consciousness of being judged and also judging ourselves. The look is where our private life is dragged out into the public domain to be examined and judged. It shows us just how powerful somebody's eyes can be. #existentialism #philosophy #objectification
+
+## Transcript
+
+It's a beautiful, cheerful day and there's nobody in the park but you. And so, having a moment, you decide to do a jaunty skip and sing a silly song. You are lost in a mad joy. Suddenly, you see a man on a bench up ahead. He's trying to look away, but you both know that he's seen you. You cringe, you’re embarrassed, and your cheeks turn red. This is an example of what Jean-Paul #Sartre called ‘the look.’ In his book Being and Nothingness, Sartre makes a distinction between ‘en-soi’ and ‘pour-soi.’ En-soi is anything that is fixed and defined; it's usually the objects we #experience . Pour-soi, though, is your dynamic #consciousness directed out at the world. It's the me recording this video now, and it's the you watching me in some future now. For Sartre, the gaze of ‘the other’ will force me to look on myself as if from outside. It turns me from a subject into an object, and it fixes me. When somebody looks at you in this way, it will change how you perceive yourself. For example, you will become acutely aware of your body. When I'm alone, I hardly ever think about my body. It's something I ignore because it's just an extension of me. If somebody looks at me, though, my body becomes an object. It's something to be examined and judged. We can all relate to the look. It's the shame of being spotted doing something silly, crude, or wrong. It's the self-consciousness of being judged and also judging ourselves. The look is where our private life is dragged out into the public domain to be examined and judged. It shows us just how powerful somebody's eyes can be. #existentialism #philosophy #objectification

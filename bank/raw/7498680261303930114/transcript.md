@@ -1,0 +1,18 @@
+# Sometimes when you learn something new, it ruins what you have. If yo...
+
+- **Video ID:** `7498680261303930114`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7498680261303930114
+- **Upload Date:** 20250429
+- **Duration:** 89.0s
+- **Views / Likes:** 168500 / 21900
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Sometimes when you learn something new, it ruins what you have. If you learn, for example, that the diamond on your finger was made with the blood of child soldiers, its shine will dull. If you learn that the animals in the #circus are tortured off-stage, then it mutes the easy laughter. Learning your partner has been unfaithful turns all of those happy, magical, dancing memories into dust. In this week's Mini #Philosophy interview, I spoke with the author, Clare Dederer, who calls this changing experience 'the stain.' It's when you can't go back, and when you feel dirty somehow for enjoying something you once enjoyed. For Dederer, this is all too common in the art we consume. She gives an example: she was eating once in a restaurant when the song 'I Want You Back' by Jackson 5 comes on. It's a funky, catchy, and great song, and so she finds her body moving and her head bobbing. The art is inviting her. It's inviting her to dance, and she wants to respond in an instinctive and primal way. But then the rational part of her kicks in. The #MichaelJackson story is laced with trauma, abuse, and darkness. The early Jackson 5 days were stained by child exploitation and abuse, and the later Michael Jackson is stained again by the revelations that came out. Dederer's point is that we cannot detach the biography of the artist from the #art that they produce. Whether it be Roman Polanski, Woody Allen, David Bowie, or Harvey Weinstein, the stain is indelible and unavoidable. So, do you still enjoy stained art? Or do you disagree with what Dederer is saying? #ethics #aesthetics #artists
+
+## Transcript
+
+Sometimes when you learn something new, it ruins what you have. If you learn, for example, that the diamond on your finger was made with the blood of child soldiers, its shine will dull. If you learn that the animals in the #circus are tortured off-stage, then it mutes the easy laughter. Learning your partner has been unfaithful turns all of those happy, magical, dancing memories into dust. In this week's Mini #Philosophy interview, I spoke with the author, Clare Dederer, who calls this changing experience 'the stain.' It's when you can't go back, and when you feel dirty somehow for enjoying something you once enjoyed. For Dederer, this is all too common in the art we consume. She gives an example: she was eating once in a restaurant when the song 'I Want You Back' by Jackson 5 comes on. It's a funky, catchy, and great song, and so she finds her body moving and her head bobbing. The art is inviting her. It's inviting her to dance, and she wants to respond in an instinctive and primal way. But then the rational part of her kicks in. The #MichaelJackson story is laced with trauma, abuse, and darkness. The early Jackson 5 days were stained by child exploitation and abuse, and the later Michael Jackson is stained again by the revelations that came out. Dederer's point is that we cannot detach the biography of the artist from the #art that they produce. Whether it be Roman Polanski, Woody Allen, David Bowie, or Harvey Weinstein, the stain is indelible and unavoidable. So, do you still enjoy stained art? Or do you disagree with what Dederer is saying? #ethics #aesthetics #artists

@@ -1,0 +1,17 @@
+# Why is it that watching a Christmas advert can leave you sobbing on t...
+
+- **Video ID:** `7704996716029693206`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7704996716029693206
+- **Upload Date:** 20261106
+- **Duration:** 93.0s
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Why is it that watching a Christmas advert can leave you sobbing on the sofa? Why is it that, for some parents, the first notes of the Bluey theme tune are enough to set them off? It's almost Pavlovian, but if we're honest, it's not really about the advert or the cartoon. It's about our own kids, our own lives, and our own problems. According to Aristotle in his Poetics, we should view art as being more philosophical than historical, because history deals with individuals and particulars, such as what one man, like Alcibiades, actually does, but art deals with universals. It says what kind of person Alcibiades represents. And so the reason we fear tragedy is because the person suffering is like us. Take Shakespeare's play Othello. Very few people are generals in Venice, tricked by a man called Iago, but almost everybody knows what it's like to be jealous. Samuel Johnson wrote that in other writers, 'a character is too often an individual', but in Shakespeare, 'it is commonly a species'. Othello isn't just a man, he represents every lover everywhere. Bluey is incredibly specific. It's about a house in Brisbane, a dad called Bandit, and a game of keepy-uppies, but the more particular it gets, the more parents everywhere see their own lives in it. In other words, the universal comes through the particular, and parents all over the world are crying. So cry at the advert, cry at Bluey, because you are not just crying about your own life, you are crying about everyone's.
+
+## Transcript
+
+Why is it that watching a Christmas advert can leave you sobbing on the sofa? Why is it that, for some parents, the first notes of the Bluey theme tune are enough to set them off? It's almost Pavlovian, but if we're honest, it's not really about the advert or the cartoon. It's about our own kids, our own lives, and our own problems. According to Aristotle in his Poetics, we should view art as being more philosophical than historical, because history deals with individuals and particulars, such as what one man, like Alcibiades, actually does, but art deals with universals. It says what kind of person Alcibiades represents. And so the reason we fear tragedy is because the person suffering is like us. Take Shakespeare's play Othello. Very few people are generals in Venice, tricked by a man called Iago, but almost everybody knows what it's like to be jealous. Samuel Johnson wrote that in other writers, 'a character is too often an individual', but in Shakespeare, 'it is commonly a species'. Othello isn't just a man, he represents every lover everywhere. Bluey is incredibly specific. It's about a house in Brisbane, a dad called Bandit, and a game of keepy-uppies, but the more particular it gets, the more parents everywhere see their own lives in it. In other words, the universal comes through the particular, and parents all over the world are crying. So cry at the advert, cry at Bluey, because you are not just crying about your own life, you are crying about everyone's.

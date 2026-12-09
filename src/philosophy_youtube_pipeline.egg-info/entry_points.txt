@@ -1,0 +1,2 @@
+[console_scripts]
+ytpipe = pipeline.cli:main

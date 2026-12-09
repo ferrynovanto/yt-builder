@@ -1,0 +1,18 @@
+# Bayes Theorem is probably one of the most important things any ration...
+
+- **Video ID:** `7577769635387378966`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7577769635387378966
+- **Upload Date:** 20251128
+- **Duration:** 88.0s
+- **Views / Likes:** 347200 / 22100
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Bayes Theorem is probably one of the most important things any rational person can learn, because so many of our debates and disagreements that we shout at each other about are because we don't understand how our beliefs work. Bayes Theorem goes back to the 18th century, Thomas Bayes, and essentially it's a formula which asks: when we are presented with the evidence for something, how much should we believe it? Bayes Theorem teaches us that our beliefs are not fixed. They are probabilities. Our beliefs change as we weigh up new evidence against our assumptions, or what are called priors. In other words, we all carry with us certain ideas about how the world works, and new evidence will sometimes challenge us. For example, suppose somebody believes that smoking is good for you, or that mouth ulcers are caused by stress, or that human activity is unrelated to climate change. Those are your priors. Those are your starting points. These might come from culture, from biases, or from the best available existing information. Now imagine a new study comes along which challenges one of your priors. Well, a single study might not carry enough weight to change your existing beliefs. But eventually, the studies accumulate, and eventually the scales will tip. Bayes Theorem teaches us that being rational is not black or white. It's not even about true or false. It's about believing what is reasonable, based upon the best, and available, evidence. But for all of this to work, we have to have the best possible quality data. Without that, we only have priors and biases, and those are not very rational at all.
+
+## Transcript
+
+Bayes Theorem is probably one of the most important things any rational person can learn, because so many of our debates and disagreements that we shout at each other about are because we don't understand how our beliefs work. Bayes Theorem goes back to the 18th century, Thomas Bayes, and essentially it's a formula which asks: when we are presented with the evidence for something, how much should we believe it? Bayes Theorem teaches us that our beliefs are not fixed. They are probabilities. Our beliefs change as we weigh up new evidence against our assumptions, or what are called priors. In other words, we all carry with us certain ideas about how the world works, and new evidence will sometimes challenge us. For example, suppose somebody believes that smoking is good for you, or that mouth ulcers are caused by stress, or that human activity is unrelated to climate change. Those are your priors. Those are your starting points. These might come from culture, from biases, or from the best available existing information. Now imagine a new study comes along which challenges one of your priors. Well, a single study might not carry enough weight to change your existing beliefs. But eventually, the studies accumulate, and eventually the scales will tip. Bayes Theorem teaches us that being rational is not black or white. It's not even about true or false. It's about believing what is reasonable, based upon the best, and available, evidence. But for all of this to work, we have to have the best possible quality data. Without that, we only have priors and biases, and those are not very rational at all.

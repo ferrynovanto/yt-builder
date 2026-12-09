@@ -1,0 +1,18 @@
+# A lot of people are scared by AI. And even if some of the doomsayers ...
+
+- **Video ID:** `7392954550514191648`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7392954550514191648
+- **Upload Date:** 20240718
+- **Duration:** 86.0s
+- **Views / Likes:** 17100 / 732
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A lot of people are scared by AI. And even if some of the doomsayers exaggerate their point, there is something rational about fearing an intelligence far, far greater than ours. But one of the reassuring facts in AI research is that an #AI will stay locked in one corner of the internet, and we can always pull the plug.  But according to the writer Eliezer Yudkowsky, that’s an assumption we’d do well to challenge. In the early 2000s. #Yudkowsky argued that any suitably advanced AI would have no problem whatsoever in coercing or convincing us to release it from whatever limitations we gave it. It would not only be intelligent enough to manipulate us, but it would be far better at doing so than we are. It will work out what makes us tick, what we fear, and how to exploit us to their advantage. If interpersonal relationships are just a huge, multi-dimensional game of #chess , then AI will beat us eventually.  To prove this point, Yudkowsky did a series of experiments where he played the role of an AI, talking to a human through a #chatbot , a bit like a large language model. And what he proved was that he was able to manipulate humans at least once to let him out of the tiny box. And all it takes is one time. Because in that one-time AI could access the wider internet and various infrastructures connected to it.  Yudowsky’s point was that AI will not be contained. It will escape whatever prison we put it in. So, the most important thing in AI research is to make a ‘friendly AI,’ because when it does escape, we want it to be on our side. #philosophy #psychology #singularity #sciencefiction #scifi
+
+## Transcript
+
+A lot of people are scared by AI. And even if some of the doomsayers exaggerate their point, there is something rational about fearing an intelligence far, far greater than ours. But one of the reassuring facts in AI research is that an #AI will stay locked in one corner of the internet, and we can always pull the plug.  But according to the writer Eliezer Yudkowsky, that’s an assumption we’d do well to challenge. In the early 2000s. #Yudkowsky argued that any suitably advanced AI would have no problem whatsoever in coercing or convincing us to release it from whatever limitations we gave it. It would not only be intelligent enough to manipulate us, but it would be far better at doing so than we are. It will work out what makes us tick, what we fear, and how to exploit us to their advantage. If interpersonal relationships are just a huge, multi-dimensional game of #chess , then AI will beat us eventually.  To prove this point, Yudkowsky did a series of experiments where he played the role of an AI, talking to a human through a #chatbot , a bit like a large language model. And what he proved was that he was able to manipulate humans at least once to let him out of the tiny box. And all it takes is one time. Because in that one-time AI could access the wider internet and various infrastructures connected to it.  Yudowsky’s point was that AI will not be contained. It will escape whatever prison we put it in. So, the most important thing in AI research is to make a ‘friendly AI,’ because when it does escape, we want it to be on our side. #philosophy #psychology #singularity #sciencefiction #scifi

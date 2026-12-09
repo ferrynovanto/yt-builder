@@ -1,0 +1,18 @@
+# When you were born, you were given a timer. It looks a bit like an ho...
+
+- **Video ID:** `7431085217198116129`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7431085217198116129
+- **Upload Date:** 20241029
+- **Duration:** 88.0s
+- **Views / Likes:** 68800 / 4125
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+When you were born, you were given a timer. It looks a bit like an hourglass, and the grains of your life will drop from the top to the bottom. Each grain might represent an hour or a day, but they will always drop. And when the time is up, that's it. You're dead.  This is how Terry #Pratchett frames our lives in his famous Discworld novels, but it's also something that Walter Mehrer unpacks in his great book ‘God or Space.’  Mehrer puts it like this: ‘When man was finally able to stop and stand up in front of the mirror of himself, he realized his condition was time. We can laugh or cry, love or suffer, but the one thing that's not negotiable is #death .’  This fact defines our lives. We know that all of our obsessive efforts will come to the same end. The good, the bad, the rich, the poor, the old, and young will reach the same point — what Mehrer calls ‘disintegration.’ And that's an interesting word, because the point is that death is a kind of chaotic undoing. It's the unravelling of our fine plans and what Mehrer calls the invention of the #future . And so, we live in fear. We are terrified that what we do will be wiped away, and what we are will be labelled as pointless.  Mehrer’s book challenges the #paradigm of #time not as a dimension, but as a centre. In this, he echoes #Camus and points out that this is a kind of blessing. It takes the sting away from things and makes life a bit less serious. And what we're left with is a dancing, laughing, loving #absurdity which feels a lot like living. #literature #books #absurdity #mementomori
+
+## Transcript
+
+When you were born, you were given a timer. It looks a bit like an hourglass, and the grains of your life will drop from the top to the bottom. Each grain might represent an hour or a day, but they will always drop. And when the time is up, that's it. You're dead.  This is how Terry #Pratchett frames our lives in his famous Discworld novels, but it's also something that Walter Mehrer unpacks in his great book ‘God or Space.’  Mehrer puts it like this: ‘When man was finally able to stop and stand up in front of the mirror of himself, he realized his condition was time. We can laugh or cry, love or suffer, but the one thing that's not negotiable is #death .’  This fact defines our lives. We know that all of our obsessive efforts will come to the same end. The good, the bad, the rich, the poor, the old, and young will reach the same point — what Mehrer calls ‘disintegration.’ And that's an interesting word, because the point is that death is a kind of chaotic undoing. It's the unravelling of our fine plans and what Mehrer calls the invention of the #future . And so, we live in fear. We are terrified that what we do will be wiped away, and what we are will be labelled as pointless.  Mehrer’s book challenges the #paradigm of #time not as a dimension, but as a centre. In this, he echoes #Camus and points out that this is a kind of blessing. It takes the sting away from things and makes life a bit less serious. And what we're left with is a dancing, laughing, loving #absurdity which feels a lot like living. #literature #books #absurdity #mementomori

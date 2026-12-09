@@ -1,0 +1,18 @@
+# I had a #dream last night. An intense, vivid dream. There are few thi...
+
+- **Video ID:** `7463493150527556897`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7463493150527556897
+- **Upload Date:** 20250124
+- **Duration:** 88.0s
+- **Views / Likes:** 35300 / 2609
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+I had a #dream last night. An intense, vivid dream. There are few things more boring than hearing about other people's dreams, so all I will say is that the characters and the scenes within my dream felt real.  And for René Descartes, these kinds of dreams are reason why we might doubt everything.  #Descartes argued, that if we are to know anything with certainty, we have to doubt everything at least once. And to do so, Descartes presents three sceptical questions to sweep away everything that we think we know.  First, how can we trust our senses if they are known to be wrong? A stick will appear bent in water, for example, or I can make my thumb the size of the moon. And I remember Uncle Peter used to make a coin disappear at Christmas. Our senses aren't without error and they have been known to lie to us.  Second, my dream. Most of us occasionally experience these really vivid dreams, and they are the dreams that, at the time, you don't question at all. They feel real. But since the world feels real right now, how do we know that this might not also be a dream?  Finally, if we allow for a moment that there is the smallest possibility that there could be some kind of demon deceiving us, then how can we ever be 100% sure about anything? This thing we call ‘reality’ could, after all, just be The #Matrix , or a Truman Show, or a computer #simulation , or a bad acid trip. How can we tell?  Descartes finishes his first meditation on a sceptical note. How can we be sure of anything? How can you be sure that watching me right now is not a dream? #philosophy #french #epistemology
+
+## Transcript
+
+I had a #dream last night. An intense, vivid dream. There are few things more boring than hearing about other people's dreams, so all I will say is that the characters and the scenes within my dream felt real.  And for René Descartes, these kinds of dreams are reason why we might doubt everything.  #Descartes argued, that if we are to know anything with certainty, we have to doubt everything at least once. And to do so, Descartes presents three sceptical questions to sweep away everything that we think we know.  First, how can we trust our senses if they are known to be wrong? A stick will appear bent in water, for example, or I can make my thumb the size of the moon. And I remember Uncle Peter used to make a coin disappear at Christmas. Our senses aren't without error and they have been known to lie to us.  Second, my dream. Most of us occasionally experience these really vivid dreams, and they are the dreams that, at the time, you don't question at all. They feel real. But since the world feels real right now, how do we know that this might not also be a dream?  Finally, if we allow for a moment that there is the smallest possibility that there could be some kind of demon deceiving us, then how can we ever be 100% sure about anything? This thing we call ‘reality’ could, after all, just be The #Matrix , or a Truman Show, or a computer #simulation , or a bad acid trip. How can we tell?  Descartes finishes his first meditation on a sceptical note. How can we be sure of anything? How can you be sure that watching me right now is not a dream? #philosophy #french #epistemology

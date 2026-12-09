@@ -1,0 +1,18 @@
+# What would happen if you refused to say the lines that you are suppos...
+
+- **Video ID:** `7552902083930803478`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7552902083930803478
+- **Upload Date:** 20250922
+- **Duration:** 88.0s
+- **Views / Likes:** 18200 / 1130
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+What would happen if you refused to say the lines that you are supposed to? If you spoke your mind and acted as you actually are, what would people think? Do you think the world is ready for someone with no filter whatsoever? Because this is how the protagonist of Albert Camus' novel The Outsider treats the world.  And it's something I spoke to Laura Kennedy about in this week's Mini Philosophy interview, where we spent a happy hour discussing all things Camus. The Outsider's plot is fairly straightforward: after his mother dies, Meursault shoots 'the Arab' dead. At his trial, Meursault shows none of the usual reactions of a murderer. He's cold, nonchalant, and treats it all with indifferent detachment, even when it comes to the end. Meursault is somebody who won't play by the rules of the game, and we, the reader and the characters in the book, treat that with a mixture of respect and revulsion. On the one hand, we find it admirable when somebody speaks their mind; we find it authentic. On the other hand, there is something anti-social or sociopathic about somebody who never plays by the rules, or cares what other people think. For example, when Meursault says that he'll marry his girlfriend if that's what she wants, we appreciate his refreshing honesty. Yet when he fails to show any emotion whatsoever at his mother's funeral, or at his own murder trial, we see him as emotionless or broken, perhaps. So, do you want to be more like Meursault? Do you want to turn your back on social conformity and reject what the world tells you to do? Or do you think there is some value in fitting in and playing along?
+
+## Transcript
+
+What would happen if you refused to say the lines that you are supposed to? If you spoke your mind and acted as you actually are, what would people think? Do you think the world is ready for someone with no filter whatsoever? Because this is how the protagonist of Albert Camus' novel The Outsider treats the world.  And it's something I spoke to Laura Kennedy about in this week's Mini Philosophy interview, where we spent a happy hour discussing all things Camus. The Outsider's plot is fairly straightforward: after his mother dies, Meursault shoots 'the Arab' dead. At his trial, Meursault shows none of the usual reactions of a murderer. He's cold, nonchalant, and treats it all with indifferent detachment, even when it comes to the end. Meursault is somebody who won't play by the rules of the game, and we, the reader and the characters in the book, treat that with a mixture of respect and revulsion. On the one hand, we find it admirable when somebody speaks their mind; we find it authentic. On the other hand, there is something anti-social or sociopathic about somebody who never plays by the rules, or cares what other people think. For example, when Meursault says that he'll marry his girlfriend if that's what she wants, we appreciate his refreshing honesty. Yet when he fails to show any emotion whatsoever at his mother's funeral, or at his own murder trial, we see him as emotionless or broken, perhaps. So, do you want to be more like Meursault? Do you want to turn your back on social conformity and reject what the world tells you to do? Or do you think there is some value in fitting in and playing along?

@@ -1,0 +1,18 @@
+# Freddie is two years old. He sits on a mossy stone; his back is hunch...
+
+- **Video ID:** `7402591773572271393`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7402591773572271393
+- **Upload Date:** 20240813
+- **Duration:** 91.0s
+- **Views / Likes:** 24900 / 1579
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Freddie is two years old. He sits on a mossy stone; his back is hunched and his hands are filthy. He watches closely, almost so closely as to be touching, the prodigious and impossible strength of an ant carrying a leaf. The world outside of this ant is entirely forgotten. Everything that matters is what the ant is doing. It gets cold and it gets dark. And Freddie's dad tells him it's probably time to go inside. But Freddie doesn't listen, because he cares only for his ant.  According to #Aristotle , Freddie and all children like him are the first philosophers of the world, they embody something called thauma.  Thauma is a deep and immersive #curiosity which begins any #quest or adventure. The budding botanist who marvels at a tree's root network, and the young #chemist who sits in wonder at a #fireworks display, and the physicist whose neck arches from looking up at the stars for too long. They are all united in thauma.  Thauma is a deep pull from inside which needs to know. It's that insistent and compulsive voice which looks through the keyhole and spends hours on Google until the early hours, and sits on the mossy rock, looking at an ant. Thauma is what motivates a person. It drives the #scientist , the #philosopher and the #academic to find out. It’s the voice which says, ‘I have to know more about this wonderful thing.’ In many ways, thauma is a gift.  For Aristotle, #philosophy starts with thauma. A lot of people don't ‘get’ philosophy. They don't get that need to know. But everybody has some kind of thauma. What's yours? #wonder #becurious #learning #truestory
+
+## Transcript
+
+Freddie is two years old. He sits on a mossy stone; his back is hunched and his hands are filthy. He watches closely, almost so closely as to be touching, the prodigious and impossible strength of an ant carrying a leaf. The world outside of this ant is entirely forgotten. Everything that matters is what the ant is doing. It gets cold and it gets dark. And Freddie's dad tells him it's probably time to go inside. But Freddie doesn't listen, because he cares only for his ant.  According to #Aristotle , Freddie and all children like him are the first philosophers of the world, they embody something called thauma.  Thauma is a deep and immersive #curiosity which begins any #quest or adventure. The budding botanist who marvels at a tree's root network, and the young #chemist who sits in wonder at a #fireworks display, and the physicist whose neck arches from looking up at the stars for too long. They are all united in thauma.  Thauma is a deep pull from inside which needs to know. It's that insistent and compulsive voice which looks through the keyhole and spends hours on Google until the early hours, and sits on the mossy rock, looking at an ant. Thauma is what motivates a person. It drives the #scientist , the #philosopher and the #academic to find out. It’s the voice which says, ‘I have to know more about this wonderful thing.’ In many ways, thauma is a gift.  For Aristotle, #philosophy starts with thauma. A lot of people don't ‘get’ philosophy. They don't get that need to know. But everybody has some kind of thauma. What's yours? #wonder #becurious #learning #truestory

@@ -1,0 +1,18 @@
+# Karl Popper's Paradox of Tolerance argues that any open society which...
+
+- **Video ID:** `7543288544157011222`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7543288544157011222
+- **Upload Date:** 20250827
+- **Duration:** 89.0s
+- **Views / Likes:** 182600 / 15300
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Karl Popper's Paradox of Tolerance argues that any open society which allows for the total freedom of expression and of ideas risks intolerance taking over. Those who live under liberal democratic societies are best placed to overthrow those liberal democratic values. The revolution will be voted in. Fascism wins at the ballot box. And so, the Paradox of Tolerance says that we need to be intolerant to intolerant ideas. This is something I spoke to Hilary Lawson about in this week's Mini Philosophy interview, and we ask: how far should we entertain fringe or extreme ideas? When he presented his paradox, Popper was not arguing that we should censor, suppress, or deplatform ideas that we find dangerous in themselves. Instead, we should debate and discuss those ideas, so long as we can do so rationally and critically. But it's only when an ideology disallows this kind of debate that we should be vigilant. Lawson says something similar when he says that there is nothing wrong with alternative perspectives, and in fact, not talking about them and not identifying their weaknesses is one of the most dangerous things we can do. But we should always be critical about what we hear. We should ask not only whether it is right or wrong, but if we adopted that framework, what would be the consequences? Lawson's HowTheLightGetsIn festival is a good example of this. It showcases a diverse range of ideas in a philosophically mature and open environment. Ideas need to be exposed, and when something is exposed, we can see it in its glory, or how intellectually bankrupt it is.
+
+## Transcript
+
+Karl Popper's Paradox of Tolerance argues that any open society which allows for the total freedom of expression and of ideas risks intolerance taking over. Those who live under liberal democratic societies are best placed to overthrow those liberal democratic values. The revolution will be voted in. Fascism wins at the ballot box. And so, the Paradox of Tolerance says that we need to be intolerant to intolerant ideas. This is something I spoke to Hilary Lawson about in this week's Mini Philosophy interview, and we ask: how far should we entertain fringe or extreme ideas? When he presented his paradox, Popper was not arguing that we should censor, suppress, or deplatform ideas that we find dangerous in themselves. Instead, we should debate and discuss those ideas, so long as we can do so rationally and critically. But it's only when an ideology disallows this kind of debate that we should be vigilant. Lawson says something similar when he says that there is nothing wrong with alternative perspectives, and in fact, not talking about them and not identifying their weaknesses is one of the most dangerous things we can do. But we should always be critical about what we hear. We should ask not only whether it is right or wrong, but if we adopted that framework, what would be the consequences? Lawson's HowTheLightGetsIn festival is a good example of this. It showcases a diverse range of ideas in a philosophically mature and open environment. Ideas need to be exposed, and when something is exposed, we can see it in its glory, or how intellectually bankrupt it is.

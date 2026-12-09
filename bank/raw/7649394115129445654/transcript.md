@@ -1,0 +1,18 @@
+# You've probably heard of Occam's Razor, which says that if there are ...
+
+- **Video ID:** `7649394115129445654`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7649394115129445654
+- **Upload Date:** 20260609
+- **Duration:** 84.0s
+- **Views / Likes:** 288900 / 25300
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You've probably heard of Occam's Razor, which says that if there are two or more explanations for a fact, you should pick the simplest and the most obvious. For example, if you wake up tomorrow morning and find the ground is all wet, it's likely because it rained in the night and not because aliens landed and had a big water fight.  But Occam's Razor has an evil twin known as Occam's Broom, and it goes back to the late Daniel Dennett. Occam's Broom is when somebody sweeps away all of the facts because they are inconvenient, or do not satisfy the arguments they are trying to make.  For example, it might be a journalist who is trying to prove a point, and so only includes those facts and historical data points which support them. Or it might be when a pharmaceutical company promises a new drug and they run ten trials and in four the drug works perfectly. And those four are published, written up, and celebrated. But the six in which the drug did nothing are quietly filed away, and they are never spoken of again.  Occam's Broom is usually a kind of confirmation bias. It is when somebody wants to protect a belief, or to establish a certain narrative, and so they will cherry pick their facts, and they will leave out that which is inconvenient. But it is also more dangerous than an ordinary lie, because you cannot overturn that which you cannot see. If somebody leaves out the relevant data, you cannot hope to falsify it, or to challenge it.  Beware anybody who presents an argument that is faultless and without any critique whatsoever, the chances are they are leaving the things that they don't want you to see.
+
+## Transcript
+
+You've probably heard of Occam's Razor, which says that if there are two or more explanations for a fact, you should pick the simplest and the most obvious. For example, if you wake up tomorrow morning and find the ground is all wet, it's likely because it rained in the night and not because aliens landed and had a big water fight.  But Occam's Razor has an evil twin known as Occam's Broom, and it goes back to the late Daniel Dennett. Occam's Broom is when somebody sweeps away all of the facts because they are inconvenient, or do not satisfy the arguments they are trying to make.  For example, it might be a journalist who is trying to prove a point, and so only includes those facts and historical data points which support them. Or it might be when a pharmaceutical company promises a new drug and they run ten trials and in four the drug works perfectly. And those four are published, written up, and celebrated. But the six in which the drug did nothing are quietly filed away, and they are never spoken of again.  Occam's Broom is usually a kind of confirmation bias. It is when somebody wants to protect a belief, or to establish a certain narrative, and so they will cherry pick their facts, and they will leave out that which is inconvenient. But it is also more dangerous than an ordinary lie, because you cannot overturn that which you cannot see. If somebody leaves out the relevant data, you cannot hope to falsify it, or to challenge it.  Beware anybody who presents an argument that is faultless and without any critique whatsoever, the chances are they are leaving the things that they don't want you to see.

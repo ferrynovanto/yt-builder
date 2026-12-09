@@ -1,0 +1,18 @@
+# A good #apology is important. We all know what a bad apology looks li...
+
+- **Video ID:** `7444955634790862112`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7444955634790862112
+- **Upload Date:** 20241205
+- **Duration:** 89.0s
+- **Views / Likes:** 69400 / 6109
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A good #apology is important. We all know what a bad apology looks like. It's the one which says, ‘I'm sorry if you took offense.’ But to truly apologize to somebody, you must paint yourself as the #villain . You must say that you have done something wrong or made some mistake, and that you are far from perfect. A good apology is the humbling of an ego.  In the #philosophical literature, there are three essential elements to a good apology.  First, it must admit guilt. It says that this action was wrong, mistaken, or even evil, and that we are, at least in part, responsible for that action.  Second, it involves telling the recipients that you will try your best to not do that thing again. It says that this is not who you want to be—you want to do better.  Third, it must involve an honest and open effort to fix a relationship. It involves appreciating the worth of the person harmed, and states that they are valuable enough for you to care.  Even after all of this, apologies do not guarantee absolution. You give an apology in the hope, but not the expectation, that you will be #forgiven . When you apologize, you set yourself up as deserving of punishment, which may be given or not.  But there is also a social function to an apology, as much as a moral one. From as young as five years old, children prefer those who offer meaningful apologies because we warm to those who make amends for a wrong done.  Apologies are not a trifling, passing thing. Done badly, they can end a relationship. Done well, they might even forge it. #philosophy #relationships
+
+## Transcript
+
+A good #apology is important. We all know what a bad apology looks like. It's the one which says, ‘I'm sorry if you took offense.’ But to truly apologize to somebody, you must paint yourself as the #villain . You must say that you have done something wrong or made some mistake, and that you are far from perfect. A good apology is the humbling of an ego.  In the #philosophical literature, there are three essential elements to a good apology.  First, it must admit guilt. It says that this action was wrong, mistaken, or even evil, and that we are, at least in part, responsible for that action.  Second, it involves telling the recipients that you will try your best to not do that thing again. It says that this is not who you want to be—you want to do better.  Third, it must involve an honest and open effort to fix a relationship. It involves appreciating the worth of the person harmed, and states that they are valuable enough for you to care.  Even after all of this, apologies do not guarantee absolution. You give an apology in the hope, but not the expectation, that you will be #forgiven . When you apologize, you set yourself up as deserving of punishment, which may be given or not.  But there is also a social function to an apology, as much as a moral one. From as young as five years old, children prefer those who offer meaningful apologies because we warm to those who make amends for a wrong done.  Apologies are not a trifling, passing thing. Done badly, they can end a relationship. Done well, they might even forge it. #philosophy #relationships

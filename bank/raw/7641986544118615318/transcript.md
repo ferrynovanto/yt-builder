@@ -1,0 +1,18 @@
+# Toxic productivity is when you are told, or when you are expected to ...
+
+- **Video ID:** `7641986544118615318`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7641986544118615318
+- **Upload Date:** 20260520
+- **Duration:** 88.0s
+- **Views / Likes:** 127100 / 11000
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Toxic productivity is when you are told, or when you are expected to do so many things, and to be so efficient, at the expense of your own happiness or well-being. For example, when I open social media, there are people telling me what I should be doing. Somebody next to a fast car is telling me I should hustle and work more. A parent is telling me to be radically attentive to my children all of the time. A young couple in Vietnam are telling me to live a little, and to enjoy the moment.  But according to Oliver Burkeman, in a Big Think class, these aren't only unrealistic expectations, they are impossible. And accepting this is the first step in overcoming toxic productivity. This is what he had to say:  'It's not really difficult to get on top of all your to do's. It's actually completely impossible. And in that transition from really difficult to completely impossible, there's a moment of real kind of relief and relaxation.' So much guilt and disappointment is caused by the mismatch between how my life is and how it could be. But what Burkeman is saying is that I cannot live a thousand lives. I cannot be radically attentive to my children while also working all of the time, while also backpacking around Vietnam. And recognising that this is impossible is the first step in overcoming the guilt attached to toxic productivity.  It's classes like this that make me proud to be a Big Think columnist. And if you do want to enjoy videos like this, you can become a Big Think member to unlock these Classes. Hopefully, you will find your Oliver Burkeman video.  Explore more at bigthink.com/my-classes.
+
+## Transcript
+
+Toxic productivity is when you are told, or when you are expected to do so many things, and to be so efficient, at the expense of your own happiness or well-being. For example, when I open social media, there are people telling me what I should be doing. Somebody next to a fast car is telling me I should hustle and work more. A parent is telling me to be radically attentive to my children all of the time. A young couple in Vietnam are telling me to live a little, and to enjoy the moment.  But according to Oliver Burkeman, in a Big Think class, these aren't only unrealistic expectations, they are impossible. And accepting this is the first step in overcoming toxic productivity. This is what he had to say:  'It's not really difficult to get on top of all your to do's. It's actually completely impossible. And in that transition from really difficult to completely impossible, there's a moment of real kind of relief and relaxation.' So much guilt and disappointment is caused by the mismatch between how my life is and how it could be. But what Burkeman is saying is that I cannot live a thousand lives. I cannot be radically attentive to my children while also working all of the time, while also backpacking around Vietnam. And recognising that this is impossible is the first step in overcoming the guilt attached to toxic productivity.  It's classes like this that make me proud to be a Big Think columnist. And if you do want to enjoy videos like this, you can become a Big Think member to unlock these Classes. Hopefully, you will find your Oliver Burkeman video.  Explore more at bigthink.com/my-classes.

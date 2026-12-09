@@ -1,0 +1,18 @@
+# In his essay The Brain-Dead Megaphone, George Saunders opens with a s...
+
+- **Video ID:** `7573642331329432854`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7573642331329432854
+- **Upload Date:** 20251117
+- **Duration:** 88.0s
+- **Views / Likes:** 35100 / 3587
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+In his essay The Brain-Dead Megaphone, George Saunders opens with a story. Imagine that you are at a party full of interesting people talking about whatever they like, and suddenly somebody picks up a megaphone. They start gossiping about celebrities, ranting about politics, and judging everybody's appearances. People try to go back to talking, but the megaphone is so loud that people are forced to listen to this incoherent, unkind tabloid gossip.   Now, when the megaphone finally stops, people will start to follow their lead. There is a kind of flattening of conversation, a deterioration of imagination and variety. As Saunders puts it, the megaphone guy is having a transformative effect on the party. He's causing it to be 'dumber, less kind, and less coherent.'  Saunders' story is about the media. It's about how we are so fixated on what the media wants to talk about, that it infects how we talk with each other.  Of course, these days we can add social media into the equation as well. And so, when we meet other people, we might think that we can choose what to say. But in reality, our conversational topics are narrowly defined and copied. They are dull, they are outraged, and they are mean.    Saunders is not saying that humans aren't gossipy and mean, but that when our collective attention is, for so long, fixated on what the media project, our conversations will become so as well. And so, we need to talk about things beyond what the media are talking about. We need to reclaim our imagination. We need to take back our thoughts from what the man with the brain-dead megaphone is saying.
+
+## Transcript
+
+In his essay The Brain-Dead Megaphone, George Saunders opens with a story. Imagine that you are at a party full of interesting people talking about whatever they like, and suddenly somebody picks up a megaphone. They start gossiping about celebrities, ranting about politics, and judging everybody's appearances. People try to go back to talking, but the megaphone is so loud that people are forced to listen to this incoherent, unkind tabloid gossip.   Now, when the megaphone finally stops, people will start to follow their lead. There is a kind of flattening of conversation, a deterioration of imagination and variety. As Saunders puts it, the megaphone guy is having a transformative effect on the party. He's causing it to be 'dumber, less kind, and less coherent.'  Saunders' story is about the media. It's about how we are so fixated on what the media wants to talk about, that it infects how we talk with each other.  Of course, these days we can add social media into the equation as well. And so, when we meet other people, we might think that we can choose what to say. But in reality, our conversational topics are narrowly defined and copied. They are dull, they are outraged, and they are mean.    Saunders is not saying that humans aren't gossipy and mean, but that when our collective attention is, for so long, fixated on what the media project, our conversations will become so as well. And so, we need to talk about things beyond what the media are talking about. We need to reclaim our imagination. We need to take back our thoughts from what the man with the brain-dead megaphone is saying.

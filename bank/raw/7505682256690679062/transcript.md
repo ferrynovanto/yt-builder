@@ -1,0 +1,18 @@
+# If you ever read any #dystopian #literature or hear about some foreig...
+
+- **Video ID:** `7505682256690679062`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7505682256690679062
+- **Upload Date:** 20250518
+- **Duration:** 87.0s
+- **Views / Likes:** 68000 / 6661
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+If you ever read any #dystopian #literature or hear about some foreign dictator in some faraway land, it's tempting to think how lovely it is that we are free, how lovely it is to think, to behave and to live as we want. But according to the #philosopher Elizabeth Anderson, we are not as free as we might think. In fact, we are all unknowing subjects of a private dictatorship. Anderson argues that most workplaces are dictatorships. She writes, 'they don't merely govern workers, they dominate them.' Imagine a regime where superiors are unaccountable, where orders are arbitrary and even your private behaviour, your diet, your relationships and your politics is policed. This is the daily reality for many workers. Of course it might be said that you are free to leave, you can always quit your workplace. But Anderson argues that consent to an option within a set cannot justify the option set itself. In other words, being free to quit doesn't mean you are free, especially when the only alternative option is for many people, destitution, poverty and misery. Anderson argues that the #free market was never meant to serve these giant firms, but rather to liberate the individual artisan, the tradesperson or the farmer. Today, most of us serve these hierarchies we cannot challenge and live with contracts that we cannot negotiate. But this is not a call to revolution. Anderson's question is more modest but also more vital. It asks why we accept so little say in the governments that we serve throughout most of our working lives. #career #business #philosophy
+
+## Transcript
+
+If you ever read any #dystopian #literature or hear about some foreign dictator in some faraway land, it's tempting to think how lovely it is that we are free, how lovely it is to think, to behave and to live as we want. But according to the #philosopher Elizabeth Anderson, we are not as free as we might think. In fact, we are all unknowing subjects of a private dictatorship. Anderson argues that most workplaces are dictatorships. She writes, 'they don't merely govern workers, they dominate them.' Imagine a regime where superiors are unaccountable, where orders are arbitrary and even your private behaviour, your diet, your relationships and your politics is policed. This is the daily reality for many workers. Of course it might be said that you are free to leave, you can always quit your workplace. But Anderson argues that consent to an option within a set cannot justify the option set itself. In other words, being free to quit doesn't mean you are free, especially when the only alternative option is for many people, destitution, poverty and misery. Anderson argues that the #free market was never meant to serve these giant firms, but rather to liberate the individual artisan, the tradesperson or the farmer. Today, most of us serve these hierarchies we cannot challenge and live with contracts that we cannot negotiate. But this is not a call to revolution. Anderson's question is more modest but also more vital. It asks why we accept so little say in the governments that we serve throughout most of our working lives. #career #business #philosophy

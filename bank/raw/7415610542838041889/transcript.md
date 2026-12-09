@@ -1,0 +1,18 @@
+# So much about being human is growing used to things. We get used to h...
+
+- **Video ID:** `7415610542838041889`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7415610542838041889
+- **Upload Date:** 20240917
+- **Duration:** 92.0s
+- **Views / Likes:** 34600 / 2731
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+So much about being human is growing used to things. We get used to how a room is laid out, for example. But most importantly, we get used to other people. We get used to seeing certain colleagues at work or certain #friends at the weekend. For a great many people, we also get used to #love . We spend all of our days around one particular person that our minds almost seem to merge. We choreograph our behaviours to match the dance of our partner, and life becomes a symbiosis.  But often in the life we have to fall out of love. It might be a #breakup or a bereavement, but sometimes we have to learn to adapt to the world again. This is an example of what the #philosopher Amy Harbin calls a ‘disorientation experience.’  Harbin defines #disorientation as a ‘major life experience that makes it difficult for individuals to know how to go on.’ Many things can bring on disorientation. It might be coming out as gay, a debilitating illness, the death of a parent, or falling out of love. It's when an individual needs to relearn how to live their lives again.  For most people, after a period of disorientation, there is a reorientation period where we reconstruct the self, and discover reserves of #resilience and autonomy that we’ll carry with us forever. Disorientation is a kind of creative destruction from which something huge and important will take root. It's reconstructing the edifice of the self with an iron scaffold.  Disorientation is what it means to mature. It's when we learn to stand on our own two feet and meet the world as an individual. #philosophy #relationships #lifeadvice
+
+## Transcript
+
+So much about being human is growing used to things. We get used to how a room is laid out, for example. But most importantly, we get used to other people. We get used to seeing certain colleagues at work or certain #friends at the weekend. For a great many people, we also get used to #love . We spend all of our days around one particular person that our minds almost seem to merge. We choreograph our behaviours to match the dance of our partner, and life becomes a symbiosis.  But often in the life we have to fall out of love. It might be a #breakup or a bereavement, but sometimes we have to learn to adapt to the world again. This is an example of what the #philosopher Amy Harbin calls a ‘disorientation experience.’  Harbin defines #disorientation as a ‘major life experience that makes it difficult for individuals to know how to go on.’ Many things can bring on disorientation. It might be coming out as gay, a debilitating illness, the death of a parent, or falling out of love. It's when an individual needs to relearn how to live their lives again.  For most people, after a period of disorientation, there is a reorientation period where we reconstruct the self, and discover reserves of #resilience and autonomy that we’ll carry with us forever. Disorientation is a kind of creative destruction from which something huge and important will take root. It's reconstructing the edifice of the self with an iron scaffold.  Disorientation is what it means to mature. It's when we learn to stand on our own two feet and meet the world as an individual. #philosophy #relationships #lifeadvice

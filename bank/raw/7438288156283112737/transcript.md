@@ -1,0 +1,18 @@
+# I've got a friend – and I hope he isn’t watching – who once told me s...
+
+- **Video ID:** `7438288156283112737`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7438288156283112737
+- **Upload Date:** 20241117
+- **Duration:** 87.0s
+- **Views / Likes:** 59700 / 4921
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+I've got a friend – and I hope he isn’t watching – who once told me something funny. This was a few years ago, after a few beers, when he turned to me and said, “Do you know what? Can I tell you something funny?” “Yes, of course,” I replied. “Whenever I’m feeling stressed or anxious, I pretend to be a sloth.” “What?” I said. “Yes, I do things really, really slowly – like this.” Then he proceeded to demonstrate just how painfully slowly he could move. He turned his head like a #turtle . He gave long, exaggerated blinks as if he were completely exhausted, and he lifted his beer as though it were a brick. When a friend admits something like this, it’s only a matter of time before you try it yourself. And the amazing thing is, it worked. It really did soothe my #mind and #calm my #soul . In the 1980s, the #slow movement became a fad, and it gave rise to all sorts of subcultures – a form of #dieting, a kind of #DIY , and even a way of #parenting where you let boredom settle and allow the kids to invent their own fun. Philosophically, slow has a long pedigree. Socrates and Aristotle would philosophise on long, plodding walks. Descartes locked himself in a dark room just to think. And the Buddha meditated for six months before he discovered his Four Noble Truths. Doing things slowly is a kind of investment. The more time you give, the more of yourself you give. But in a YOLO, “just do it”, 24/7 world, there’s little time for being slow. Pretending to be a sloth might seem peculiar or irritating, but give it a go and see what happens. I bet you enjoy it just a bit. #life #culture #philosophy
+
+## Transcript
+
+I've got a friend – and I hope he isn’t watching – who once told me something funny. This was a few years ago, after a few beers, when he turned to me and said, “Do you know what? Can I tell you something funny?” “Yes, of course,” I replied. “Whenever I’m feeling stressed or anxious, I pretend to be a sloth.” “What?” I said. “Yes, I do things really, really slowly – like this.” Then he proceeded to demonstrate just how painfully slowly he could move. He turned his head like a #turtle . He gave long, exaggerated blinks as if he were completely exhausted, and he lifted his beer as though it were a brick. When a friend admits something like this, it’s only a matter of time before you try it yourself. And the amazing thing is, it worked. It really did soothe my #mind and #calm my #soul . In the 1980s, the #slow movement became a fad, and it gave rise to all sorts of subcultures – a form of #dieting, a kind of #DIY , and even a way of #parenting where you let boredom settle and allow the kids to invent their own fun. Philosophically, slow has a long pedigree. Socrates and Aristotle would philosophise on long, plodding walks. Descartes locked himself in a dark room just to think. And the Buddha meditated for six months before he discovered his Four Noble Truths. Doing things slowly is a kind of investment. The more time you give, the more of yourself you give. But in a YOLO, “just do it”, 24/7 world, there’s little time for being slow. Pretending to be a sloth might seem peculiar or irritating, but give it a go and see what happens. I bet you enjoy it just a bit. #life #culture #philosophy

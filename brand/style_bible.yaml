@@ -1,0 +1,226 @@
+brand_name: "Paper Philosophy"
+style_version: "4.0"
+default_theme: "paper-philosophy-editorial"
+
+palette:
+  cream_paper: "#F3EBDD"
+  terracotta: "#C4684A"
+  charcoal_ink: "#2B2B2B"
+  sage_green: "#8FA88A"
+  mustard_gold: "#D4A23C"
+  ochre: "#D4A23C"
+
+typography:
+  heading_font: "Playfair Display"
+  body_serif_font: "Lora"
+  fallback_stack: "'Playfair Display', 'Lora', Georgia, serif"
+
+visual_tracks:
+  flow_hero_max: 10
+  max_static_hold_sec: 6.0
+  cutout_still_jitter_fps: 10
+  cutout_still_push_pct: 3
+  data_card_components:
+    - "ChapterCard"
+    - "StatCounter"
+    - "PaperBarChart"
+    - "ComparisonDiagram"
+    - "QuoteCard"
+    - "LayeredCutout"
+
+banned_abstract_fillers:
+  - "empty staircase"
+  - "empty staircases"
+  - "sunglasses"
+  - "generic abstract shape"
+  - "generic abstract shapes"
+  - "floating geometric blob"
+
+banned_generic_tropes:
+  - "fountain pen"
+  - "wax seal"
+  - "figure on a pedestal"
+  - "abstract gray blocks"
+
+palette_description: "cream, terracotta, charcoal, sage green, mustard"
+
+allowed_accents:
+  terracotta: "pressure, conflict, the crowd"
+  mustard: "attention, authority, insight"
+  charcoal: "threat, institutions"
+  sage green: "truth, dissent, ally, independence, resolution (mandatory for the ending shot)"
+
+emotional_accent_arc:
+  terracotta: "tension / stakes"
+  ochre: "history / insight"
+  sage: "habit / relief"
+  charcoal: "contrast / finality"
+
+layout_taxonomy:
+  - "split_comparison"
+  - "macro_detail"
+  - "wide_isolation"
+  - "diagonal_tension"
+  - "layered_stack"
+  - "cast_shadow_metaphor"
+
+motion_verb_bank:
+  hinge_pivot:
+    description: "rigid paper piece hinges cleanly on one corner pin"
+    sfx: "page_turn"
+  peel_reveal:
+    description: "top cardstock layer peels sideways to reveal underneath"
+    sfx: "paper_slide"
+  stamp_settle:
+    description: "cutout settles down firmly onto cardstock with crisp shadow"
+    sfx: "stamp_thud"
+  unfold_open:
+    description: "folded paper crease unfolds flat across the surface"
+    sfx: "page_turn"
+  part_split:
+    description: "paired paper silhouettes slide apart left and right"
+    sfx: "paper_slide"
+  shadow_sweep:
+    description: "cast paper shadow sweeps slowly sideways across cardstock"
+    sfx: "toggle_click"
+
+fixed_text:
+  framing_rule: "Overhead wide/medium/close shot of [centered layered subject] on a flat theme paper background."
+  background_tail: "on a warm cream paper background."
+  style_suffix: "Mixed-media hand-cut paper collage editorial illustration, layered matte cardstock cut-outs with visible torn and scissor-cut edges, full-bleed 16:9 edge-to-edge cardstock composition, light halftone print grain, and real top-left paper drop shadows. Printed archival texture, flat 2D straight-on craft composition, clean text-free paper surfaces."
+  avoid_line: "clean text-free paper surfaces, printed editorial cut-outs without photorealistic faces, concrete script-grounded props only."
+  motion_prefix: "Animate this flat 2D hand-cut paper collage illustration with gentle rigid-paper motion."
+  motion_tail_translate: "while layered foreground and midground paper cut-outs drift with subtle 2.5D depth parallax across the flat paper surface. Keep flat straight-on 2D paper craft textures, torn edges, and crisp paper silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+  motion_tail_rotate: "while layered foreground and midground paper cut-outs hold subtle 2.5D depth parallax over the flat paper surface. Keep flat straight-on 2D paper craft textures, torn edges, and crisp paper silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+  motion_tail: "while layered foreground and midground paper cut-outs drift with subtle 2.5D depth parallax across the flat paper surface. Keep flat straight-on 2D paper craft textures, torn edges, and crisp paper silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+  max_accent_colors_per_shot: 2
+
+themes:
+  paper-philosophy-editorial:
+    label: "Paper Philosophy Editorial"
+    description: "Signature calm New Yorker x Vox layered paper collage with subtle halftone grain, full-bleed edge-to-edge cream cardstock, and warm paper shadows."
+    background_tail: "on a warm cream paper background."
+    style_suffix: "Mixed-media hand-cut paper collage editorial illustration, layered matte cardstock cut-outs with visible torn and scissor-cut edges, full-bleed 16:9 edge-to-edge cardstock composition, light halftone print grain, and real top-left paper drop shadows. Printed archival texture, flat 2D straight-on craft composition, clean text-free paper surfaces."
+    motion_prefix: "Animate this flat 2D hand-cut paper collage illustration with gentle rigid-paper motion."
+    motion_tail_translate: "while layered foreground and midground paper cut-outs drift with subtle 2.5D depth parallax across the flat paper surface. Keep flat straight-on 2D paper craft textures, torn edges, and crisp paper silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    motion_tail_rotate: "while layered foreground and midground paper cut-outs hold subtle 2.5D depth parallax over the flat paper surface. Keep flat straight-on 2D paper craft textures, torn edges, and crisp paper silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    chapter_backgrounds:
+      default: "warm cream paper"
+      tension: "aged parchment paper"
+      authority: "muted warm-stone paper"
+      resolution: "soft pale-sage paper"
+  newsprint-editorial:
+    label: "Newsprint Editorial (Vox Classic)"
+    description: "Mid-century front-page editorial paper collage with heavy halftone print grain, blank aged newsprint strips, and scanned-document lighting."
+    background_tail: "on an aged newsprint cream paper background."
+    style_suffix: "Mixed-media front-page editorial paper collage, layered scissor-cut figures and blank aged newsprint strips with torn edges, full-bleed 16:9 edge-to-edge cardstock composition, heavy halftone print dots, and real top-left paper drop shadows. Printed archival ink texture, flat straight-on scanned-document light, clean text-free paper surfaces."
+    motion_prefix: "Animate this flat 2D front-page editorial paper collage with crisp rigid-paper motion."
+    motion_tail_translate: "while layered foreground and midground cut-outs drift with subtle 2.5D depth parallax across the flat newsprint paper. Keep flat straight-on 2D ink grain, torn paper edges, and silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    motion_tail_rotate: "while layered foreground and midground cut-outs hold subtle 2.5D depth parallax over the flat newsprint paper. Keep flat straight-on 2D ink grain, torn paper edges, and silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    chapter_backgrounds:
+      default: "aged newsprint cream paper"
+      tension: "muted ochre paper"
+      authority: "warm slate-paper"
+      resolution: "pale sage paper"
+  swiss-modern:
+    label: "Swiss Modern Cutout"
+    description: "Swiss International Typographic inspired paper-cutout collage with crisp scissor-cut cardstock edges, modular editorial balance, and subtle paper grain."
+    background_tail: "on a crisp off-white paper background."
+    style_suffix: "Swiss editorial hand-cut paper collage illustration, crisp scissor-cut matte cardstock shapes and silhouettes, clean modular layout, subtle paper print grain, and sharp top-left paper drop shadows. Printed tactile craft texture, flat 2D straight-on studio light, clean text-free paper surfaces."
+    motion_prefix: "Animate this flat 2D Swiss editorial paper cutout illustration with clean rigid-paper motion."
+    motion_tail_translate: "while layered foreground and midground cardstock pieces drift with subtle 2.5D depth parallax across the flat paper surface. Keep flat straight-on 2D geometric edges and matte textures completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    motion_tail_rotate: "while layered foreground and midground cardstock pieces hold subtle 2.5D depth parallax over the flat paper surface. Keep flat straight-on 2D geometric edges and matte textures completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    chapter_backgrounds:
+      default: "crisp off-white paper"
+      tension: "warm sand paper"
+      authority: "cool pale-gray paper"
+      resolution: "soft sage paper"
+  wpa-propaganda:
+    label: "WPA Screenprint Collage"
+    description: "1930s WPA screenprint poster paper collage with tactile ink grain, bold carved cardstock silhouettes, torn paper layers, and full-bleed edge-to-edge cardstock."
+    background_tail: "on a warm linen-cream paper background."
+    style_suffix: "1930s WPA screenprint editorial paper collage, bold carved matte cardstock silhouettes with visible torn paper borders, full-bleed 16:9 edge-to-edge cardstock composition, tactile screenprint ink grain, and real top-left paper drop shadows. Printed archival craft texture, flat 2D straight-on composition, clean text-free paper surfaces."
+    motion_prefix: "Animate this flat 2D WPA screenprint paper collage with steady rigid-paper motion."
+    motion_tail_translate: "while layered foreground and midground screenprint cut-outs drift with subtle 2.5D depth parallax across the flat linen paper. Keep flat straight-on 2D ink grain, torn borders, and silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    motion_tail_rotate: "while layered foreground and midground screenprint cut-outs hold subtle 2.5D depth parallax over the flat linen paper. Keep flat straight-on 2D ink grain, torn borders, and silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+    chapter_backgrounds:
+      default: "warm linen-cream paper"
+      tension: "muted ochre-tan paper"
+      authority: "muted slate-charcoal paper"
+      resolution: "muted sage paper"
+
+motif_library:
+  - "pedestal"
+  - "step_down"
+  - "spotlight"
+  - "scale"
+  - "mask"
+  - "speech_bubble"
+  - "shadow_figure"
+  - "doors"
+  - "pillars"
+  - "island"
+  - "pile"
+  - "sprout"
+  - "crowd_one"
+  - "table_row"
+  - "shield"
+  - "stamp"
+  - "lever_panel"
+  - "round_table"
+  - "desk_pen"
+  - "bars"
+  - "wave_saucer"
+  - "phone_bubbles"
+  - "bridge"
+  - "custom"
+
+recurring_narrator:
+  name: "Narrator Silhouette"
+  tag: "@Narrator"
+  description: "optional attached reference figure only"
+
+medium_prefix: "Overhead medium shot of"
+
+veo_motion_rules: "Animate this flat 2D hand-cut paper collage illustration with gentle rigid-paper motion. [One or two concrete cut-out elements + clean 2D lateral/rotational paper verb: slides left/right/up/down, rotates, tilts, turns, opens, lifts, lowers — NEVER Z-axis 'slides forward'] while layered foreground and midground paper cut-outs drift with subtle 2.5D depth parallax across the flat paper surface. Keep flat straight-on 2D paper craft textures, torn edges, and crisp paper silhouettes completely rigid and stable in one smooth continuous shot with soft paper rustle audio only."
+
+negative_constraints: "Clean text-free paper surfaces, printed editorial cut-outs without photorealistic faces, flat 2D rigid cardstock without 3D morphing, concrete script-grounded props only; NO abstract filler metaphors (empty staircases, sunglasses, generic abstract shapes) — every shot prompt must visually prove its narration line."
+
+safe_zones:
+  youtube_16x9:
+    width: 1920
+    height: 1080
+    aspect_label: "Subject centered cleanly on empty theme paper space."
+  shorts_9x16:
+    width: 1080
+    height: 1920
+    aspect_label: "Subject centered cleanly on empty theme paper space."
+
+ratios:
+  still_hold_range_sec: [7, 14]
+  animate_count_range: [4, 5]
+  max_custom_shots: 80
+  max_adjacent_identical_framing: 2
+  ban_generic_filler_objects:
+    - "folded blank paper slip"
+    - "blank cream cardstock slip"
+    - "folded blank notebook"
+    - "solid mustard circle"
+    - "clean cardstock slip"
+    - "empty staircase"
+    - "empty staircases"
+    - "sunglasses"
+    - "generic abstract shape"
+    - "generic abstract shapes"
+
+ingredients:
+  surface_cream: "CreamCardstockSurface"
+  surface_kraft: "CreamMatteTabletop"
+  style_anchor: "PaperCutoutStyleAnchor"
+  narrator_cutout: "NarratorSilhouetteReference"
+
+assembly:
+  fps: 24
+  paper_grain_opacity: 0.08
+  music_duck_db: -12.0
+  short_max_duration_sec: 58.0

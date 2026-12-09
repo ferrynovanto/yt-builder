@@ -1,0 +1,18 @@
+# If you say that somebody has main character syndrome, you mean that t...
+
+- **Video ID:** `7555831799931309334`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7555831799931309334
+- **Upload Date:** 20250930
+- **Duration:** 89.0s
+- **Views / Likes:** 199500 / 17000
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+If you say that somebody has main character syndrome, you mean that they see themselves as the star of the story. The spotlight is only on them, and everybody else is a side character at best. In some respects, main character syndrome can be a good thing. It’s about self-care, about self-love, and about manifesting. It’s about embracing authenticity and expressing yourself. But in an essay for Aeon, Anna Gotlib argues that main character syndrome is both morally and psychologically damaging to everyone. Gotlib argues that the philosophical problem with main character syndrome is that it wrongly imagines humans as isolated islands. But the self is relational, because we only know who we are, what we think, and what we stand for when we interact with other people. We need to hear other people’s stories as well as tell our own if we are to grow. It’s only in the existential back and forth with another consciousness that we can become intelligible to our self. The other problem is a moral one, because if we devote the spotlight only to ourselves, then we miss the suffering of other people. Main character syndrome privileges one voice and marginalises the rest, and it licenses subtle forms of manipulation where we treat other people present as expendable scenery for the larger plot of us. Both connection and love require us to attend to the inner life of another human being. And if you only focus on yourself, then you cannot know love. Yes, life is a story, but if you only focus on your own, you will find it to be a small one. The richest plots are not just one, they are many.
+
+## Transcript
+
+If you say that somebody has main character syndrome, you mean that they see themselves as the star of the story. The spotlight is only on them, and everybody else is a side character at best. In some respects, main character syndrome can be a good thing. It’s about self-care, about self-love, and about manifesting. It’s about embracing authenticity and expressing yourself. But in an essay for Aeon, Anna Gotlib argues that main character syndrome is both morally and psychologically damaging to everyone. Gotlib argues that the philosophical problem with main character syndrome is that it wrongly imagines humans as isolated islands. But the self is relational, because we only know who we are, what we think, and what we stand for when we interact with other people. We need to hear other people’s stories as well as tell our own if we are to grow. It’s only in the existential back and forth with another consciousness that we can become intelligible to our self. The other problem is a moral one, because if we devote the spotlight only to ourselves, then we miss the suffering of other people. Main character syndrome privileges one voice and marginalises the rest, and it licenses subtle forms of manipulation where we treat other people present as expendable scenery for the larger plot of us. Both connection and love require us to attend to the inner life of another human being. And if you only focus on yourself, then you cannot know love. Yes, life is a story, but if you only focus on your own, you will find it to be a small one. The richest plots are not just one, they are many.

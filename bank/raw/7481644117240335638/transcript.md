@@ -1,0 +1,18 @@
+# In 2023, @sarahthebookfairynoticed something about the comments you r...
+
+- **Video ID:** `7481644117240335638`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7481644117240335638
+- **Upload Date:** 20250314
+- **Duration:** 89.0s
+- **Views / Likes:** 642700 / 36600
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+In 2023, @sarahthebookfairynoticed something about the comments you read on #socialmedia, and I’m sure it’s something that you have noticed too. It all started when a vegan influencer named Kara posted a recipe for a bean soup. It was a wholesome, hearty, and well-cooked #beansoup. And yet, the comments were littered with bean haters. “What if I don't like beans?” “How can I substitute the beans?” “What if I am allergic to beans?” Sarah the Book Fairy argued that the social media age encourages people to make everything about themselves. A video could be about absolutely anything, and yet people will find a way to say how it applies or does not apply to them. But this is not as new as it might seem, because 400 years ago, the philosopher Francis Bacon called this the “idol of the cave,” which is the tendency we all have to see things filtered through our own experiences and our own background. For example, if I ask you to imagine “a typical #breakfast ,” what comes to mind? If I ask you to imagine “#God ,” what do you see? Almost everything we think about is filtered through our unique #culture , upbringing, and our experiences. But the Book Fairy’s point is a bit deeper than that. It's about a lack of #empathy. The psychologist Carl Rogers argued that we have to engage directly with other people's experiences in what he calls “empathetic immersion.” If we are to form healthy, lasting, and loving #relationships, we have to stop making everything about us. We have to step inside somebody else's shoes, and we have to walk a bit. We have to try to understand how life is like inside another person. #philosophy
+
+## Transcript
+
+In 2023, @sarahthebookfairynoticed something about the comments you read on #socialmedia, and I’m sure it’s something that you have noticed too. It all started when a vegan influencer named Kara posted a recipe for a bean soup. It was a wholesome, hearty, and well-cooked #beansoup. And yet, the comments were littered with bean haters. “What if I don't like beans?” “How can I substitute the beans?” “What if I am allergic to beans?” Sarah the Book Fairy argued that the social media age encourages people to make everything about themselves. A video could be about absolutely anything, and yet people will find a way to say how it applies or does not apply to them. But this is not as new as it might seem, because 400 years ago, the philosopher Francis Bacon called this the “idol of the cave,” which is the tendency we all have to see things filtered through our own experiences and our own background. For example, if I ask you to imagine “a typical #breakfast ,” what comes to mind? If I ask you to imagine “#God ,” what do you see? Almost everything we think about is filtered through our unique #culture , upbringing, and our experiences. But the Book Fairy’s point is a bit deeper than that. It's about a lack of #empathy. The psychologist Carl Rogers argued that we have to engage directly with other people's experiences in what he calls “empathetic immersion.” If we are to form healthy, lasting, and loving #relationships, we have to stop making everything about us. We have to step inside somebody else's shoes, and we have to walk a bit. We have to try to understand how life is like inside another person. #philosophy

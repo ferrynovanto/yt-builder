@@ -1,0 +1,18 @@
+# We all get anxious from time to time. It's easy to be trapped inside ...
+
+- **Video ID:** `7391476661285342497`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7391476661285342497
+- **Upload Date:** 20240714
+- **Duration:** 81.0s
+- **Views / Likes:** 30900 / 1759
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+We all get anxious from time to time. It's easy to be trapped inside of your head, tumbling through anxious thoughts and with only your whispered worries for company. But the ancient Stoics have a piece of advice, and it's advice mirrored in a great many traditions: stop and stare at something. Today we demonize staring. After all, if you saw someone on the pavement staring at a tree you would probably cross the road to ignore them. And yet, awe, wonder, and the simple beauty of life is essential to who we are. The #Stoic Marcus Aurelius argued that we should ‘Dwell on the beauty of life. Stare at the stars and see yourself running with them.’ There's great perspective to be found in nature. So, when we sit cocooned in our home as rain thunders down, it's easy to appreciate how small we are. When we see a tiny ant heft a leaf ten times its size, the struggle and strength of it plucks at some common sympathy. When we look up at the stars, we can appreciate the majesty and magnificence of the universe, a universe in which we play a role.  Many will know what #Aurelius means. The #stars will lure you in with how shiny and pretty they are. But the longer that you look, there's a shift in your being. There's an at-oneness with the universe and a stepping out of yourself and outside of your anxieties.  So, the Stoic advice is when you're next feeling anxious or worried or run down by life, pause a moment to reflect on the #beauty of life. Appreciate the blueness of the sky and the breeze on your skin. Look at the stars. #philosophy #stoicism #mentalhealth #wonder #awesome
+
+## Transcript
+
+We all get anxious from time to time. It's easy to be trapped inside of your head, tumbling through anxious thoughts and with only your whispered worries for company. But the ancient Stoics have a piece of advice, and it's advice mirrored in a great many traditions: stop and stare at something. Today we demonize staring. After all, if you saw someone on the pavement staring at a tree you would probably cross the road to ignore them. And yet, awe, wonder, and the simple beauty of life is essential to who we are. The #Stoic Marcus Aurelius argued that we should ‘Dwell on the beauty of life. Stare at the stars and see yourself running with them.’ There's great perspective to be found in nature. So, when we sit cocooned in our home as rain thunders down, it's easy to appreciate how small we are. When we see a tiny ant heft a leaf ten times its size, the struggle and strength of it plucks at some common sympathy. When we look up at the stars, we can appreciate the majesty and magnificence of the universe, a universe in which we play a role.  Many will know what #Aurelius means. The #stars will lure you in with how shiny and pretty they are. But the longer that you look, there's a shift in your being. There's an at-oneness with the universe and a stepping out of yourself and outside of your anxieties.  So, the Stoic advice is when you're next feeling anxious or worried or run down by life, pause a moment to reflect on the #beauty of life. Appreciate the blueness of the sky and the breeze on your skin. Look at the stars. #philosophy #stoicism #mentalhealth #wonder #awesome

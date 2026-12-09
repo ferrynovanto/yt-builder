@@ -1,0 +1,18 @@
+# When a young child is grumpy, or angry, or in pain, a good trick is t...
+
+- **Video ID:** `7395198099678924065`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7395198099678924065
+- **Upload Date:** 20240724
+- **Duration:** 82.0s
+- **Views / Likes:** 256200 / 32700
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+When a young child is grumpy, or angry, or in pain, a good trick is to try and distract them. You say, ‘Wow, look at that shiny thing over there!’ And usually it works. But it turns out that adults aren't that much different and we are distracted easily too.  For Karl Marx, religion is the ultimate misdirection. For Marx, religion is a tool used by the ruling classes to keep the working classes in place. It does this in two ways.  Firstly, it promises heaven to the meek, obedient and mild, and at the same time it threatens hell to those who revolt and object.  Secondly, religion functions much like a drug or opium, which is designed to dull the proletariat who are kept numb from their pain and thus happy with their miserable lot. They sing songs, waft incense, and say prayers, which keeps them too busy or afraid to question how unfair the world order really is.  Marx is not quite as angry about religion as Lenin later was, but what's clear is that Marx thought that ‘man makes religion’ and uses it as a tool for submission, and that ‘the abolition of religion as the illusory happiness of the people is the demand for their real happiness.’ Which is to say that if we rid ourselves of these notions of a divine judge, or these hymns that reinforce the established order, humanity can finally look after itself, and at the injustices in the world.  If there is no future happiness or eternal bliss in heaven, then why should we tolerate the death, poverty and misery there is on earth? To accept religion is to reject a better current life. #marx #marxism #religion #atheism #god #atheist
+
+## Transcript
+
+When a young child is grumpy, or angry, or in pain, a good trick is to try and distract them. You say, ‘Wow, look at that shiny thing over there!’ And usually it works. But it turns out that adults aren't that much different and we are distracted easily too.  For Karl Marx, religion is the ultimate misdirection. For Marx, religion is a tool used by the ruling classes to keep the working classes in place. It does this in two ways.  Firstly, it promises heaven to the meek, obedient and mild, and at the same time it threatens hell to those who revolt and object.  Secondly, religion functions much like a drug or opium, which is designed to dull the proletariat who are kept numb from their pain and thus happy with their miserable lot. They sing songs, waft incense, and say prayers, which keeps them too busy or afraid to question how unfair the world order really is.  Marx is not quite as angry about religion as Lenin later was, but what's clear is that Marx thought that ‘man makes religion’ and uses it as a tool for submission, and that ‘the abolition of religion as the illusory happiness of the people is the demand for their real happiness.’ Which is to say that if we rid ourselves of these notions of a divine judge, or these hymns that reinforce the established order, humanity can finally look after itself, and at the injustices in the world.  If there is no future happiness or eternal bliss in heaven, then why should we tolerate the death, poverty and misery there is on earth? To accept religion is to reject a better current life. #marx #marxism #religion #atheism #god #atheist

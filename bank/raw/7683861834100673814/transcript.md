@@ -1,0 +1,18 @@
+# The most dangerous thing that anyone can say to anybody else is that ...
+
+- **Video ID:** `7683861834100673814`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7683861834100673814
+- **Upload Date:** 20260910
+- **Duration:** 97.0s
+- **Views / Likes:** 49500 / 5005
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The most dangerous thing that anyone can say to anybody else is that right and wrong no longer applies to them. It's because of who they are, or what they've done, or what they've said, that they are no longer part of the same moral community as everyone else.  This is what Susan Opotow calls moral exclusion.  Opotow argues that in everyday life, we tend to assume people exist within what Opotow calls the 'scope of justice'. Most people deserve respect and compassion. They shouldn't be harmed. But people can be pushed outside of this scope. And so excluded, they are seen as undeserving of moral concern. And you can be as cruel as you like to those people. For Opotow, exclusion comes in three stages.  The first is difference. They aren't like us, so we set them apart. They don't look like us, they don't behave like us, and they don't think like us.  Second, we moralise difference. We say that being different in this or that way always makes you bad.  And third, most dangerously of all, there is the exclusion. We say that because they are bad, the normal rules don't apply. They are beyond compassion. They are beyond justice. They are beyond morality. For example, if somebody cheats on their partner, it doesn't mean that they no longer matter as a human being. They are still part of the moral community.  It's sometimes said that we should judge a civilisation by how well it treats its criminals and its deviants. Because one of civilisation's greatest achievements isn't about being kind to people that we love. It's believing that even people that we despise remain inside our moral circle.
+
+## Transcript
+
+The most dangerous thing that anyone can say to anybody else is that right and wrong no longer applies to them. It's because of who they are, or what they've done, or what they've said, that they are no longer part of the same moral community as everyone else.  This is what Susan Opotow calls moral exclusion.  Opotow argues that in everyday life, we tend to assume people exist within what Opotow calls the 'scope of justice'. Most people deserve respect and compassion. They shouldn't be harmed. But people can be pushed outside of this scope. And so excluded, they are seen as undeserving of moral concern. And you can be as cruel as you like to those people. For Opotow, exclusion comes in three stages.  The first is difference. They aren't like us, so we set them apart. They don't look like us, they don't behave like us, and they don't think like us.  Second, we moralise difference. We say that being different in this or that way always makes you bad.  And third, most dangerously of all, there is the exclusion. We say that because they are bad, the normal rules don't apply. They are beyond compassion. They are beyond justice. They are beyond morality. For example, if somebody cheats on their partner, it doesn't mean that they no longer matter as a human being. They are still part of the moral community.  It's sometimes said that we should judge a civilisation by how well it treats its criminals and its deviants. Because one of civilisation's greatest achievements isn't about being kind to people that we love. It's believing that even people that we despise remain inside our moral circle.

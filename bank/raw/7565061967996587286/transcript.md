@@ -1,0 +1,18 @@
+# What if the reason that we are failing is because we are not failing ...
+
+- **Video ID:** `7565061967996587286`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7565061967996587286
+- **Upload Date:** 20251025
+- **Duration:** 89.0s
+- **Views / Likes:** 69400 / 6474
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+What if the reason that we are failing is because we are not failing deeply enough? We often assume that if we get something wrong, we only have to change a few things, work a few more hours, say a few words, and buy something off Amazon. But this superficial tinkering around the edges is unlikely to change much.  And according to Dąbrowski's idea of positive disintegration, sometimes we need to burn it all down and start again from scratch. In the 1960s and 70s, Dąbrowski argued that most of our lives are governed by what he called 'low-level integration.' These are all of those values and habits that you inherit, which motivate your behaviour. Sometimes you might know about these, as when somebody says, 'I am a people pleaser,' but sometimes they might be deep and hidden away, as when somebody pleases only certain types of people. But Dąbrowski argued that there are certain crises in life that can shatter this inherited structure. These crises can then clear the way for a chosen self, one built through conscious ideals, rather than automatic ones. Of course, not every collapse transforms, because some people are keen to reassemble themselves based upon old habits, old patterns, and old values. But Dąbrowski argues that sometimes, when we utterly, totally, and devastatingly fail, we should pause to look at the bits. Some parts we might want to use again, but some we might decide are more harm than good.  Dąbrowski argues that when the structure is weak, and the roots are rotten, we need a root and branch change. Sometimes we need to start again and build ourselves from scratch.
+
+## Transcript
+
+What if the reason that we are failing is because we are not failing deeply enough? We often assume that if we get something wrong, we only have to change a few things, work a few more hours, say a few words, and buy something off Amazon. But this superficial tinkering around the edges is unlikely to change much.  And according to Dąbrowski's idea of positive disintegration, sometimes we need to burn it all down and start again from scratch. In the 1960s and 70s, Dąbrowski argued that most of our lives are governed by what he called 'low-level integration.' These are all of those values and habits that you inherit, which motivate your behaviour. Sometimes you might know about these, as when somebody says, 'I am a people pleaser,' but sometimes they might be deep and hidden away, as when somebody pleases only certain types of people. But Dąbrowski argued that there are certain crises in life that can shatter this inherited structure. These crises can then clear the way for a chosen self, one built through conscious ideals, rather than automatic ones. Of course, not every collapse transforms, because some people are keen to reassemble themselves based upon old habits, old patterns, and old values. But Dąbrowski argues that sometimes, when we utterly, totally, and devastatingly fail, we should pause to look at the bits. Some parts we might want to use again, but some we might decide are more harm than good.  Dąbrowski argues that when the structure is weak, and the roots are rotten, we need a root and branch change. Sometimes we need to start again and build ourselves from scratch.

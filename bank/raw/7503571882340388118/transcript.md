@@ -1,0 +1,18 @@
+# The revolution will not be televised. The catastrophic upheaval of ev...
+
+- **Video ID:** `7503571882340388118`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7503571882340388118
+- **Upload Date:** 20250512
+- **Duration:** 85.0s
+- **Views / Likes:** 139900 / 17100
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The revolution will not be televised. The catastrophic upheaval of everything will not come knocking at your door, or be posted through your letterbox. It will be something far more ignorable, like some frog sitting in heated water. The world around us will start to burn, and we'll be too busy doing other things to notice. This is one of the many things I spoke to the Booker Prize-winning author, Paul Lynch, about in this week's Mini #Philosophy interview. In Lynch's book, Prophet Song, we are introduced to an #Ireland on the cusp of revolution. The novel focuses on Eilish, a #mother who has to care for three boys, and a daughter who has to care for her fading dad. Eilish barely has any time to look up from her life. She watches in alarm as the far-right government brings in emergency powers, and she stays up late, waiting for her husband to come home. But she's too busy doing the school run and putting food on the table to do anything more. She is stretched and exhausted by the busyness of life, and so the world around her collapses as she's making a shopping list. Totalitarianism never comes on the back of just one event in history. Instead, as Lynch puts it, totalitarianism becomes possible when people no longer have the space internally to think. We are so distracted and worried by life, and so busy just getting by, that the world could collapse and everything we take for granted could vanish, and we might not even notice. And even if, and when, we do notice, what can people like Eilish do differently to stop it? #philosopher #society #literature #fiction
+
+## Transcript
+
+The revolution will not be televised. The catastrophic upheaval of everything will not come knocking at your door, or be posted through your letterbox. It will be something far more ignorable, like some frog sitting in heated water. The world around us will start to burn, and we'll be too busy doing other things to notice. This is one of the many things I spoke to the Booker Prize-winning author, Paul Lynch, about in this week's Mini #Philosophy interview. In Lynch's book, Prophet Song, we are introduced to an #Ireland on the cusp of revolution. The novel focuses on Eilish, a #mother who has to care for three boys, and a daughter who has to care for her fading dad. Eilish barely has any time to look up from her life. She watches in alarm as the far-right government brings in emergency powers, and she stays up late, waiting for her husband to come home. But she's too busy doing the school run and putting food on the table to do anything more. She is stretched and exhausted by the busyness of life, and so the world around her collapses as she's making a shopping list. Totalitarianism never comes on the back of just one event in history. Instead, as Lynch puts it, totalitarianism becomes possible when people no longer have the space internally to think. We are so distracted and worried by life, and so busy just getting by, that the world could collapse and everything we take for granted could vanish, and we might not even notice. And even if, and when, we do notice, what can people like Eilish do differently to stop it? #philosopher #society #literature #fiction

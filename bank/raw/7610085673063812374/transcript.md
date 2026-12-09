@@ -1,0 +1,18 @@
+# I thought that smoking was bad for me and that exercise was good. And...
+
+- **Video ID:** `7610085673063812374`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7610085673063812374
+- **Upload Date:** 20260223
+- **Duration:** 90.0s
+- **Views / Likes:** 609800 / 66700
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+I thought that smoking was bad for me and that exercise was good. And yet, when I spoke to my mate Dave at the weekend in the pub, he told me about his uncle, who lived to 95 and yet smoked every day and never exercised once.  This is an example of what philosophers and logicians call the 'anecdotal fallacy,' it is when we mistakenly use one story to override a general pattern. It's when somebody denies climate change because of one cold winter, or assumes seat belts aren't effective because they know a story about somebody who survived a crash without one. It's when we let one anecdotal story override mountains of evidence. 4 00 years ago, and before our talk of fallacies and biases, the philosopher Francis Bacon called this the idol of the cave. This is our tendency to trust our limited personal experiences over broader truths. We live in our own small caves of experience, and we assume that what we see there represents the whole world. The problem is that humans retain stories more than statistics. We remember the headline of the plane crash, rather than the millions who fly safely every day. We don't know anybody who's had a crash in the car while using their phone, and so we carry on doing so. The problem is that this leads to terrible decisions. We fear flying while we text in the car. We trust our uncle's advice over the general expert consensus.  Bacon's message is as important today as it was back then. Do not confuse the shadows on your own cave wall for reality, because one story is only one data point. The general pattern, and the general rule, is often more important than the exception.
+
+## Transcript
+
+I thought that smoking was bad for me and that exercise was good. And yet, when I spoke to my mate Dave at the weekend in the pub, he told me about his uncle, who lived to 95 and yet smoked every day and never exercised once.  This is an example of what philosophers and logicians call the 'anecdotal fallacy,' it is when we mistakenly use one story to override a general pattern. It's when somebody denies climate change because of one cold winter, or assumes seat belts aren't effective because they know a story about somebody who survived a crash without one. It's when we let one anecdotal story override mountains of evidence. 4 00 years ago, and before our talk of fallacies and biases, the philosopher Francis Bacon called this the idol of the cave. This is our tendency to trust our limited personal experiences over broader truths. We live in our own small caves of experience, and we assume that what we see there represents the whole world. The problem is that humans retain stories more than statistics. We remember the headline of the plane crash, rather than the millions who fly safely every day. We don't know anybody who's had a crash in the car while using their phone, and so we carry on doing so. The problem is that this leads to terrible decisions. We fear flying while we text in the car. We trust our uncle's advice over the general expert consensus.  Bacon's message is as important today as it was back then. Do not confuse the shadows on your own cave wall for reality, because one story is only one data point. The general pattern, and the general rule, is often more important than the exception.

@@ -1,0 +1,18 @@
+# You can hear my full interview with @drrachelbarr in the Mini Philoso...
+
+- **Video ID:** `7545446380282727702`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7545446380282727702
+- **Upload Date:** 20250902
+- **Duration:** 89.0s
+- **Views / Likes:** 91600 / 7944
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+You can hear my full interview with @drrachelbarr in the Mini Philosophy newsletter which is sent out every Friday. If you would like to find out more, you can sign up from the link in my bio. Here’s the transcript: Imagine the near future where an AI can paint like Michelangelo, compose like Mozart, or write like Jane Austen. The art would have perfect form and be indistinguishable from that of the artists themselves. An LLM could produce a masterpiece in the time it takes you to sing 'Happy Birthday.' But in this week's Mini Philosophy interview, Rachel Barr asks an important question: why would AI bother to do so? And the answer to that question gets to the heart of being human. Yes, we can prompt an LLM to draw like Salvador Dalí, or to write like Toni Morrison. AI art is an incredible, breathtaking, wondrous output, but without any motivation or reason to do so. An AI will expectantly wait, an open text box with a blinking cursor. It has no need to paint the world, and no need to sing about its troubles. There are no feelings that it desperately has to put onto paper before they slip away. This is how Rachel put it to me: 'Humans create because it's innate. It's like there's a reason we're existentially angsty, and it's that we've got very complex inner worlds and we're social. So we... we need to figure out what we're feeling and express it. And art and creative activities is the language we use to do that.' For human beings, creativity is a need. A song lyric will capture a grief you cannot name, and a painting will elicit joy you did not know. Human beings don't need to be told to make art. We have to.
+
+## Transcript
+
+You can hear my full interview with @drrachelbarr in the Mini Philosophy newsletter which is sent out every Friday. If you would like to find out more, you can sign up from the link in my bio. Here’s the transcript: Imagine the near future where an AI can paint like Michelangelo, compose like Mozart, or write like Jane Austen. The art would have perfect form and be indistinguishable from that of the artists themselves. An LLM could produce a masterpiece in the time it takes you to sing 'Happy Birthday.' But in this week's Mini Philosophy interview, Rachel Barr asks an important question: why would AI bother to do so? And the answer to that question gets to the heart of being human. Yes, we can prompt an LLM to draw like Salvador Dalí, or to write like Toni Morrison. AI art is an incredible, breathtaking, wondrous output, but without any motivation or reason to do so. An AI will expectantly wait, an open text box with a blinking cursor. It has no need to paint the world, and no need to sing about its troubles. There are no feelings that it desperately has to put onto paper before they slip away. This is how Rachel put it to me: 'Humans create because it's innate. It's like there's a reason we're existentially angsty, and it's that we've got very complex inner worlds and we're social. So we... we need to figure out what we're feeling and express it. And art and creative activities is the language we use to do that.' For human beings, creativity is a need. A song lyric will capture a grief you cannot name, and a painting will elicit joy you did not know. Human beings don't need to be told to make art. We have to.

@@ -1,0 +1,18 @@
+# A ‘mechanically integrated group’ is any portion of #society that sha...
+
+- **Video ID:** `7492040251704085782`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7492040251704085782
+- **Upload Date:** 20250411
+- **Duration:** 89.0s
+- **Views / Likes:** 24700 / 1698
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A ‘mechanically integrated group’ is any portion of #society that shares certain values or ways of life. For example, it might be the workers in a company, a #bookclub that meets in a town hall, or a #church congregation. For #Durkheim , these groups don't just cooperate; they coexist. They are held together by likeness. Over time, these groups establish strong #social norms. There are rules, sometimes formal, but often unspoken. All mechanically integrated groups have these norms, and those who violate them are labelled deviant and then reprimanded or even banned.  Because while we might challenge or mock these social norms, they are important to our well-being. Because for Durkheim, what we are seeing today is a life without them, a condition that he labelled ‘anomie.’ Anomie is more than the feeling that you don't belong. It's a feeling of being cast adrift, with all the social structures that once grounded us having fractured. We are so used these days to rejecting all kinds of social or peer pressure. We are told, 'Be yourself,' even if it means stepping away from the crowd. But when we do so, we forget the #psychological and #existential benefits that come from being in the crowd. We are wired to live in societies. In times of rapid economic or social change, we need the handrails of social norms and the security of shared values. When we have rapid change as well as the disintegration of social structures, then we have anomie. We are lost and we are afraid. When the world around us seems to be upended, we need each other more than ever.
+
+## Transcript
+
+A ‘mechanically integrated group’ is any portion of #society that shares certain values or ways of life. For example, it might be the workers in a company, a #bookclub that meets in a town hall, or a #church congregation. For #Durkheim , these groups don't just cooperate; they coexist. They are held together by likeness. Over time, these groups establish strong #social norms. There are rules, sometimes formal, but often unspoken. All mechanically integrated groups have these norms, and those who violate them are labelled deviant and then reprimanded or even banned.  Because while we might challenge or mock these social norms, they are important to our well-being. Because for Durkheim, what we are seeing today is a life without them, a condition that he labelled ‘anomie.’ Anomie is more than the feeling that you don't belong. It's a feeling of being cast adrift, with all the social structures that once grounded us having fractured. We are so used these days to rejecting all kinds of social or peer pressure. We are told, 'Be yourself,' even if it means stepping away from the crowd. But when we do so, we forget the #psychological and #existential benefits that come from being in the crowd. We are wired to live in societies. In times of rapid economic or social change, we need the handrails of social norms and the security of shared values. When we have rapid change as well as the disintegration of social structures, then we have anomie. We are lost and we are afraid. When the world around us seems to be upended, we need each other more than ever.

@@ -1,0 +1,18 @@
+# How often are you left with nothing to do? I mean, really, nothing to...
+
+- **Video ID:** `7499848636369472790`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7499848636369472790
+- **Upload Date:** 20250502
+- **Duration:** 88.0s
+- **Views / Likes:** 146200 / 13500
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+How often are you left with nothing to do? I mean, really, nothing to do? I don't mean with a phone to scroll, or a #tv  to binge, but when you're stuck in a room, or on the bus, or in a car, with no stimulation whatsoever.    In his book The #burnout Society, Byung-Chul Han argues that modern humans have regressed to a kind of wildness. We are constantly bombarded by endless stimuli, and so are forced to live like animals, scanning for predators.    Han argues that #hyperactivity  is a kind of regression. Our phones, multitasking, and frantically switching between tabs are symptoms of the kind of nervous energy you need in the wild: twitching, uncertain, and ready to pounce.    Han argues that the curse of societies before now was to be an obedient subject. You feared the emperor, the ruler, or the governing power. You feared being put into prisons or workhouses. Now, though, we are achievement subjects, which means that we constantly want to be better, stronger, and fuller. We are slaves to the #gods of constant optimisation, and #toxic positivity.    There is a paradox at the heart of Han's argument, and that's because if we live in an age where nothing is impossible, we feel disappointed when we settle for the possible. And so we exploit ourselves. We burn out all of our energy trying to do the impossible, and we drain our reserves trying to fly.    Han's answer is an ancient one: it's slow contemplation and deep attention. We must reacquaint ourselves again with boredom. Only then can we resist the hysterical hyperactivity that's hollowing us out.   #philosophy #relax #rest
+
+## Transcript
+
+How often are you left with nothing to do? I mean, really, nothing to do? I don't mean with a phone to scroll, or a #tv  to binge, but when you're stuck in a room, or on the bus, or in a car, with no stimulation whatsoever.    In his book The #burnout Society, Byung-Chul Han argues that modern humans have regressed to a kind of wildness. We are constantly bombarded by endless stimuli, and so are forced to live like animals, scanning for predators.    Han argues that #hyperactivity  is a kind of regression. Our phones, multitasking, and frantically switching between tabs are symptoms of the kind of nervous energy you need in the wild: twitching, uncertain, and ready to pounce.    Han argues that the curse of societies before now was to be an obedient subject. You feared the emperor, the ruler, or the governing power. You feared being put into prisons or workhouses. Now, though, we are achievement subjects, which means that we constantly want to be better, stronger, and fuller. We are slaves to the #gods of constant optimisation, and #toxic positivity.    There is a paradox at the heart of Han's argument, and that's because if we live in an age where nothing is impossible, we feel disappointed when we settle for the possible. And so we exploit ourselves. We burn out all of our energy trying to do the impossible, and we drain our reserves trying to fly.    Han's answer is an ancient one: it's slow contemplation and deep attention. We must reacquaint ourselves again with boredom. Only then can we resist the hysterical hyperactivity that's hollowing us out.   #philosophy #relax #rest

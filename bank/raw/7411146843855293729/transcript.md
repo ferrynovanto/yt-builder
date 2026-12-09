@@ -1,0 +1,18 @@
+# Most people confuse being #alone with loneliness. It's a peculiar nar...
+
+- **Video ID:** `7411146843855293729`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7411146843855293729
+- **Upload Date:** 20240905
+- **Duration:** 91.0s
+- **Views / Likes:** 99300 / 8764
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Most people confuse being #alone with loneliness. It's a peculiar narrative of modern life which sees somebody #single as sad and somebody living alone as somehow incomplete. It's part of a mindset which obsessively feels the need to fill the empty space. But being single is not some broken pre-marital state we have to endure. But learning to be alone is one of the most important things anybody can do.  This is what #Schopenhauer talked about when he talked about the idea of solitude.  #Solitude is the ability to be at home with yourself. It's to spend time with yourself and find the company enjoyable. To be solitary is to retreat into yourself and to take great pleasure in what you have to offer. When we're solitary, we can reach into communion with the self. We can think as freely and as honestly as we like. It's only when we separate ourselves from others and remove distractions that we find the space to meditate on ourselves. In solitude, a great many things are discovered.  For Schopenhauer, it's not the single or solitary person who is broken, but rather the person who is scared to be alone. It’s the person who cannot rest with themselves. A person who flits from #relationship to #relationships , or who seeks to deafen the silence with noise, is the one who needs help. A person who's perfectly comfortable with a table for one, is not cause for concern. It’s a cause for celebration.  A person who cannot love themselves will find it hard to #love others, and a person who cannot be at #peace alone will find it hard to be at peace at all. #philosophy #happiness
+
+## Transcript
+
+Most people confuse being #alone with loneliness. It's a peculiar narrative of modern life which sees somebody #single as sad and somebody living alone as somehow incomplete. It's part of a mindset which obsessively feels the need to fill the empty space. But being single is not some broken pre-marital state we have to endure. But learning to be alone is one of the most important things anybody can do.  This is what #Schopenhauer talked about when he talked about the idea of solitude.  #Solitude is the ability to be at home with yourself. It's to spend time with yourself and find the company enjoyable. To be solitary is to retreat into yourself and to take great pleasure in what you have to offer. When we're solitary, we can reach into communion with the self. We can think as freely and as honestly as we like. It's only when we separate ourselves from others and remove distractions that we find the space to meditate on ourselves. In solitude, a great many things are discovered.  For Schopenhauer, it's not the single or solitary person who is broken, but rather the person who is scared to be alone. It’s the person who cannot rest with themselves. A person who flits from #relationship to #relationships , or who seeks to deafen the silence with noise, is the one who needs help. A person who's perfectly comfortable with a table for one, is not cause for concern. It’s a cause for celebration.  A person who cannot love themselves will find it hard to #love others, and a person who cannot be at #peace alone will find it hard to be at peace at all. #philosophy #happiness

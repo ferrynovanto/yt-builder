@@ -1,0 +1,18 @@
+# The trolley problem is probably the most famous thought experiment in...
+
+- **Video ID:** `7568055899248446742`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7568055899248446742
+- **Upload Date:** 20251102
+- **Duration:** 85.0s
+- **Views / Likes:** 760100 / 24200
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The trolley problem is probably the most famous thought experiment in moral philosophy, and it goes back to the 1960s with the British philosopher Philippa Foot. It goes like this: imagine that you are the driver of a trolley, which is a kind of small train, and it's speeding down the tracks. The brakes are not working, and there's no way to stop this multi-tonne juggernaut. Now, up ahead on the tracks are five workers, idling away eating their lunch. They can't see the train, and they can't get out of the way in time. The train will certainly kill them all. But there is an option: you can pull a lever to redirect the train onto a different track. But on this track, there is only one person—equally idle and equally scoffing his lunch. And so the question that Foot asks is: would you let the train carry on to kill the five, or would you pull the lever to kill the one? On the face of it, the question is a simple consequentialist one—is it right to kill one person to save five? But the reason that dilemma is so enduring is because there is a deeper issue at play, and that is the moral difference between letting someone die and actively killing them. If you let the train carry on, it'll kill the five people, and that is tragic—but you didn't play an active role. You simply let it happen. On the other hand, if you pull the lever, you will redirect the homicidal train to kill somebody who would not have otherwise died. You have taken a role in that death. So what would you do? Would you let the train carry on? Or would you pull the lever to kill the one?
+
+## Transcript
+
+The trolley problem is probably the most famous thought experiment in moral philosophy, and it goes back to the 1960s with the British philosopher Philippa Foot. It goes like this: imagine that you are the driver of a trolley, which is a kind of small train, and it's speeding down the tracks. The brakes are not working, and there's no way to stop this multi-tonne juggernaut. Now, up ahead on the tracks are five workers, idling away eating their lunch. They can't see the train, and they can't get out of the way in time. The train will certainly kill them all. But there is an option: you can pull a lever to redirect the train onto a different track. But on this track, there is only one person—equally idle and equally scoffing his lunch. And so the question that Foot asks is: would you let the train carry on to kill the five, or would you pull the lever to kill the one? On the face of it, the question is a simple consequentialist one—is it right to kill one person to save five? But the reason that dilemma is so enduring is because there is a deeper issue at play, and that is the moral difference between letting someone die and actively killing them. If you let the train carry on, it'll kill the five people, and that is tragic—but you didn't play an active role. You simply let it happen. On the other hand, if you pull the lever, you will redirect the homicidal train to kill somebody who would not have otherwise died. You have taken a role in that death. So what would you do? Would you let the train carry on? Or would you pull the lever to kill the one?

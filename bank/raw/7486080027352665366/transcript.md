@@ -1,0 +1,18 @@
+# A few years ago, the #philosopher Julian Baggini gave us the idea of ...
+
+- **Video ID:** `7486080027352665366`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7486080027352665366
+- **Upload Date:** 20250326
+- **Duration:** 83.0s
+- **Views / Likes:** 87400 / 7993
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+A few years ago, the #philosopher Julian Baggini gave us the idea of ‘cluster thinking.’ Cluster thinking is when you assume that if somebody believes one thing, they have to automatically believe certain other things as well. For example, if somebody is an advocate for gay rights, we might assume that they are left leaning in their politics. Of course, it's perfectly possible to be an advocate for gay rights without also being a socialist. The problem for Baggini is that cluster thinking promotes a kind of #tribalism . Various political and #ethical issues get lumped together with others, and they take on a moral character. Our beliefs become a badge of allegiance. In this week's Mini Philosophy interview, #Baggini argues that this is what's happening with #climatechange. Words like 'greenhouse gases', ‘ #globalwarming ' and 'climate protection' have become glued to a wider left-wing politics. And so if you advocate for a reduction in greenhouse gases, you are doomed to believe other non-climate related issues. But Baggini says to imagine a world where the planet was cooling. In this world, someone could legitimately say, 'Let's burn all of the fossil fuels we can.' Climate beliefs and climate policies are not part of a wider cluster. There is nothing intrinsically wrong with burning fossil fuels. It's just that the consequences of doing so are seen to harm humanity and the world. If we are to have mature and valuable conversations about policies and politics, we have to examine them on their own merit and not as part of some wider cluster or tribal association.
+
+## Transcript
+
+A few years ago, the #philosopher Julian Baggini gave us the idea of ‘cluster thinking.’ Cluster thinking is when you assume that if somebody believes one thing, they have to automatically believe certain other things as well. For example, if somebody is an advocate for gay rights, we might assume that they are left leaning in their politics. Of course, it's perfectly possible to be an advocate for gay rights without also being a socialist. The problem for Baggini is that cluster thinking promotes a kind of #tribalism . Various political and #ethical issues get lumped together with others, and they take on a moral character. Our beliefs become a badge of allegiance. In this week's Mini Philosophy interview, #Baggini argues that this is what's happening with #climatechange. Words like 'greenhouse gases', ‘ #globalwarming ' and 'climate protection' have become glued to a wider left-wing politics. And so if you advocate for a reduction in greenhouse gases, you are doomed to believe other non-climate related issues. But Baggini says to imagine a world where the planet was cooling. In this world, someone could legitimately say, 'Let's burn all of the fossil fuels we can.' Climate beliefs and climate policies are not part of a wider cluster. There is nothing intrinsically wrong with burning fossil fuels. It's just that the consequences of doing so are seen to harm humanity and the world. If we are to have mature and valuable conversations about policies and politics, we have to examine them on their own merit and not as part of some wider cluster or tribal association.

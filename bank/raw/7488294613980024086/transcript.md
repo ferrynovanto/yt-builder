@@ -1,0 +1,18 @@
+# Your mate Jackie is off on a job interview, and as she leaves, she sa...
+
+- **Video ID:** `7488294613980024086`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7488294613980024086
+- **Upload Date:** 20250401
+- **Duration:** 85.0s
+- **Views / Likes:** 56500 / 3619
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Your mate Jackie is off on a job interview, and as she leaves, she says, 'If I get this job, I'm going to get so drunk.'  The next day you see Jackie with sunglasses on, hoodie up, and giving the pitiful whines of the hungover.  'Congratulations on getting the job,' you say.  And she groans and says, 'Oh no, I didn't get it. So I got drunk instead.'   You've made a classic mistake. You have confused a conditional with a #biconditional .  The problem is that in ordinary #language , the word 'if' contains two easily mistaken meanings. The first is a regular conditional, which states that 'if X, then Y.' So: if I get a pay rise, then I'll buy a new pair of shoes. If my partner cheats on me, then I'll leave her.  Yet in each case, the 'then' part can be explained by other means. I could buy new shoes or leave my partner for whatever reason.   The second use of 'if' is the biconditional. This is where we say 'if X then Y,' but also 'if Y then X.' For instance, 'if and only if a shape is three-sided, it is a triangle' is a biconditional, or if I say 'if and only if the ground is wet, then it must have rained last night.'   But the problem, as you can imagine, is that in ordinary, everyday life, these biconditionals are rare. With our wet ground example, while rainfall might be the most #logical conclusion, there are also any number of outlandish alternatives – maybe local hooligans sprayed the ground with hose pipes as I slept.   So beware conditionals in everyday life. They will lead you in, and they will trick you. #logic #mathematics #fallacy #reason
+
+## Transcript
+
+Your mate Jackie is off on a job interview, and as she leaves, she says, 'If I get this job, I'm going to get so drunk.'  The next day you see Jackie with sunglasses on, hoodie up, and giving the pitiful whines of the hungover.  'Congratulations on getting the job,' you say.  And she groans and says, 'Oh no, I didn't get it. So I got drunk instead.'   You've made a classic mistake. You have confused a conditional with a #biconditional .  The problem is that in ordinary #language , the word 'if' contains two easily mistaken meanings. The first is a regular conditional, which states that 'if X, then Y.' So: if I get a pay rise, then I'll buy a new pair of shoes. If my partner cheats on me, then I'll leave her.  Yet in each case, the 'then' part can be explained by other means. I could buy new shoes or leave my partner for whatever reason.   The second use of 'if' is the biconditional. This is where we say 'if X then Y,' but also 'if Y then X.' For instance, 'if and only if a shape is three-sided, it is a triangle' is a biconditional, or if I say 'if and only if the ground is wet, then it must have rained last night.'   But the problem, as you can imagine, is that in ordinary, everyday life, these biconditionals are rare. With our wet ground example, while rainfall might be the most #logical conclusion, there are also any number of outlandish alternatives – maybe local hooligans sprayed the ground with hose pipes as I slept.   So beware conditionals in everyday life. They will lead you in, and they will trick you. #logic #mathematics #fallacy #reason

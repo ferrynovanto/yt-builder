@@ -1,0 +1,18 @@
+# Today is a partnership post with @emergentlabs. I'm grateful for thei...
+
+- **Video ID:** `7628996090750143766`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7628996090750143766
+- **Upload Date:** 20260415
+- **Duration:** 88.0s
+- **Views / Likes:** 15600 / 935
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Today is a partnership post with @emergentlabs. I'm grateful for their support and their product. Here's the transcript: The greatest ideas of history have died inside people’s heads. Great ideas, great inventions, they locked away because the world is not ready to build them.  For example, consider Leibniz. Leibniz designed the mechanical calculator and even the submarine, but they stayed locked away because the technology was not there. This is known as the bottleneck problem, but if only Leibniz were alive today. Because today there is a way to escape the bottleneck problem. Emergent is an AI that allows you to turn your imagination into reality. It translates ideas into something that can change the world.  Now I am a philosopher, not an engineer, but even a pretentious semi-Luddite like me can use Emergent to create incredible things. I can build a conversational pairing app that allows us to meet and have philosophical discussions with others, or I can build a website that lets me see what intellectually nourishing events are happening near me.  While we might not all be Leibniz-level geniuses, most people have an idea they would like to see happen. It might be a website that would help your local community, an app you wished everybody could use, or a service the world needs. Emergent can build them all.  Emergent AI is breaking the bottleneck. It eliminates the cost of turning a thought into a thing. So if you have an idea, use Emergent to bridge the gap that Leibniz could not. There is a link in my bio, in philosophical language, use Emergent to turn a potentiality into an actuality. #Emergent #emergentai
+
+## Transcript
+
+Today is a partnership post with @emergentlabs. I'm grateful for their support and their product. Here's the transcript: The greatest ideas of history have died inside people’s heads. Great ideas, great inventions, they locked away because the world is not ready to build them.  For example, consider Leibniz. Leibniz designed the mechanical calculator and even the submarine, but they stayed locked away because the technology was not there. This is known as the bottleneck problem, but if only Leibniz were alive today. Because today there is a way to escape the bottleneck problem. Emergent is an AI that allows you to turn your imagination into reality. It translates ideas into something that can change the world.  Now I am a philosopher, not an engineer, but even a pretentious semi-Luddite like me can use Emergent to create incredible things. I can build a conversational pairing app that allows us to meet and have philosophical discussions with others, or I can build a website that lets me see what intellectually nourishing events are happening near me.  While we might not all be Leibniz-level geniuses, most people have an idea they would like to see happen. It might be a website that would help your local community, an app you wished everybody could use, or a service the world needs. Emergent can build them all.  Emergent AI is breaking the bottleneck. It eliminates the cost of turning a thought into a thing. So if you have an idea, use Emergent to bridge the gap that Leibniz could not. There is a link in my bio, in philosophical language, use Emergent to turn a potentiality into an actuality. #Emergent #emergentai

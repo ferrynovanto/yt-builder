@@ -1,0 +1,18 @@
+# The poet and philosopher García Lorca once argued that there are thre...
+
+- **Video ID:** `7648269599430937878`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7648269599430937878
+- **Upload Date:** 20260606
+- **Duration:** 92.0s
+- **Views / Likes:** 66600 / 7111
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The poet and philosopher García Lorca once argued that there are three spirits of art. There is the muse who will give you great ideas from outside. They will plant a tune in your head, or give you the idea for a new book. Then there is the angel who will give you grace and skill, like having a good ear or musical ability. And finally, there is duende.  Duende comes from the soles of your feet. It is dark, it is earthy, and it is a little bit dangerous. It's in the shiver of a flamenco singer's cracked voice, or in the honesty of a poet whose lines are almost too hot to hold.  Lorca argued that there is only one way to invite duende into your work, and that is to face down death. If you cannot accept risk, or danger, or the possibility of failure, then you will never know duende. The performer who plays it safe and who never bleeds will be admired for the evening but will be forgotten come the morning.  Nietzsche made a similar point to Lorca in his earlier works on aesthetics. Because Nietzsche argued that all art oscillates between two gods. There is Apollo, the god of form, and clean lines, and the beautiful, controlled dream. And then there is Dionysus, the god of wine, and music, and ecstasy, who tears the tidy self apart and drags you down into something older and wilder. Duende is when the Dionysian breaks through the polished surface. It's when the mask slips and you face the animal underneath.  Perfection is Apollo's work. It's admirable, it's respectable, and it's safe. But Dionysus and Duende will bring out the beast. And you never quite forget the beast.
+
+## Transcript
+
+The poet and philosopher García Lorca once argued that there are three spirits of art. There is the muse who will give you great ideas from outside. They will plant a tune in your head, or give you the idea for a new book. Then there is the angel who will give you grace and skill, like having a good ear or musical ability. And finally, there is duende.  Duende comes from the soles of your feet. It is dark, it is earthy, and it is a little bit dangerous. It's in the shiver of a flamenco singer's cracked voice, or in the honesty of a poet whose lines are almost too hot to hold.  Lorca argued that there is only one way to invite duende into your work, and that is to face down death. If you cannot accept risk, or danger, or the possibility of failure, then you will never know duende. The performer who plays it safe and who never bleeds will be admired for the evening but will be forgotten come the morning.  Nietzsche made a similar point to Lorca in his earlier works on aesthetics. Because Nietzsche argued that all art oscillates between two gods. There is Apollo, the god of form, and clean lines, and the beautiful, controlled dream. And then there is Dionysus, the god of wine, and music, and ecstasy, who tears the tidy self apart and drags you down into something older and wilder. Duende is when the Dionysian breaks through the polished surface. It's when the mask slips and you face the animal underneath.  Perfection is Apollo's work. It's admirable, it's respectable, and it's safe. But Dionysus and Duende will bring out the beast. And you never quite forget the beast.

@@ -1,0 +1,18 @@
+# We are often taught that truth lies in the middle, that there are two...
+
+- **Video ID:** `7494555077202513174`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7494555077202513174
+- **Upload Date:** 20250418
+- **Duration:** 89.0s
+- **Views / Likes:** 34800 / 2672
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+We are often taught that truth lies in the middle, that there are two sides to every story, and wisdom lies in between. But progress is not about neutrality, it's about contradiction, tension, and reflecting on both.  And there's a tool I've discovered recently which made me think of this. Hegel's theory of dialectic argues that all ideas begin as a thesis. In time, an opposing force arises: the antithesis. And from the conflict between them, something new is born. It's not a compromise, but a synthesis. The problem with our current media age is that we are overwhelmed by these theses and antitheses — left and right, narrative and counter-narrative — but without synthesis, without reflection, we are just caught in a loop of outrage and contradiction. Into this comes an app called Ground News. Ground News lets you view the theses and antitheses side by side. It shows how different outlets frame the same story, what perspectives are emphasised, and which ones are left out. You can examine bias, check factuality, and even see who owns each source, allowing you to reflect and synthesise, not just react. The Nobel Peace Centre has said that Ground News is just what the world needs, and I can say that it's changed how I interpret the world. If you want to see what I mean, you can check it out using the link in my bio which gets you 40% off the plan I'm on, which is called the Vantage Plan. It’s also here: groundnews.com/philosophyminis  Philosophy is not about being balanced; it's about equipping your intelligence with the tools you need to reflect.  #GNPartner #ad
+
+## Transcript
+
+We are often taught that truth lies in the middle, that there are two sides to every story, and wisdom lies in between. But progress is not about neutrality, it's about contradiction, tension, and reflecting on both.  And there's a tool I've discovered recently which made me think of this. Hegel's theory of dialectic argues that all ideas begin as a thesis. In time, an opposing force arises: the antithesis. And from the conflict between them, something new is born. It's not a compromise, but a synthesis. The problem with our current media age is that we are overwhelmed by these theses and antitheses — left and right, narrative and counter-narrative — but without synthesis, without reflection, we are just caught in a loop of outrage and contradiction. Into this comes an app called Ground News. Ground News lets you view the theses and antitheses side by side. It shows how different outlets frame the same story, what perspectives are emphasised, and which ones are left out. You can examine bias, check factuality, and even see who owns each source, allowing you to reflect and synthesise, not just react. The Nobel Peace Centre has said that Ground News is just what the world needs, and I can say that it's changed how I interpret the world. If you want to see what I mean, you can check it out using the link in my bio which gets you 40% off the plan I'm on, which is called the Vantage Plan. It’s also here: groundnews.com/philosophyminis  Philosophy is not about being balanced; it's about equipping your intelligence with the tools you need to reflect.  #GNPartner #ad

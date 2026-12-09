@@ -1,0 +1,18 @@
+# To hear my full interview with Ian McEwan, you can sign up for the ne...
+
+- **Video ID:** `7548403674431851778`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7548403674431851778
+- **Upload Date:** 20250910
+- **Duration:** 85.0s
+- **Views / Likes:** 5646 / 351
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+To hear my full interview with Ian McEwan, you can sign up for the newsletter from the link in my bio. It comes out on Friday.  Here is the transcript: I died when I was 22 years old. That was when I moved to Oxford. And when I think back to my childhood, my upbringing, and my family, that was the moment that that life died. And sometimes I grieve the young Jonny. I miss my house, my school, and my dog. I miss my parents, even though they are still alive. That life is gone. That Jonny is dead.  This view of the self is known as episodism, and it came up in this week's Mini Philosophy interview with the bestselling novelist Ian McEwan. Episodism is a word coined by the philosopher Galen Strawson, and it's when you have no sense that who you were in the distant past is the same as who you are now. It is not saying that there is no self, but rather that a life is divided into a series of selves. There is no continuity between those selves, and any narrative which tries to do so will be insufficient and artificial. Who you are now is a detailed, coherent, and individual personality. Sure, there might be bits and bobs which overlap, such as your music preferences, but who you are right now is defined by a few essential and all-consuming elements, such as your family home, your first house, your children, your career change, and so on. When these defining and essential elements change, you will die and you will be reincarnated as a new person. So do you think your life is defined by episodes, or is there one long overarching narrative which connects who you are?
+
+## Transcript
+
+To hear my full interview with Ian McEwan, you can sign up for the newsletter from the link in my bio. It comes out on Friday.  Here is the transcript: I died when I was 22 years old. That was when I moved to Oxford. And when I think back to my childhood, my upbringing, and my family, that was the moment that that life died. And sometimes I grieve the young Jonny. I miss my house, my school, and my dog. I miss my parents, even though they are still alive. That life is gone. That Jonny is dead.  This view of the self is known as episodism, and it came up in this week's Mini Philosophy interview with the bestselling novelist Ian McEwan. Episodism is a word coined by the philosopher Galen Strawson, and it's when you have no sense that who you were in the distant past is the same as who you are now. It is not saying that there is no self, but rather that a life is divided into a series of selves. There is no continuity between those selves, and any narrative which tries to do so will be insufficient and artificial. Who you are now is a detailed, coherent, and individual personality. Sure, there might be bits and bobs which overlap, such as your music preferences, but who you are right now is defined by a few essential and all-consuming elements, such as your family home, your first house, your children, your career change, and so on. When these defining and essential elements change, you will die and you will be reincarnated as a new person. So do you think your life is defined by episodes, or is there one long overarching narrative which connects who you are?

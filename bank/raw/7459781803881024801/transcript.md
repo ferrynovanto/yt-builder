@@ -1,0 +1,18 @@
+# The world doesn't owe us a thing. When we are born, we are born naked...
+
+- **Video ID:** `7459781803881024801`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7459781803881024801
+- **Upload Date:** 20250114
+- **Duration:** 86.0s
+- **Views / Likes:** 125500 / 11200
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+The world doesn't owe us a thing. When we are born, we are born naked and crying, with nothing at all. Everything and anything that happens to us, and everything we own, and everyone we love, are the happy gifts of the universe — a universe which is under no obligation whatsoever to give us what we want.  This is the fact which underpins one of the most important lessons in #Stoicism : #gratitude .  #MarcusAurelius was a Roman emperor and an important ancient #Stoic , and he devotes an entire book of his Meditations to being grateful. He presents a list of all of the people who bestowed some gift or kindness upon him. His mother taught him ‘abstinence from evil deeds and thought.’ His tutor taught him how to forgive those who had wronged him, and his adopted father showed him duty, kindness, and integrity. For Epictetus, gratitude is also a way to avoid being resentful and dissatisfied. He asks us to imagine life as like a banquet. The unhappy person is one who looks jealously at other plates, or is angry that they are served last. They feel #entitled to food, and their #ego is so inflated that they feel they’re due the greatest portions. But #Epictetus tells us to wait our turn and to be thankful for whatever our host provides, because it's more than we had before.  Modern psychology places a lot of weight on this kind of exercise, because gratitude is what allows us to appreciate our virtues and those who gave them to us. Gratitude is what allows us to put things into perspective, and to realise that things perhaps aren't always that bad.
+
+## Transcript
+
+The world doesn't owe us a thing. When we are born, we are born naked and crying, with nothing at all. Everything and anything that happens to us, and everything we own, and everyone we love, are the happy gifts of the universe — a universe which is under no obligation whatsoever to give us what we want.  This is the fact which underpins one of the most important lessons in #Stoicism : #gratitude .  #MarcusAurelius was a Roman emperor and an important ancient #Stoic , and he devotes an entire book of his Meditations to being grateful. He presents a list of all of the people who bestowed some gift or kindness upon him. His mother taught him ‘abstinence from evil deeds and thought.’ His tutor taught him how to forgive those who had wronged him, and his adopted father showed him duty, kindness, and integrity. For Epictetus, gratitude is also a way to avoid being resentful and dissatisfied. He asks us to imagine life as like a banquet. The unhappy person is one who looks jealously at other plates, or is angry that they are served last. They feel #entitled to food, and their #ego is so inflated that they feel they’re due the greatest portions. But #Epictetus tells us to wait our turn and to be thankful for whatever our host provides, because it's more than we had before.  Modern psychology places a lot of weight on this kind of exercise, because gratitude is what allows us to appreciate our virtues and those who gave them to us. Gratitude is what allows us to put things into perspective, and to realise that things perhaps aren't always that bad.

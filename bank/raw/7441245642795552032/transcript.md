@@ -1,0 +1,18 @@
+# Today, you might watch to the end of this video, and tomorrow you mig...
+
+- **Video ID:** `7441245642795552032`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7441245642795552032
+- **Upload Date:** 20241125
+- **Duration:** 88.0s
+- **Views / Likes:** 63200 / 6251
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Today, you might watch to the end of this video, and tomorrow you might not. One day you might be in the mood for something philosophical, and another day you might want cat videos and silly dancing. Because you are a #moody person and your moods define how you perceive the world. They define how you remember the world. Your moods define what the world even means.  And that's why #Heidegger thought they were so important. #Mood are not the same as emotions. #Emotions are temporary moments of feeling that act as a kind of response to the world. They bubble up from inside in reply to some thought or experience. They force our minds a certain way, but they do not define it as much as our moods do.  Heidegger argues that moods show us how far we are ‘thrown’ into this world, because moods will cut out the kind of world we see. As Heidegger put it, ‘moods are prior to all volition and cognition, but yet beyond disclosure.’ They are unknown and unseen, like some invisible puppet master pulling the strings.  Heidegger talks about #anxiety , for example, as different to the temporary state of #fear , because the #anxious person sees everything through their anxious lens. Things of great magnitude are reduced to nothing, whilst trifles are made into terrible beasts. And the same could be said of the depressive, the #joyful , or the restless person. All are moods and all are vantages on the world.  We are slaves to our moods, those untold and unseen preconditions of perception. They are the scales by which we judge the world, and lenses by which we see it. To be human is to be moody. #philosophy #epistemology
+
+## Transcript
+
+Today, you might watch to the end of this video, and tomorrow you might not. One day you might be in the mood for something philosophical, and another day you might want cat videos and silly dancing. Because you are a #moody person and your moods define how you perceive the world. They define how you remember the world. Your moods define what the world even means.  And that's why #Heidegger thought they were so important. #Mood are not the same as emotions. #Emotions are temporary moments of feeling that act as a kind of response to the world. They bubble up from inside in reply to some thought or experience. They force our minds a certain way, but they do not define it as much as our moods do.  Heidegger argues that moods show us how far we are ‘thrown’ into this world, because moods will cut out the kind of world we see. As Heidegger put it, ‘moods are prior to all volition and cognition, but yet beyond disclosure.’ They are unknown and unseen, like some invisible puppet master pulling the strings.  Heidegger talks about #anxiety , for example, as different to the temporary state of #fear , because the #anxious person sees everything through their anxious lens. Things of great magnitude are reduced to nothing, whilst trifles are made into terrible beasts. And the same could be said of the depressive, the #joyful , or the restless person. All are moods and all are vantages on the world.  We are slaves to our moods, those untold and unseen preconditions of perception. They are the scales by which we judge the world, and lenses by which we see it. To be human is to be moody. #philosophy #epistemology

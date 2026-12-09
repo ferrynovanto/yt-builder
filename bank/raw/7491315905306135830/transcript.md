@@ -1,0 +1,18 @@
+# Simone #Weil once said that the first thing we should ask any close f...
+
+- **Video ID:** `7491315905306135830`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7491315905306135830
+- **Upload Date:** 20250409
+- **Duration:** 89.0s
+- **Views / Likes:** 148900 / 14000
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Simone #Weil once said that the first thing we should ask any close friend or relation is, "What are you going through at the moment? How is life hard for you right now?"  Of course, most of us recoil from these questions. We don't want to ask them, and we certainly don't want to answer them. And that's because they force us to attend to the needs and the lives of another. And of course, this demands compassion. These are hard questions to hear because they require us to do something.  In this week's Mini Philosophy interview, I interview David Bather Woods about Schopenhauer. According to Schopenhauer, #suffering is not a bug in the human system. It is the human system. #Schopenhauer once wrote, "To live is to suffer," and all of the temporary pleasures we get along the way are like scratching an itch. The itch will never go, and suffering will never fade. This is #pessimism, definitely, but Bather Woods argues it is not despair. Because for Schopenhauer, recognising the primacy of suffering is the beginning of compassion. When you accept suffering as the default, you stop pathologising it. You start to notice it in others. You take it seriously. You stop asking people to cheer up, and you start seeing their pain as a profound #moral reality. Weil once said that attending to somebody is "the purest and the rarest form of generosity." And Schopenhauer once said that compassion is the only true moral impulse. They are saying the same thing. Love is not about fixing the other. It's about showing up. It's about being there to attend to their suffering and being there to attend to yours. #philosophy #kindness
+
+## Transcript
+
+Simone #Weil once said that the first thing we should ask any close friend or relation is, "What are you going through at the moment? How is life hard for you right now?"  Of course, most of us recoil from these questions. We don't want to ask them, and we certainly don't want to answer them. And that's because they force us to attend to the needs and the lives of another. And of course, this demands compassion. These are hard questions to hear because they require us to do something.  In this week's Mini Philosophy interview, I interview David Bather Woods about Schopenhauer. According to Schopenhauer, #suffering is not a bug in the human system. It is the human system. #Schopenhauer once wrote, "To live is to suffer," and all of the temporary pleasures we get along the way are like scratching an itch. The itch will never go, and suffering will never fade. This is #pessimism, definitely, but Bather Woods argues it is not despair. Because for Schopenhauer, recognising the primacy of suffering is the beginning of compassion. When you accept suffering as the default, you stop pathologising it. You start to notice it in others. You take it seriously. You stop asking people to cheer up, and you start seeing their pain as a profound #moral reality. Weil once said that attending to somebody is "the purest and the rarest form of generosity." And Schopenhauer once said that compassion is the only true moral impulse. They are saying the same thing. Love is not about fixing the other. It's about showing up. It's about being there to attend to their suffering and being there to attend to yours. #philosophy #kindness

@@ -1,0 +1,18 @@
+# What is the point of consciousness? What is the point of a thought? O...
+
+- **Video ID:** `7574406077811379478`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7574406077811379478
+- **Upload Date:** 20251119
+- **Duration:** 86.0s
+- **Views / Likes:** 28500 / 2745
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+What is the point of consciousness? What is the point of a thought? Of course, consciousness is very nice. I like watching the clouds. I like smelling my coffee. And I like hugging my family. But what is the point of all of that?  Well, according to Anil Seth's beast machine theory, consciousness is a biological process driven by the brain's fundamental purpose to ensure survival, and to regulate our bodies. Seth thinks that we should stop viewing consciousness as something that is just plopped into our heads, but as something that emerges and evolves at a cellular level. Seth thinks that we shouldn't see the brain as just a biological computer with a screen that we call consciousness, but as something that involves the entire body. This is what he said to me at our recent interview in Oxford. 'Brains didn't evolve without the context of the body, and the body is in continual dialogue with the brain. And indeed, neurons aren't just in the brain. We have a bunch of neurons in our gut. We've got some around our heart. There's probably some neurons elsewhere too. The neurons in our gut generate the most serotonin — this chemical that's often influencing brain function. 'A lot of that's coming from the gut. The neurons in the gut also generate brain rhythms. They oscillate together, and they can be synchronised with rhythms in the main brain.' The beast machine theory says that our minds are not accidental, but integral to how we survive. We should stop seeing ourselves as advanced machines, because we are biological, we are embodied, and we are very human.
+
+## Transcript
+
+What is the point of consciousness? What is the point of a thought? Of course, consciousness is very nice. I like watching the clouds. I like smelling my coffee. And I like hugging my family. But what is the point of all of that?  Well, according to Anil Seth's beast machine theory, consciousness is a biological process driven by the brain's fundamental purpose to ensure survival, and to regulate our bodies. Seth thinks that we should stop viewing consciousness as something that is just plopped into our heads, but as something that emerges and evolves at a cellular level. Seth thinks that we shouldn't see the brain as just a biological computer with a screen that we call consciousness, but as something that involves the entire body. This is what he said to me at our recent interview in Oxford. 'Brains didn't evolve without the context of the body, and the body is in continual dialogue with the brain. And indeed, neurons aren't just in the brain. We have a bunch of neurons in our gut. We've got some around our heart. There's probably some neurons elsewhere too. The neurons in our gut generate the most serotonin — this chemical that's often influencing brain function. 'A lot of that's coming from the gut. The neurons in the gut also generate brain rhythms. They oscillate together, and they can be synchronised with rhythms in the main brain.' The beast machine theory says that our minds are not accidental, but integral to how we survive. We should stop seeing ourselves as advanced machines, because we are biological, we are embodied, and we are very human.

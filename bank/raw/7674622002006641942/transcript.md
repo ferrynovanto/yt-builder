@@ -1,0 +1,18 @@
+# Why is every lie now called gaslighting? Gaslighting is a specific wo...
+
+- **Video ID:** `7674622002006641942`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7674622002006641942
+- **Upload Date:** 20260816
+- **Duration:** 95.0s
+- **Views / Likes:** 124900 / 10800
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Why is every lie now called gaslighting? Gaslighting is a specific word for a specific kind of manipulation, but now it's come to mean any disagreement between two people. But according to the philosopher Kate Abramson, gaslighting is far, far worse than any lie or disagreement.  Imagine your partner spends some of your joint money and they lie about it. That's just a lie. Well, let's say you're having a disagreement about what somebody says at a party. That's a disagreement. Even repeatedly insisting that your version is correct does not necessarily make it gaslighting.  Gaslighting is when somebody tries to undermine your trust in yourself. They want you to doubt your own ability to form beliefs accurately. So if you say, 'You promised never to spend that money,' they will say, 'I never said that. You're always making things up.' Or if you say, 'That comment upsets me,' they will say, 'You're overly sensitive. You shouldn't get upset about those kind of things.'  Gaslighting is when somebody tries to undermine your character. It moves away from particulars and makes it about your memory, your emotions, your feelings, or even your ability to critically appraise. It's when they try to make themselves the ultimate authority or judge and make you seem like some misguided, confused child who can't make up their own mind.  If an argument moves away from talking about particulars to our character, we should beware of gaslighting, because the most important thing we have, the only thing we have, is the confidence in our own ability to think and feel the way that we want, and we should never let anybody else take that away.
+
+## Transcript
+
+Why is every lie now called gaslighting? Gaslighting is a specific word for a specific kind of manipulation, but now it's come to mean any disagreement between two people. But according to the philosopher Kate Abramson, gaslighting is far, far worse than any lie or disagreement.  Imagine your partner spends some of your joint money and they lie about it. That's just a lie. Well, let's say you're having a disagreement about what somebody says at a party. That's a disagreement. Even repeatedly insisting that your version is correct does not necessarily make it gaslighting.  Gaslighting is when somebody tries to undermine your trust in yourself. They want you to doubt your own ability to form beliefs accurately. So if you say, 'You promised never to spend that money,' they will say, 'I never said that. You're always making things up.' Or if you say, 'That comment upsets me,' they will say, 'You're overly sensitive. You shouldn't get upset about those kind of things.'  Gaslighting is when somebody tries to undermine your character. It moves away from particulars and makes it about your memory, your emotions, your feelings, or even your ability to critically appraise. It's when they try to make themselves the ultimate authority or judge and make you seem like some misguided, confused child who can't make up their own mind.  If an argument moves away from talking about particulars to our character, we should beware of gaslighting, because the most important thing we have, the only thing we have, is the confidence in our own ability to think and feel the way that we want, and we should never let anybody else take that away.

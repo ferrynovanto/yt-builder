@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper Philosophy Studio</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-lockup">
+      <div class="brand-badge">PP</div>
+      <div>
+        <h1>Paper Philosophy Studio</h1>
+        <p class="subtitle">TikTok Bank &rarr; Verified 8-Min Essay &rarr; Flow Collage &rarr; YouTube + Shorts</p>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <div class="inline-controls" style="gap:0.4rem;">
+        <input id="gemini-web-url" type="url" value="https://gemini.google.com/u/2/app" placeholder="Gemini Web URL" title="Configurable Gemini Web subscription URL" style="width:225px;" />
+        <button id="btn-save-gemini-url" class="btn btn-secondary btn-sm" type="button">Save URL</button>
+        <a id="btn-open-gemini-web" class="btn btn-secondary btn-sm gemini-web-open-link" target="_blank" rel="noopener" href="https://gemini.google.com/u/2/app">Open Gemini &#8599;</a>
+      </div>
+      <div id="health-pills" class="health-pills"></div>
+      <button id="btn-ping" class="btn btn-secondary btn-sm">Ping Gemini</button>
+    </div>
+  </header>
+
+  <div id="job-banner" class="job-banner hidden">
+    <div class="job-banner-top">
+      <span id="job-banner-text"></span>
+      <div class="inline-controls">
+        <span id="job-banner-pct" class="pill hidden">0%</span>
+        <button id="btn-stop-job" class="btn btn-sm btn-danger hidden">Stop</button>
+        <button id="btn-close-banner" class="btn btn-sm btn-ghost">Dismiss</button>
+      </div>
+    </div>
+    <div id="job-progress-track" class="progress-track hidden">
+      <div id="job-progress-fill" class="progress-fill" style="width: 0%"></div>
+    </div>
+  </div>
+
+  <nav class="main-tabs">
+    <button class="tab-btn active" data-tab="bank">1. Transcript Bank</button>
+    <button class="tab-btn" data-tab="studio">2. Project Studio</button>
+    <button class="tab-btn" data-tab="brand">3. Brand Studio</button>
+    <button class="tab-btn" data-tab="glossary">4. Glossary &amp; Scoring</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: TRANSCRIPT BANK -->
+    <section id="tab-bank" class="tab-panel active">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Transcript Bank</h2>
+            <div id="bank-stats" class="health-pills" style="margin-top:0.35rem;"></div>
+          </div>
+          <div class="inline-controls">
+            <button id="btn-toggle-sync" class="btn btn-secondary btn-sm">Sync / Add</button>
+            <button id="btn-enrich-bank" class="btn btn-primary btn-sm">Rank Next 60</button>
+            <button id="btn-toggle-clusters" class="btn btn-secondary btn-sm">Clusters</button>
+            <button id="btn-open-glossary" class="btn btn-secondary btn-sm">? Guide</button>
+          </div>
+        </div>
+
+        <!-- Collapsible Sync & Manual Add Drawer -->
+        <div id="sync-drawer" class="subcard hidden" style="margin-top:0; margin-bottom:1rem;">
+          <div class="card-header">
+            <h3>Mirror TikTok Account</h3>
+            <button id="btn-toggle-manual" class="btn btn-secondary btn-sm">+ Manual Transcript</button>
+          </div>
+          <div class="form-row">
+            <label>Handle <input id="sync-handle" type="text" value="@philosophyminis" /></label>
+            <label>Limit (0 = All) <input id="sync-limit" type="number" min="0" max="5000" value="50" /></label>
+            <label>Max Gemini Transcribe <input id="sync-max-api" type="number" min="0" max="25" value="20" /></label>
+            <label>Transcriber
+              <select id="sync-transcriber">
+                <option value="auto">Auto (Full Description &rarr; Captions &rarr; Gemini)</option>
+                <option value="description">TikTok Full Description Only (Fast)</option>
+                <option value="captions">TikTok Subtitles Only</option>
+                <option value="gemini">Gemini 3.5 Transcribe (Audio)</option>
+              </select>
+            </label>
+            <label>Cookies (optional) <input id="sync-cookies" type="text" placeholder="cookies.txt" /></label>
+            <button id="btn-sync-bank" class="btn btn-primary">Sync Account</button>
+          </div>
+
+          <div id="manual-form" class="subcard hidden">
+            <h3>Add Manual Transcript</h3>
+            <div class="form-row">
+              <label>Video ID <input id="man-id" type="text" placeholder="e.g. manual_001" /></label>
+              <label>Title <input id="man-title" type="text" placeholder="Seneca on Time" /></label>
+              <label>Handle <input id="man-handle" type="text" value="@philosophyminis" /></label>
+            </div>
+            <label>Transcript
+              <textarea id="man-text" rows="4" placeholder="Paste TikTok transcript text..."></textarea>
+            </label>
+            <div class="actions-row">
+              <button id="btn-save-manual" class="btn btn-primary btn-sm">Save to Bank</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible Combo Clusters Drawer -->
+        <div id="clusters-panel" class="subcard hidden" style="margin-top:0; margin-bottom:1rem;">
+          <div class="card-header">
+            <h3>Suggested 8-Min Combinations</h3>
+            <span class="muted">Select a cluster to combine related TikToks into one essay</span>
+          </div>
+          <div id="clusters-grid" class="clusters-grid"></div>
+        </div>
+
+        <!-- Clean Single-Row Toolbar -->
+        <div class="toolbar-row">
+          <input id="bank-search" type="search" placeholder="Search title, transcript, theme, thinker..." />
+          <select id="bank-sort" title="Sort transcripts">
+            <option value="performance">Sort: Performance</option>
+            <option value="views">Sort: Most Viewed</option>
+            <option value="animation">Sort: Animation Rank</option>
+            <option value="likes">Sort: Most Liked</option>
+            <option value="newest">Sort: Newest</option>
+            <option value="cluster">Sort: Cluster</option>
+          </select>
+          <button id="btn-toggle-filters" class="btn btn-secondary btn-sm">Filters</button>
+        </div>
+
+        <!-- Collapsible Secondary Filters Drawer -->
+        <div id="filters-drawer" class="subcard hidden" style="margin-top:0.65rem; margin-bottom:0.85rem;">
+          <div class="form-row">
+            <label>Category
+              <select id="bank-filter-category"><option value="">All</option></select>
+            </label>
+            <label>Type
+              <select id="bank-filter-type"><option value="">All</option></select>
+            </label>
+            <label>Emotion
+              <select id="bank-filter-emotion"><option value="">All</option></select>
+            </label>
+            <label>Status
+              <select id="bank-filter-status">
+                <option value="">All</option>
+                <option value="transcribed">transcribed</option>
+                <option value="synced">synced</option>
+                <option value="expanded">expanded</option>
+                <option value="fact_checked">fact_checked</option>
+              </select>
+            </label>
+            <label>Project
+              <select id="bank-filter-project">
+                <option value="">All</option>
+                <option value="unused">No Active Project</option>
+                <option value="active">Has Active Project</option>
+              </select>
+            </label>
+            <label>Per Page
+              <select id="bank-page-size">
+                <option value="20" selected>20</option>
+                <option value="50">50</option>
+                <option value="100">100</option>
+              </select>
+            </label>
+            <button id="btn-reset-filters" class="btn btn-secondary btn-sm">Reset Filters</button>
+          </div>
+        </div>
+
+        <!-- Selection / Expand Bar (appears only when 1+ videos are checked) -->
+        <div id="expand-bar" class="expand-bar hidden">
+          <span id="selected-count">0 selected</span>
+          <input id="expand-slug" type="text" placeholder="Optional project slug (e.g. stoic-control)" />
+          <select id="expand-model" title="Expansion writer model">
+            <option value="auto" selected>Model: Auto (Flagship First &mdash; Gemini 4 Hydrogen &rarr; fallback)</option>
+            <option value="gemini-4-hydrogen">Model: Gemini 4 Hydrogen &rarr; fallback</option>
+            <option value="gemini-3.8-flash">Model: Gemini 3.8 Flash &rarr; fallback</option>
+            <option value="gemini-3.6-flash">Model: Gemini 3.6 Flash &rarr; fallback</option>
+          </select>
+          <label class="inline-label" style="font-size:0.84rem;">
+            <input type="checkbox" id="expand-auto-factcheck" checked /> Auto Fact-Check
+          </label>
+          <button id="btn-clear-selected" class="btn btn-secondary btn-sm">Clear</button>
+          <button id="btn-expand-gemini-web" class="btn btn-secondary" type="button" disabled>
+            Gemini Web (Free)
+          </button>
+          <button id="btn-expand-selected" class="btn btn-primary" disabled>
+            Expand &amp; Fact-Check &rarr; 8-Min Essay
+          </button>
+        </div>
+
+        <div id="gemini-web-expand-drawer" class="subcard hidden" style="margin-top:0.65rem; margin-bottom:0.85rem;">
+          <div class="card-header">
+            <div>
+              <h3>Gemini Web Subscription Expand + 5 Hooks (Free)</h3>
+              <span class="muted">1) Copy prompt &rarr; 2) Run in Gemini Web &rarr; 3) Paste JSON response below</span>
+            </div>
+            <div class="inline-controls">
+              <button id="btn-copy-gemini-expand-prompt" class="btn btn-secondary btn-sm" type="button">Copy Prompt</button>
+              <a class="btn btn-secondary btn-sm gemini-web-open-link" target="_blank" rel="noopener" href="https://gemini.google.com/u/2/app">Open Gemini &#8599;</a>
+              <button id="btn-close-gemini-expand-drawer" class="btn btn-ghost btn-sm" type="button">Close</button>
+            </div>
+          </div>
+          <label>1. Prompt to Copy
+            <textarea id="gemini-expand-prompt-text" class="code-editor" rows="6" readonly></textarea>
+          </label>
+          <label style="margin-top:0.65rem;">2. Paste Gemini Web JSON Response
+            <textarea id="gemini-expand-json-input" class="code-editor" rows="6" placeholder="Paste Gemini Web JSON response here..."></textarea>
+          </label>
+          <div class="actions-row" style="margin-top:0.65rem;">
+            <button id="btn-import-gemini-expand" class="btn btn-primary" type="button">Import &amp; Validate Script</button>
+          </div>
+        </div>
+
+        <div class="pagination-bar" id="bank-pagination-top">
+          <button class="btn btn-secondary btn-sm btn-page-prev">Prev</button>
+          <span class="page-info muted">Page 1 of 1</span>
+          <button class="btn btn-secondary btn-sm btn-page-next">Next</button>
+        </div>
+
+        <div id="bank-list" class="bank-list"></div>
+
+        <div class="pagination-bar" id="bank-pagination-bottom">
+          <button class="btn btn-secondary btn-sm btn-page-prev">Prev</button>
+          <span class="page-info muted">Page 1 of 1</span>
+          <button class="btn btn-secondary btn-sm btn-page-next">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PROJECT STUDIO -->
+    <section id="tab-studio" class="tab-panel">
+      <div class="card studio-toolbar">
+        <div class="inline-controls">
+          <label class="inline-label">Project:
+            <select id="project-select"></select>
+          </label>
+          <button id="btn-refresh-projects" class="btn btn-secondary btn-sm">Refresh</button>
+        </div>
+        <div id="stage-stepper" class="stepper"></div>
+      </div>
+
+      <div id="studio-empty" class="card muted-box">
+        No project selected yet. Sync or add a transcript in <strong>Transcript Bank</strong> and click <strong>Expand Selected</strong>.
+      </div>
+
+      <div id="studio-workspace" class="hidden">
+        <div class="subtabs">
+          <button class="subtab-btn active" data-step="script">1. Script &amp; Hook</button>
+          <button class="subtab-btn" data-step="tts">2. Voiceover</button>
+          <button class="subtab-btn" data-step="visuals">3. Google Flow Visuals</button>
+          <button class="subtab-btn" data-step="assemble">4. Assemble &amp; Preview</button>
+          <button class="subtab-btn" data-step="short">5. Short Branch (~60s)</button>
+          <button class="subtab-btn" data-step="publish">6. Publish</button>
+        </div>
+
+        <!-- Step 1: Script -->
+        <div id="step-script" class="step-panel active">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 id="script-title">Untitled</h2>
+                <p id="script-meta" class="muted"></p>
+              </div>
+              <div class="inline-controls">
+                <select id="regen-model" title="Regeneration writer model">
+                  <option value="auto" selected>Model: Auto (Gemini 4 Hydrogen first)</option>
+                  <option value="gemini-4-hydrogen">Model: Gemini 4 Hydrogen</option>
+                  <option value="gemini-3.8-flash">Model: Gemini 3.8 Flash</option>
+                  <option value="gemini-3.6-flash">Model: Gemini 3.6 Flash</option>
+                </select>
+                <button id="btn-studio-expand-gemini-web" class="btn btn-primary" type="button">Expand via Gemini Web</button>
+                <button id="btn-factcheck-gemini-web" class="btn btn-secondary" type="button">Fact-Check via Gemini Web</button>
+                <button id="btn-regenerate-script" class="btn btn-secondary">Regenerate Script</button>
+                <button id="btn-copy-all-script" class="btn btn-secondary">Copy All Script</button>
+                <button id="btn-save-script" class="btn btn-primary">Save Script Edits</button>
+              </div>
+            </div>
+            <div id="gemini-web-studio-expand-drawer" class="subcard hidden" style="margin-top:0; margin-bottom:1rem;">
+              <div class="card-header">
+                <div>
+                  <h3>Expand This Project via Gemini Web (Free)</h3>
+                  <span class="muted">1) Copy prompt &rarr; 2) Run in Gemini Web &rarr; 3) Paste JSON response below</span>
+                </div>
+                <div class="inline-controls">
+                  <button id="btn-copy-studio-gemini-expand-prompt" class="btn btn-secondary btn-sm" type="button">Copy Prompt</button>
+                  <a class="btn btn-secondary btn-sm gemini-web-open-link" target="_blank" rel="noopener" href="https://gemini.google.com/u/2/app">Open Gemini &#8599;</a>
+                  <button id="btn-close-studio-gemini-expand-drawer" class="btn btn-ghost btn-sm" type="button">Close</button>
+                </div>
+              </div>
+              <label>1. Expand + 5-Hook Prompt to Copy
+                <textarea id="studio-gemini-expand-prompt-text" class="code-editor" rows="5" readonly></textarea>
+              </label>
+              <label style="margin-top:0.65rem;">2. Paste Gemini Web JSON Response
+                <textarea id="studio-gemini-expand-json-input" class="code-editor" rows="5" placeholder="Paste Gemini Web JSON response here..."></textarea>
+              </label>
+              <div class="actions-row" style="margin-top:0.65rem;">
+                <button id="btn-import-studio-gemini-expand" class="btn btn-primary" type="button">Import &amp; Validate Script</button>
+              </div>
+            </div>
+            <div id="gemini-web-factcheck-drawer" class="subcard hidden" style="margin-top:0; margin-bottom:1rem;">
+              <div class="card-header">
+                <div>
+                  <h3>Gemini Web Fact-Check (Free Google Search)</h3>
+                  <span class="muted">1) Copy prompt &rarr; 2) Verify in Gemini Web &rarr; 3) Paste JSON response below</span>
+                </div>
+                <div class="inline-controls">
+                  <button id="btn-copy-gemini-fc-prompt" class="btn btn-secondary btn-sm" type="button">Copy Prompt</button>
+                  <a class="btn btn-secondary btn-sm gemini-web-open-link" target="_blank" rel="noopener" href="https://gemini.google.com/u/2/app">Open Gemini &#8599;</a>
+                  <button id="btn-close-gemini-fc-drawer" class="btn btn-ghost btn-sm" type="button">Close</button>
+                </div>
+              </div>
+              <label>1. Fact-Check Prompt to Copy
+                <textarea id="gemini-fc-prompt-text" class="code-editor" rows="5" readonly></textarea>
+              </label>
+              <label style="margin-top:0.65rem;">2. Paste Gemini Web Fact-Check JSON
+                <textarea id="gemini-fc-json-input" class="code-editor" rows="5" placeholder="Paste Gemini Web fact-check JSON response here..."></textarea>
+              </label>
+              <div class="actions-row" style="margin-top:0.65rem;">
+                <button id="btn-import-gemini-factcheck" class="btn btn-primary" type="button">Import &amp; Apply Fact-Check</button>
+              </div>
+            </div>
+            <div class="hook-box">
+              <strong>New Hook Rationale:</strong>
+              <span id="script-hook-rationale"></span>
+            </div>
+            <div id="script-factcheck-bar" class="subcard hidden" style="margin-top:0; margin-bottom:1rem;"></div>
+            <div id="script-essence-box" class="subcard hidden" style="margin-top:0; margin-bottom:1rem;"></div>
+            <div id="beats-editor" class="beats-editor"></div>
+          </div>
+        </div>
+
+        <!-- Step 2: Voiceover -->
+        <div id="step-tts" class="step-panel">
+          <div class="card">
+            <div class="card-header">
+              <h2>Free Voiceover Synthesis</h2>
+            </div>
+            <div class="form-row">
+              <label>Provider
+                <select id="tts-provider">
+                  <option value="gemini">Gemini 3.8 Flash TTS (Free Quota)</option>
+                  <option value="edge">Edge TTS (Free Unlimited)</option>
+                </select>
+              </label>
+              <label>Voice (optional)
+                <input id="tts-voice" type="text" placeholder="Charon (Gemini) / en-US-AndrewNeural (Edge)" />
+              </label>
+              <button id="btn-run-tts" class="btn btn-primary">Generate Voiceover</button>
+            </div>
+            <div id="tts-player-box" class="player-box hidden">
+              <p><strong>Master Narration:</strong> <span id="tts-info"></span></p>
+              <audio id="tts-audio" controls></audio>
+            </div>
+            <div id="tts-timings-list" class="timings-list"></div>
+          </div>
+        </div>
+
+        <!-- Step 4: Google Flow Visuals -->
+        <div id="step-visuals" class="step-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Google Flow Paper Cut-Out Shot Sheet</h2>
+                <p id="visuals-progress" class="muted"></p>
+              </div>
+              <div class="inline-controls">
+                <select id="visuals-theme-select" title="Visual collage theme preset">
+                  <option value="paper-philosophy-editorial" selected>Theme: Paper Philosophy Editorial</option>
+                  <option value="newsprint-editorial">Theme: Newsprint Editorial (Vox Classic)</option>
+                  <option value="swiss-modern">Theme: Swiss Modern Cutout</option>
+                  <option value="wpa-propaganda">Theme: WPA Screenprint Collage</option>
+                </select>
+                <select id="visuals-planner-mode" title="Visual planner mode & model">
+                  <option value="ai:auto" selected>Planner: AI Auto (Flagship First &mdash; Gemini 4 Hydrogen)</option>
+                  <option value="ai:gemini-4-hydrogen">Planner: AI Gemini 4 Hydrogen</option>
+                  <option value="ai:gemini-3.8-flash">Planner: AI Gemini 3.8 Flash</option>
+                  <option value="ai_strict:auto">Planner: AI Strict (Abort on fallback)</option>
+                  <option value="deterministic:none">Planner: Deterministic (No AI)</option>
+                </select>
+                <button id="btn-visuals-gemini-web" class="btn btn-primary" type="button">Plan Visuals via Gemini Web</button>
+                <button id="btn-copy-all-prompts" class="btn btn-primary">Copy All Shot Prompts</button>
+                <button id="btn-regenerate-visuals" class="btn btn-secondary">Regenerate Visual Prompts</button>
+              </div>
+            </div>
+            <div id="gemini-web-visuals-drawer" class="subcard hidden" style="margin-top:0; margin-bottom:0.85rem;">
+              <div class="card-header">
+                <div>
+                  <h3>Gemini Web Google Flow Visual Planner (Free, up to 8–10 Videos)</h3>
+                  <span class="muted">1) Copy prompt &rarr; 2) Upgrade tracks &amp; prompts in Gemini Web &rarr; 3) Paste JSON below</span>
+                </div>
+                <div class="inline-controls">
+                  <button id="btn-copy-gemini-visuals-prompt" class="btn btn-secondary btn-sm" type="button">Copy Prompt</button>
+                  <a class="btn btn-secondary btn-sm gemini-web-open-link" target="_blank" rel="noopener" href="https://gemini.google.com/u/2/app">Open Gemini &#8599;</a>
+                  <button id="btn-close-gemini-visuals-drawer" class="btn btn-ghost btn-sm" type="button">Close</button>
+                </div>
+              </div>
+              <label>1. Visual Planner Prompt to Copy
+                <textarea id="gemini-visuals-prompt-text" class="code-editor" rows="5" readonly></textarea>
+              </label>
+              <label style="margin-top:0.65rem;">2. Paste Gemini Web Visuals JSON
+                <textarea id="gemini-visuals-json-input" class="code-editor" rows="5" placeholder="Paste Gemini Web visuals JSON response here..."></textarea>
+              </label>
+              <div class="actions-row" style="margin-top:0.65rem;">
+                <button id="btn-import-gemini-visuals" class="btn btn-primary" type="button">Import Visual Plan</button>
+              </div>
+            </div>
+            <div id="flow-connect-bar" class="expand-bar" style="margin-bottom:0.85rem;">
+              <input id="flow-project-url" type="url" placeholder="Google Flow Project URL (https://flow.google.com/...)" />
+              <button id="btn-save-flow-url" class="btn btn-secondary btn-sm" type="button">Save Flow URL</button>
+              <a id="btn-open-flow-project" class="btn btn-secondary btn-sm" target="_blank" rel="noopener" href="https://flow.google.com/">Open in Google Flow &nearr;</a>
+              <button id="btn-copy-still-prompts" class="btn btn-secondary btn-sm" type="button">Copy All STILL Prompts</button>
+              <button id="btn-bulk-attach-stills" class="btn btn-primary btn-sm" type="button">Bulk Attach Images</button>
+              <input id="input-bulk-attach-stills" type="file" class="hidden" multiple accept=".png,.jpg,.jpeg,.webp" />
+            </div>
+            <div class="filter-pills" id="visual-filters">
+              <button class="pill active" data-filter="all">All</button>
+              <button class="pill" data-filter="video">Veo Clips</button>
+              <button class="pill" data-filter="still">Stills</button>
+              <button class="pill" data-filter="missing">Missing Only</button>
+              <button class="pill" data-filter="fallback">Fallbacks Only</button>
+            </div>
+            <div id="visual-bulk-bar" class="expand-bar" style="margin-bottom:0.85rem;">
+              <div class="inline-controls">
+                <button id="btn-select-visible-shots" class="btn btn-secondary btn-sm" type="button">Select Visible</button>
+                <button id="btn-select-fallback-shots" class="btn btn-secondary btn-sm" type="button">Select Fallbacks</button>
+                <button id="btn-clear-selected-shots" class="btn btn-ghost btn-sm" type="button">Clear</button>
+              </div>
+              <input id="visuals-regen-note" type="text" placeholder="Optional direction for regenerated shot(s), e.g. 'show courtroom bench, avoid abstract shapes'" />
+              <button id="btn-regenerate-selected-visuals" class="btn btn-primary btn-sm" type="button" disabled>Regenerate Selected (0)</button>
+              <button id="btn-regenerate-fallback-shots" class="btn btn-primary btn-sm" type="button" disabled>Regenerate Fallbacks (0)</button>
+            </div>
+            <div id="style-bakeoff-panel" class="hidden" style="margin-bottom:0.85rem;"></div>
+            <div id="visuals-grid" class="visuals-grid"></div>
+          </div>
+        </div>
+
+        <!-- Step 5: Assemble & Preview -->
+        <div id="step-assemble" class="step-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Assemble 16:9 YouTube Master</h2>
+                <p class="muted" style="font-size:0.85rem; margin-top:0.2rem;">For the vertical 9:16 YouTube Short, use <strong>5. Short Branch (~60s)</strong>.</p>
+              </div>
+              <div class="inline-controls">
+                <label class="inline-label" style="font-size:0.85rem;">
+                  <input type="checkbox" id="chk-assemble-captions" checked /> TikTok Captions
+                </label>
+                <select id="sel-assemble-fps" title="Render FPS" style="width:auto; padding:0.35rem 0.5rem; font-size:0.85rem;">
+                  <option value="24" selected>24 fps</option>
+                  <option value="18">18 fps (Faster)</option>
+                </select>
+                <select id="sel-assemble-quality" title="Render Quality Preset" style="width:auto; padding:0.35rem 0.5rem; font-size:0.85rem;">
+                  <option value="standard" selected>Quality: Standard</option>
+                  <option value="draft">Quality: Draft (Fastest)</option>
+                  <option value="high">Quality: High</option>
+                </select>
+                <button id="btn-assemble-preview" class="btn btn-secondary">Render Preview (Placeholders)</button>
+                <button id="btn-assemble-final" class="btn btn-primary">Render Editorial (Fast GPU)</button>
+                <button id="btn-assemble-hyperframes" class="btn btn-secondary">Render Editorial (HyperFrames &middot; Slow)</button>
+              </div>
+            </div>
+            <div id="bgm-assemble-box" class="expand-bar" style="margin-bottom:0.85rem; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.65rem;">
+              <div style="display:flex; align-items:center; gap:0.55rem; flex-wrap:wrap;">
+                <strong>Background Music</strong>
+                <span id="bgm-status-pill" class="pill">No BGM</span>
+                <span id="bgm-info" class="muted" style="font-size:0.85rem;">Optional audio uploaded here (.mp3, .wav, .m4a, .flac) automatically loops &amp; mixes at -12 dB during render.</span>
+              </div>
+              <div class="inline-controls">
+                <input type="file" id="input-bgm-upload" accept=".mp3,.wav,.m4a,.flac" class="hidden" />
+                <button type="button" id="btn-upload-bgm" class="btn btn-secondary btn-sm">Upload Music</button>
+                <button type="button" id="btn-del-bgm" class="btn btn-secondary btn-sm hidden">Remove Music</button>
+              </div>
+              <div id="bgm-player-box" class="player-box hidden" style="flex-basis:100%; margin-top:0.25rem;">
+                <p><strong>Active Music:</strong> <span id="bgm-player-label"></span></p>
+                <audio id="bgm-audio" controls></audio>
+              </div>
+            </div>
+            <div class="video-grid">
+              <div class="video-card">
+                <h3>16:9 YouTube Master (1920&times;1080)</h3>
+                <div id="video-16x9-wrap" class="muted-box">Not rendered yet.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 6: Standalone Short Branch (~60s) -->
+        <div id="step-short" class="step-panel">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Standalone Short Branch (~60s Distillation)</h2>
+                <p id="short-branch-status" class="muted">Distill the verified 8-minute essay into a self-contained ~55s narrative with its own TTS track, v4 Vox visuals, and 9:16 render.</p>
+              </div>
+              <div class="inline-controls">
+                <button id="btn-short-gen-script" class="btn btn-primary">Summarize 8m &rarr; Short Script</button>
+                <button id="btn-short-save-script" class="btn btn-secondary">Save Short Edits</button>
+              </div>
+            </div>
+            <div class="form-row">
+              <label>Target Duration (sec)
+                <input id="short-target-sec" type="number" min="40" max="58" value="55" />
+              </label>
+              <label>Hook Angle (optional)
+                <input id="short-angle" type="text" placeholder="Lead with the sharpest paradox or twist..." />
+              </label>
+              <label class="inline-label">
+                <input id="short-script-ai" type="checkbox" checked /> Use Gemini AI Summarizer
+              </label>
+            </div>
+            <div id="short-script-meta-box" class="muted-box" style="margin-bottom:0.85rem;">No standalone Short script generated yet.</div>
+            <div id="short-beats-list" class="beats-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Short Voiceover (`short/02_audio/short_narration.wav`)</h2>
+              <button id="btn-short-gen-tts" class="btn btn-primary">Generate Short Voiceover</button>
+            </div>
+            <div class="form-row">
+              <label>Provider
+                <select id="short-tts-provider">
+                  <option value="gemini" selected>Gemini 3.8 Flash TTS</option>
+                  <option value="edge">Edge TTS (Free)</option>
+                </select>
+              </label>
+              <label>Voice (optional)
+                <input id="short-tts-voice" type="text" placeholder="Charon / en-US-AndrewNeural" />
+              </label>
+            </div>
+            <div id="short-tts-player-box" class="player-box hidden">
+              <p><strong>Short Narration:</strong> <span id="short-tts-info"></span></p>
+              <audio id="short-tts-audio" controls></audio>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2>Short Google Flow Visuals (`SH01..` + Main Reuse)</h2>
+                <p id="short-visuals-info" class="muted">Automatically links matching main `05_visuals/` assets where aligned, or upload bespoke `9:16` assets.</p>
+              </div>
+              <div class="inline-controls">
+                <select id="short-visuals-theme">
+                  <option value="paper-philosophy-editorial" selected>Theme: Paper Philosophy Editorial</option>
+                  <option value="newsprint-editorial">Theme: Newsprint Editorial</option>
+                  <option value="swiss-modern">Theme: Swiss Modern Cutout</option>
+                  <option value="wpa-propaganda">Theme: WPA Screenprint</option>
+                </select>
+                <label class="inline-label">
+                  <input id="short-visuals-ai" type="checkbox" checked /> AI Planner
+                </label>
+                <button id="btn-short-gen-visuals" class="btn btn-primary">Compile Short Visuals</button>
+              </div>
+            </div>
+            <div id="short-visuals-grid" class="visuals-grid"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Assemble Standalone 9:16 Short (Mirrors to `06_render/short_9x16.mp4`)</h2>
+              <div class="inline-controls">
+                <label class="inline-label" style="font-size:0.85rem;">
+                  <input type="checkbox" id="short-assemble-captions" checked /> Captions
+                </label>
+                <select id="short-assemble-fps" style="width:auto; padding:0.35rem 0.5rem; font-size:0.85rem;">
+                  <option value="24" selected>24 fps</option>
+                  <option value="18">18 fps</option>
+                </select>
+                <select id="short-assemble-quality" title="Render Quality Preset" style="width:auto; padding:0.35rem 0.5rem; font-size:0.85rem;">
+                  <option value="standard" selected>Quality: Standard</option>
+                  <option value="draft">Quality: Draft (Fastest)</option>
+                  <option value="high">Quality: High</option>
+                </select>
+                <button id="btn-short-assemble-preview" class="btn btn-secondary">Render Preview (Placeholders)</button>
+                <button id="btn-short-assemble-ffmpeg" class="btn btn-primary">Render Editorial (Fast GPU)</button>
+                <button id="btn-short-assemble-hf" class="btn btn-secondary">Render Editorial (HyperFrames)</button>
+              </div>
+            </div>
+            <div id="short-bgm-assemble-box" class="expand-bar" style="margin-bottom:0.85rem; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.65rem;">
+              <div style="display:flex; align-items:center; gap:0.55rem; flex-wrap:wrap;">
+                <strong>Short Background Music</strong>
+                <span id="short-bgm-status-pill" class="pill">No BGM</span>
+                <span id="short-bgm-info" class="muted" style="font-size:0.85rem;">Upload dedicated Short audio or inherit Long Project BGM / Brand Audio Pack.</span>
+              </div>
+              <div class="inline-controls">
+                <input type="file" id="input-short-bgm-upload" accept=".mp3,.wav,.m4a,.flac" class="hidden" />
+                <button type="button" id="btn-short-upload-bgm" class="btn btn-secondary btn-sm">Upload Short Music</button>
+                <button type="button" id="btn-short-del-bgm" class="btn btn-secondary btn-sm hidden">Remove Short Music</button>
+              </div>
+              <div id="short-bgm-player-box" class="player-box hidden" style="flex-basis:100%; margin-top:0.25rem;">
+                <p><strong>Active Short Music:</strong> <span id="short-bgm-player-label"></span></p>
+                <audio id="short-bgm-audio" controls></audio>
+              </div>
+            </div>
+            <div id="short-video-wrap" class="muted-box">Short branch 9:16 video not rendered yet.</div>
+          </div>
+        </div>
+
+        <!-- Step 7: Publish -->
+        <div id="step-publish" class="step-panel">
+          <div class="card">
+            <div class="card-header">
+              <h2>YouTube Metadata &amp; Private Upload</h2>
+              <div class="inline-controls">
+                <select id="sel-publish-thumb-mode" title="YouTube Thumbnail Prompt Mode" style="width:auto; padding:0.35rem 0.5rem; font-size:0.85rem;">
+                  <option value="baked_text" selected>Thumbnail: Baked Text (Title Hook)</option>
+                  <option value="text_free">Thumbnail: Text-Free (Visual Only)</option>
+                </select>
+                <button id="btn-publish-dry" class="btn btn-secondary">Generate Metadata (Dry Run)</button>
+                <button id="btn-publish-upload" class="btn btn-primary">Upload Private to YouTube</button>
+              </div>
+            </div>
+            <div id="publish-videos-wrap" class="video-grid" style="margin-bottom:1rem;"></div>
+            <div id="publish-output" class="publish-output muted-box">Run Dry Run to generate SEO title, chapters, citations, and Short tags.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: BRAND STUDIO -->
+    <section id="tab-brand" class="tab-panel">
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <h2>Style Bible (`brand/style_bible.yaml`)</h2>
+            <button id="btn-save-style" class="btn btn-primary btn-sm">Save Style Bible</button>
+          </div>
+          <textarea id="brand-style-editor" class="code-editor" rows="20"></textarea>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <h2>Channel Guide (`brand/channel_guide.md`)</h2>
+            <button id="btn-save-guide" class="btn btn-primary btn-sm">Save Channel Guide</button>
+          </div>
+          <textarea id="brand-guide-editor" class="code-editor" rows="20"></textarea>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Reusable Cut-Out Asset Library</h2>
+        </div>
+        <form id="brand-asset-form" class="form-row">
+          <label>File <input id="brand-asset-file" type="file" accept=".png,.jpg,.jpeg,.webp,.mp4,.mov,.webm" required /></label>
+          <label>Tags (comma-separated) <input id="brand-asset-tags" type="text" placeholder="seneca, hourglass, parchment" required /></label>
+          <label>Description <input id="brand-asset-desc" type="text" placeholder="Vintage brass hourglass paper cutout" required /></label>
+          <button type="submit" class="btn btn-primary">Add to Library</button>
+        </form>
+        <div id="brand-assets-grid" class="assets-grid"></div>
+      </div>
+
+      <div class="card">
+        <h2>Google Flow Starter Ingredients Guide</h2>
+        <pre id="brand-ingredients-readme" class="readme-pre"></pre>
+      </div>
+    </section>
+
+    <!-- TAB 4: GLOSSARY & SCORING -->
+    <section id="tab-glossary" class="tab-panel">
+      <div class="two-col">
+        <div class="card">
+          <h2>Performance Score (0&ndash;100)</h2>
+          <p class="muted">Ranks TikTok provenance so high-reach and high-conviction topics surface first.</p>
+          <table class="glossary-table">
+            <thead>
+              <tr><th>Component</th><th>Weight</th><th>Formula / Signal</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Reach</strong></td>
+                <td>0&ndash;65 pts</td>
+                <td><code>min(65, max(0, (log10(views) - 2.5) &times; 18))</code> (~316 views = 0, ~1.25M+ = 65)</td>
+              </tr>
+              <tr>
+                <td><strong>Engagement</strong></td>
+                <td>0&ndash;35 pts</td>
+                <td><code>(likes + 2&times;saves + 3&times;comments + 2&times;reposts) / views &times; 220</code>, capped at 35</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>Paper-Collage Animation Rank (1&ndash;10)</h2>
+          <p class="muted">Scored by <code>gemini-3.5-flash-lite</code> for how strongly a script translates into physical paper cut-out &amp; Veo stop-motion scenes.</p>
+          <table class="glossary-table">
+            <thead>
+              <tr><th>Score</th><th>Suitability</th><th>What Scores Here</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="pill ok">9&ndash;10</span></td><td>Hero Visuals</td><td>Vivid thought experiments, historical scenes, physical metaphors (ships, clocks, caves, scales)</td></tr>
+              <tr><td><span class="pill ok">7&ndash;8</span></td><td>Strong Collage</td><td>Clear everyday scenarios, character moments, and concrete props</td></tr>
+              <tr><td><span class="pill warn">4&ndash;6</span></td><td>Needs Metaphor</td><td>Conceptual arguments requiring visual analogies invented during expansion</td></tr>
+              <tr><td><span class="pill">1&ndash;3</span></td><td>Abstract</td><td>Purely verbal definitions with few physical visual anchors</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Philosophical Categories (9 Buckets)</h2>
+        <table class="glossary-table">
+          <thead>
+            <tr><th>Category</th><th>Focus &amp; Topics</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Stoicism</strong></td><td>Marcus Aurelius, Seneca, Epictetus, resilience, dichotomy of control, amor fati</td></tr>
+            <tr><td><strong>Existentialism</strong></td><td>Camus, Sartre, Nietzsche, Kierkegaard, absurdity, freedom, meaning, authenticity</td></tr>
+            <tr><td><strong>Ethics &amp; Virtue</strong></td><td>Moral dilemmas, Aristotelian virtue, utilitarianism, duty, integrity, character</td></tr>
+            <tr><td><strong>Psychology &amp; Bias</strong></td><td>Cognitive biases, DARVO, propinquity, social illusions, Freud/Jung, behavioral traps</td></tr>
+            <tr><td><strong>Epistemology &amp; Logic</strong></td><td>How we know what we know, skepticism, rationalism, fallacies, Plato&rsquo;s Cave</td></tr>
+            <tr><td><strong>Political Philosophy</strong></td><td>Power, justice, Hobbes/Locke/Rousseau, propaganda, democracy, freedom vs. order</td></tr>
+            <tr><td><strong>Eastern Philosophy</strong></td><td>Taoism, Zen, Buddhism, Confucianism, wu wei, impermanence, mindfulness</td></tr>
+            <tr><td><strong>Love &amp; Relationships</strong></td><td>Friendship (philia), attachment, solitude, envy, grief, human connection</td></tr>
+            <tr><td><strong>History of Ideas</strong></td><td>Origins of concepts, cultural shifts, etymology, how ancient ideas shaped modern life</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h2>Content Types (6 Formats)</h2>
+          <table class="glossary-table">
+            <tbody>
+              <tr><td><strong>Concept Breakdown</strong></td><td>Explains a named theory or philosophical term clearly</td></tr>
+              <tr><td><strong>Thinker Story</strong></td><td>Biographical moment or historical anecdote about a philosopher</td></tr>
+              <tr><td><strong>Thought Experiment</strong></td><td>Hypothetical puzzle (Ship of Theseus, Trolley Problem, Ring of Gyges)</td></tr>
+              <tr><td><strong>Psychological Trap</strong></td><td>Unpacks manipulation tactics or hidden mental blind spots</td></tr>
+              <tr><td><strong>Quote Debunk</strong></td><td>Corrects misattributed or misunderstood famous quotes</td></tr>
+              <tr><td><strong>Life Advice</strong></td><td>Practical wisdom applied to daily habits, work, or anxiety</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>Emotions (8 Tones)</h2>
+          <table class="glossary-table">
+            <tbody>
+              <tr><td><strong>Curiosity</strong></td><td>Mystery, paradox, counterintuitive hook</td></tr>
+              <tr><td><strong>Calm</strong></td><td>Grounding, Stoic reassurance, clarity</td></tr>
+              <tr><td><strong>Awe</strong></td><td>Cosmic scale, wonder, existential depth</td></tr>
+              <tr><td><strong>Vindication</strong></td><td>Naming an unfair dynamic or hidden manipulation</td></tr>
+              <tr><td><strong>Urgency</strong></td><td>Time, mortality, memento mori wake-up call</td></tr>
+              <tr><td><strong>Melancholy</strong></td><td>Bittersweet longing, grief, passage of time</td></tr>
+              <tr><td><strong>Empowerment</strong></td><td>Agency, discipline, reclaiming focus</td></tr>
+              <tr><td><strong>Unease</strong></td><td>Unsettling truth, moral tension, cognitive dissonance</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h2>Relatedness &amp; Combo Clusters</h2>
+          <p class="muted">When you click <strong>Related</strong> on a video, candidate transcripts are ranked on a 0&ndash;100% match score:</p>
+          <table class="glossary-table">
+            <tbody>
+              <tr><td><strong>Same Combo Cluster</strong></td><td>+45%</td><td>Shared 2&ndash;4 word thematic cluster reused across AI enrichment batches</td></tr>
+              <tr><td><strong>Shared Themes</strong></td><td>+30%</td><td>Jaccard overlap across extracted lowercase topic tags</td></tr>
+              <tr><td><strong>Shared Thinkers</strong></td><td>+15%</td><td>Overlapping philosophers or psychologists mentioned</td></tr>
+              <tr><td><strong>Same Category</strong></td><td>+10%</td><td>Same primary philosophical bucket</td></tr>
+              <tr><td><strong>Same Emotion</strong></td><td>+5%</td><td>Consistent emotional arc for smooth essay pacing</td></tr>
+              <tr><td><strong>Vector Similarity</strong></td><td>+20%</td><td>Optional <code>gemini-embedding-2</code> cosine boost if computed</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>Lifecycle Status &amp; Deduplication</h2>
+          <table class="glossary-table">
+            <tbody>
+              <tr><td><span class="pill">synced</span></td><td>Metadata discovered &amp; saved; transcript pending (e.g., quota-deferred)</td></tr>
+              <tr><td><span class="pill ok">transcribed</span></td><td>Full transcript stored locally; never re-transcribed on future syncs</td></tr>
+              <tr><td><span class="pill ok">expanded</span></td><td>Used as a source seed for an 8-minute YouTube essay</td></tr>
+              <tr><td><span class="pill ok">fact_checked</span></td><td>Expanded essay verified via Google Search grounding</td></tr>
+            </tbody>
+          </table>
+          <p class="muted" style="margin-top:0.65rem;">
+            <strong>Zero Double-Transcription:</strong> Every TikTok <code>video_id</code> is the SQLite primary key. Re-syncing skips any video with an existing transcript and only refreshes its latest views, likes, and Performance Score.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-overlay" class="modal-overlay hidden">
+    <div class="modal-card">
+      <div class="card-header">
+        <h3 id="modal-title">Transcript</h3>
+        <button id="btn-close-modal" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

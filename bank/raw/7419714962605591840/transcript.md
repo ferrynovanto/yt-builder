@@ -1,0 +1,18 @@
+# #Religion is a great comfort to a great many people. In fact, #Marx ,...
+
+- **Video ID:** `7419714962605591840`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7419714962605591840
+- **Upload Date:** 20240928
+- **Duration:** 91.0s
+- **Views / Likes:** 174100 / 17100
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+#Religion is a great comfort to a great many people. In fact, #Marx , #Freud , #Nietzsche and #Skinner all argue that it's a defining characteristic of religion to act as a defence mechanism. It's a balm to soothe our pains and a crutch to keep us from falling.  But in the 1980s, the #Buddhist teacher John #Welwood coined the expression ‘spiritual bypassing’ to argue how damaging this can sometimes be.  For Welwood, #spiritualbypassing is ‘using spiritual ideas and practices to sidestep personal, emotional, unfinished business.’  In other words, it's when the #religious believer uses their beliefs to sidestep the need to address their real symptoms.  Consider two examples. Harriet is depressed, and so she turns to her friend Jane for help. Jane says, Pray to God. God will help. And this is what Harriet does. Every night she prays that God will take away her self-loathing and lethargy. She prays she will feel better. She prays to feel anything at all.  Now imagine Philip, dad has died and Philip loved his dad deeply and feels the ache of his death is tearing him apart. And so, he turns the Buddhist practices of non-attachment. He meditates for days at a time and reads Buddhist literature at night. He comes to believe that yearning for his dead dad is wrong. It's born of desire. For Wellwood, both Harriet and Philip are spiritually bypassing their need for help. Welwood is a Buddhist, and his argument is not an argument against religion per se, but he is saying that religion is not a cure or surrogate. It's not a replacement for therapy and genuine help. #philosophy #psychology #therapy
+
+## Transcript
+
+#Religion is a great comfort to a great many people. In fact, #Marx , #Freud , #Nietzsche and #Skinner all argue that it's a defining characteristic of religion to act as a defence mechanism. It's a balm to soothe our pains and a crutch to keep us from falling.  But in the 1980s, the #Buddhist teacher John #Welwood coined the expression ‘spiritual bypassing’ to argue how damaging this can sometimes be.  For Welwood, #spiritualbypassing is ‘using spiritual ideas and practices to sidestep personal, emotional, unfinished business.’  In other words, it's when the #religious believer uses their beliefs to sidestep the need to address their real symptoms.  Consider two examples. Harriet is depressed, and so she turns to her friend Jane for help. Jane says, Pray to God. God will help. And this is what Harriet does. Every night she prays that God will take away her self-loathing and lethargy. She prays she will feel better. She prays to feel anything at all.  Now imagine Philip, dad has died and Philip loved his dad deeply and feels the ache of his death is tearing him apart. And so, he turns the Buddhist practices of non-attachment. He meditates for days at a time and reads Buddhist literature at night. He comes to believe that yearning for his dead dad is wrong. It's born of desire. For Wellwood, both Harriet and Philip are spiritually bypassing their need for help. Welwood is a Buddhist, and his argument is not an argument against religion per se, but he is saying that religion is not a cure or surrogate. It's not a replacement for therapy and genuine help. #philosophy #psychology #therapy

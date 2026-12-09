@@ -1,0 +1,18 @@
+# Imagine you're at a party, and you're happily chatting to a stranger,...
+
+- **Video ID:** `7438965022694346016`
+- **Handle:** `@philosophyminis`
+- **URL:** https://www.tiktok.com/@MS4wLjABAAAAYKcihTrxrOUy4bAOC0vR0YOL-vqv84D3H8lu6nS95XqKEQ83Dmj3DAMtVrOTwEbB/video/7438965022694346016
+- **Upload Date:** 20241119
+- **Duration:** 89.0s
+- **Views / Likes:** 168000 / 10900
+- **Transcriber:** `tiktok_description`
+- **Status:** `transcribed`
+
+## Caption
+
+Imagine you're at a party, and you're happily chatting to a stranger, and you're having a great time. In passing, you make an off-the-cuff joke about Marxism, and suddenly the mood changes. The stranger tenses up, and he looks at you.  ‘Why would you say that?’ he says, and you laugh nervously.  ‘Do you think this is funny?’ he says.  Well, congratulations. You have met what #deBeauvoir calls a ‘serious man.’  The serious man is somebody who sees one area of life as so unimaginably serious that no one can, or no one ought to, question it, and it should definitely never be mocked. It might be ‘a father, a boss, a Christian, a communist,’ or anyone, really. In each case, some topic is raised to the ‘stature of an idol,’ and everybody must take this #idol seriously.  The issue comes in how much of himself the serious man invests in these idols. When he ‘puts all of his eggs in one basket,’ he develops a dependency upon it. His life is defined by it. He cannot live his own life because his life is determined by this idol. And so, the serious man falls into a ‘state of preoccupation’. Everything is seen as a threat to his seriousness. The whole universe is a potential challenge, and he sees insults everywhere.  The serious man is a dangerous man because he'll #sacrifice anything and anyone to his idol. He ignores the value of other people because he sees his idol as the only ‘unconditional value.’ The serious man surrenders his identity, and he'll surrender yours as well. And that makes him both sad and terrifying. #existentialism #QuestionEverything #philosophy #french
+
+## Transcript
+
+Imagine you're at a party, and you're happily chatting to a stranger, and you're having a great time. In passing, you make an off-the-cuff joke about Marxism, and suddenly the mood changes. The stranger tenses up, and he looks at you.  ‘Why would you say that?’ he says, and you laugh nervously.  ‘Do you think this is funny?’ he says.  Well, congratulations. You have met what #deBeauvoir calls a ‘serious man.’  The serious man is somebody who sees one area of life as so unimaginably serious that no one can, or no one ought to, question it, and it should definitely never be mocked. It might be ‘a father, a boss, a Christian, a communist,’ or anyone, really. In each case, some topic is raised to the ‘stature of an idol,’ and everybody must take this #idol seriously.  The issue comes in how much of himself the serious man invests in these idols. When he ‘puts all of his eggs in one basket,’ he develops a dependency upon it. His life is defined by it. He cannot live his own life because his life is determined by this idol. And so, the serious man falls into a ‘state of preoccupation’. Everything is seen as a threat to his seriousness. The whole universe is a potential challenge, and he sees insults everywhere.  The serious man is a dangerous man because he'll #sacrifice anything and anyone to his idol. He ignores the value of other people because he sees his idol as the only ‘unconditional value.’ The serious man surrenders his identity, and he'll surrender yours as well. And that makes him both sad and terrifying. #existentialism #QuestionEverything #philosophy #french
