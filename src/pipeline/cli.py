@@ -332,6 +332,11 @@ def main(argv: list[str] | None = None) -> int:
     pc_p.add_argument("slug")
     pc_p.add_argument("--border-px", type=int, default=14)
     pc_p.add_argument("--no-torn-edge", action="store_true")
+    pc_p.add_argument("--force", action="store_true")
+
+    # check-assets
+    ca_p = sub.add_parser("check-assets", help="Scan disk against choreography.json and refresh asset_checklist.md")
+    ca_p.add_argument("slug")
 
     # assemble
     asm_p = sub.add_parser("assemble", help="Render 16:9 YouTube MP4 and 9:16 Short MP4")
@@ -343,6 +348,7 @@ def main(argv: list[str] | None = None) -> int:
     asm_p.add_argument("--fps", type=int, default=None, help="Optional output FPS override (e.g. 18 or 24)")
     asm_p.add_argument("--workers", type=int, default=None, help="Parallel FFmpeg workers for non-data-card shots (default: 3)")
     asm_p.add_argument("--quality", choices=["draft", "standard", "high"], default="standard", help="Render quality preset (draft is fastest)")
+    asm_p.add_argument("--allow-missing", action="store_true", help="Allow assemble --engine vox even if assets are missing")
 
     # publish
     pub_p = sub.add_parser("publish", help="Generate metadata + 3 thumbnail variants (defaults to --dry-run)")
@@ -522,11 +528,21 @@ def main(argv: list[str] | None = None) -> int:
             pdir / "05_visuals" / "props_cut",
             torn_edge=not bool(args.no_torn_edge),
             border_px=args.border_px,
+            force=bool(args.force),
         )
         console.print({"processed": len(outs)})
         return 0
+    if args.cmd == "check-assets":
+        from .assemble import run_vox_preflight
+
+        pre = run_vox_preflight(args.slug, allow_missing=False)
+        for name, ok, detail in pre["checks"]:
+            console.print(f"[{'green' if ok else 'red'}][{'PASS' if ok else 'FAIL'}][/] {name}: {detail}")
+        return 0 if pre["ok"] else 1
     if args.cmd == "assemble":
         kwargs: dict[str, Any] = {"preview_placeholders": args.preview_placeholders}
+        if getattr(args, "allow_missing", False):
+            kwargs["allow_missing"] = True
         if getattr(args, "engine", "ffmpeg") != "ffmpeg":
             kwargs["engine"] = args.engine
         if getattr(args, "max_duration", None) is not None:

@@ -510,6 +510,51 @@ def _mux_audio_and_music(
             temp_act_bgm.unlink(missing_ok=True)
 
 
+def run_vox_preflight(slug: str, allow_missing: bool = False) -> dict[str, Any]:
+    """Run the 5-point strict pre-flight gate for --engine vox."""
+    from .choreography import (
+        ChoreographyPlan,
+        lint_choreography,
+        load_vox_config,
+        render_asset_checklist_md,
+        scan_available_assets,
+    )
+
+    pdir = project_dir(slug)
+    cfg = load_vox_config(slug)
+    narr = pdir / "04_audio" / "narration.wav"
+    ts = pdir / "word_timestamps.json"
+    choreo_p = pdir / "05_visuals" / "choreography.json"
+
+    checks: list[tuple[str, bool, str]] = []
+    checks.append(("narration.wav", narr.exists(), str(narr)))
+
+    ts_ok = ts.exists() and (not narr.exists() or ts.stat().st_mtime >= narr.stat().st_mtime)
+    checks.append(("word_timestamps.json (>= narration)", ts_ok, "fresh" if ts_ok else "missing or stale"))
+
+    inventory = scan_available_assets(pdir)
+    lint_errs: list[str] = []
+    missing_total = 0
+    if choreo_p.exists():
+        plan = ChoreographyPlan.model_validate_json(choreo_p.read_text(encoding="utf-8"))
+        lint_errs = lint_choreography(plan, cfg, inventory)
+        _, missing = render_asset_checklist_md(plan, pdir, inventory)
+        missing_total = sum(len(v) for v in missing.values())
+    else:
+        lint_errs = ["Missing 05_visuals/choreography.json"]
+
+    checks.append(("choreography lint", len(lint_errs) == 0, "; ".join(lint_errs[:3]) or "0 violations"))
+
+    uncut = inventory["uncut_raw"]
+    assets_ok = (missing_total == 0 and len(uncut) == 0) or allow_missing
+    checks.append(
+        ("check-assets (0 missing, 0 uncut)", assets_ok, f"missing={missing_total}, uncut={len(uncut)}")
+    )
+
+    all_ok = all(ok for _, ok, _ in checks)
+    return {"ok": all_ok, "checks": checks, "lint_errors": lint_errs, "missing_total": missing_total, "uncut": uncut}
+
+
 def assemble_project(
     slug: str,
     preview_placeholders: bool = False,
@@ -520,15 +565,29 @@ def assemble_project(
     include_short: bool = True,
     quality: str = "standard",
     workers: int | None = None,
+    allow_missing: bool = False,
     ctx: RunContext | None = None,
 ) -> dict[str, Any]:
     """Assemble final_16x9.mp4 (and optionally short_9x16.mp4) from 04_audio/ and 05_visuals/."""
     run_ctx = ctx or NOOP_CTX
     if engine == "vox" and not preview_placeholders:
+        from .hyperframes_render import lint_hyperframes
         from .vox_engine import compile_choreography_to_hyperframes, render_vox_prototype
+
+        pre = run_vox_preflight(slug, allow_missing=allow_missing)
+        for name, ok, detail in pre["checks"]:
+            print(f"[{'PASS' if ok else 'FAIL'}] {name}: {detail}")
+        if not pre["ok"]:
+            raise RuntimeError("Vox pre-flight gate failed. Fix reported issues or pass --allow-missing.")
 
         pdir = project_dir(slug)
         comp = compile_choreography_to_hyperframes(slug)
+        lint_out = lint_hyperframes(Path(comp["out_dir"]))
+        lint_ok = "0 errors" in lint_out.lower() and "0 warnings" in lint_out.lower()
+        print(f"[{'PASS' if lint_ok else 'FAIL'}] hyperframes lint: {lint_out.strip().splitlines()[-1] if lint_out.strip() else 'ok'}")
+        if not lint_ok:
+            raise RuntimeError(f"HyperFrames lint failed:\n{lint_out}")
+
         out_mp4 = pdir / "06_render" / "final_16x9.mp4"
         out_mp4.parent.mkdir(parents=True, exist_ok=True)
         res = render_vox_prototype(Path(comp["out_dir"]), out_mp4, quality=quality)

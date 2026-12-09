@@ -1,4 +1,4 @@
-"""Vox + Tactile Evidence Desk HyperFrames engine (deterministic HTML/CSS/GSAP + Foley SFX mixer)."""
+"""Unified Vox + Tactile Evidence Desk HyperFrames engine (10-min scalable + VoxConfig-driven)."""
 
 from __future__ import annotations
 
@@ -16,6 +16,16 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import numpy as np
+
+from .choreography import (
+    ChoreographyPlan,
+    ChoreographyScene,
+    SfxCueModel,
+    VoxConfig,
+    WordTriggerModel,
+    load_vox_config,
+)
 from .config import BRAND_DIR, ROOT_DIR, project_dir
 from .hyperframes_render import (
     _hf_cmd_prefix,
@@ -26,22 +36,21 @@ from .hyperframes_render import (
 
 logger = logging.getLogger(__name__)
 
-_FONT_STACK = "'Playfair Display', Georgia, serif"
-_HAND_STACK = "'Georgia', 'Times New Roman', serif"
-_MONO_STACK = "'Courier New', Courier, monospace"
+_FONT_DISPLAY = "Arial, sans-serif"
+_FONT_MONO = "'Courier New', Courier, monospace"
+_FONT_SERIF = "Georgia, 'Times New Roman', serif"
 
 _PALETTE = {
     "parchment": "#EFE6D3",
-    "cream": "#F3EBDD",
-    "sticker": "#FAF6EE",
+    "sticker": "#F4ECE0",
     "terracotta": "#C4684A",
+    "terracotta_dark": "#8A3B24",
     "ochre": "#D4A23C",
     "charcoal": "#2B2B2B",
-    "sage": "#8FA88A",
-    "legal_yellow": "#F2DA78",
-    "legal_margin": "#C96B5C",
-    "tape": "rgba(229, 212, 176, 0.84)",
+    "ink": "#221D18",
 }
+
+_INLINE_BYTES_CAP = 1_450_000
 
 
 @dataclass(frozen=True)
@@ -50,7 +59,7 @@ class SfxEvent:
 
     time_sec: float
     sfx_type: str
-    gain: float = 0.56
+    gain: float = 0.40
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -61,794 +70,563 @@ class SfxEvent:
 
 
 def _stage_asset(src: Path, dst: Path) -> str:
-    """Copy asset into composition assets/ directory (downscaling >1.5MB JPEGs for inline budget)."""
+    """Copy asset into composition assets/ while capping JPEGs AND RGBA PNGs < 1.45 MB."""
+    if not src.exists() or not src.is_file():
+        return ""
     dst.parent.mkdir(parents=True, exist_ok=True)
-    if src.exists() and src.is_file():
-        if src.suffix.lower() in {".jpg", ".jpeg"} and src.stat().st_size > 1_500_000:
-            from PIL import Image
+    ext = src.suffix.lower()
 
-            with Image.open(src) as im:
-                im = im.convert("RGB")
-                im.thumbnail((1920, 1080), Image.Resampling.LANCZOS)
-                im.save(dst, format="JPEG", quality=84, optimize=True)
-        else:
-            shutil.copy2(src, dst)
-        return f"./assets/{dst.parent.name}/{dst.name}" if dst.parent.name != "assets" else f"./assets/{dst.name}"
-    return ""
+    if src.stat().st_size > _INLINE_BYTES_CAP and ext in {".jpg", ".jpeg", ".png"}:
+        from PIL import Image
+
+        with Image.open(src) as im:
+            if ext in {".jpg", ".jpeg"}:
+                work = im.convert("RGB")
+                work.thumbnail((1920, 1080), Image.Resampling.LANCZOS)
+                quality = 84
+                while quality >= 54:
+                    work.save(dst, format="JPEG", quality=quality, optimize=True)
+                    if dst.stat().st_size <= _INLINE_BYTES_CAP:
+                        break
+                    quality -= 8
+            else:
+                work = im.convert("RGBA")
+                max_dim = 1600
+                while max_dim >= 640:
+                    resized = work.copy()
+                    resized.thumbnail((max_dim, max_dim), Image.Resampling.LANCZOS)
+                    resized.save(dst, format="PNG", optimize=True)
+                    if dst.stat().st_size <= _INLINE_BYTES_CAP:
+                        break
+                    max_dim = int(max_dim * 0.8)
+    else:
+        shutil.copy2(src, dst)
+
+    return f"./assets/{dst.parent.name}/{dst.name}" if dst.parent.name != "assets" else f"./assets/{dst.name}"
 
 
-def _build_editorial_backdrop_html(
-    textures_dir: Path | None,
-    staged_assets_dir: Path,
-) -> tuple[str, str]:
-    """Primitive 1: 3-layer EditorialBackdrop with dark-sepia archival depth & stepped grain."""
-    paper_rel = ""
-    archival_rel = ""
-    grain_rel = ""
-    if textures_dir and textures_dir.exists():
-        # Never use parchment.jpg (contains checkerboard edge)
-        for cand in ("paper.jpg", "parchment_2.jpg", "parchment_3.jpg"):
-            p_src = textures_dir / cand
-            if p_src.exists():
-                paper_rel = _stage_asset(p_src, staged_assets_dir / "textures" / p_src.name)
-                break
+def _resolve_prop_path(prop_name: str, props_cut_dir: Path) -> Path:
+    """Resolve cutout prop: project props_cut/ -> brand/assets/props_library/ -> brand/assets/kit/."""
+    clean = Path(prop_name).name
+    for cand in (
+        props_cut_dir / clean,
+        BRAND_DIR / "assets" / "props_library" / clean,
+        BRAND_DIR / "assets" / "kit" / clean,
+    ):
+        if cand.exists() and cand.is_file():
+            return cand
+    return props_cut_dir / clean
 
-        for cand in ("newsprint.jpg", "vintage_map.jpg", "grid_paper.jpg"):
-            u_src = textures_dir / cand
-            if u_src.exists():
-                archival_rel = _stage_asset(u_src, staged_assets_dir / "textures" / u_src.name)
-                break
+
+def _stage_kit_assets(staged_assets_dir: Path) -> dict[str, str]:
+    """Stage all permanent Tactile Kit PNGs and Color-World textures."""
+    kit_dir = BRAND_DIR / "assets" / "kit"
+    tex_dir = BRAND_DIR / "assets" / "textures"
+    out: dict[str, str] = {}
+
+    for name in (
+        "legal_pad.png",
+        "manila_folder.png",
+        "matte_black_torn.png",
+        "matte_grid_torn.png",
+        "matte_ochre_torn.png",
+        "gaffer_tape_red.png",
+        "pushpin_red.png",
+    ):
+        out[name] = _stage_asset(kit_dir / name, staged_assets_dir / "kit" / name)
+
+    for name in (
+        "world_warm_map.jpg",
+        "world_noir_archival.jpg",
+        "world_crimson_halftone.jpg",
+    ):
+        out[name] = _stage_asset(tex_dir / name, staged_assets_dir / "textures" / name)
 
     grain_src = BRAND_DIR / "overlays" / "paper_grain.png"
-    if grain_src.exists():
-        grain_rel = _stage_asset(grain_src, staged_assets_dir / "textures" / grain_src.name)
+    out["paper_grain.png"] = _stage_asset(grain_src, staged_assets_dir / "textures" / "paper_grain.png")
+    return out
 
-    paper_bg = (
-        f"background-image: linear-gradient(rgba(235,222,198,0.68), rgba(226,210,182,0.74)), url('{paper_rel}'); background-size: cover;"
-        if paper_rel
-        else f"background-color: {_PALETTE['parchment']};"
+
+def _render_pushpin_html(pin_rel: str, left_px: int, top_px: int, extra_cls: str = "", elem_id: str = "") -> str:
+    """Render pushpin_red.png clipped (~45% bottom needle hidden), angled ~22deg, with entry contact shadow."""
+    if not pin_rel:
+        return ""
+    id_attr = f' id="{html.escape(elem_id)}"' if elem_id else ""
+    return (
+        f'<div class="pin-mount {html.escape(extra_cls)}"{id_attr} style="left:{left_px}px;top:{top_px}px;">'
+        f'<div class="pin-contact-shadow"></div>'
+        f'<div class="pin-clip"><div class="pin-img" style="background-image:url(\'{pin_rel}\');"></div></div>'
+        f'</div>'
     )
-    archival_bg = (
-        f"background-image: url('{archival_rel}'); background-size: cover; background-position: center; "
-        f"filter: sepia(0.58) contrast(1.16) brightness(0.84); opacity: 0.23;"
-        if archival_rel
-        else (
-            "background-image: "
-            "linear-gradient(to right, rgba(43,34,24,0.12) 1px, transparent 1px), "
-            "linear-gradient(to bottom, rgba(43,34,24,0.12) 1px, transparent 1px); "
-            "background-size: 44px 44px; opacity: 0.20;"
+
+
+def _backdrop_layer_html(
+    color_world: str,
+    kit: dict[str, str],
+    cfg: VoxConfig,
+    bg_rel: str = "",
+    scene_idx: int = 0,
+) -> str:
+    """Render per-scene Color-World backdrop driven by VoxConfig."""
+    bid = f"bg-world-{scene_idx:02d}"
+    v = cfg.visuals
+    if color_world == "noir_charcoal":
+        tex = kit.get("world_noir_archival.jpg", "")
+        style = (
+            f"background-image:url('{tex}');background-size:cover;background-position:center;"
+            f"filter:blur({v.noir_blur_px}px) brightness({v.noir_brightness});transform:scale(1.06);"
         )
-    )
-    grain_bg = (
-        f"background-image: url('{grain_rel}'); background-size: 480px 480px; opacity: 0.14;"
-        if grain_rel
-        else "background-image: radial-gradient(rgba(32,24,16,0.22) 1px, transparent 1px); background-size: 12px 12px; opacity: 0.11;"
+        vig = "background:radial-gradient(circle at 50% 48%, rgba(15,10,6,0.06) 28%, rgba(12,8,5,0.68) 100%);"
+    elif color_world == "editorial_crimson":
+        tex = kit.get("world_crimson_halftone.jpg", "")
+        style = (
+            f"background-image:url('{tex}');background-size:cover;background-position:center;"
+            f"transform:scale({v.crimson_overscan});"
+        )
+        vig = "background:radial-gradient(circle at 50% 50%, rgba(20,5,5,0) 42%, rgba(24,6,6,0.38) 100%);"
+    elif color_world == "full_bleed_plate" and bg_rel:
+        style = (
+            f"background-image:linear-gradient(rgba(239,230,211,0.22), rgba(43,34,24,0.24)), url('{bg_rel}');"
+            "background-size:cover;background-position:center;filter:sepia(0.30) contrast(1.04);transform:scale(1.06);"
+        )
+        vig = "background:radial-gradient(circle at 50% 50%, rgba(15,10,6,0) 45%, rgba(15,10,6,0.34) 100%);"
+    else:
+        tex = kit.get("world_warm_map.jpg", "")
+        style = (
+            f"background-image:url('{tex}');background-size:cover;background-position:center;"
+            f"filter:blur({v.warm_map_blur_px}px) brightness({v.warm_map_brightness});transform:scale(1.06);"
+        )
+        vig = (
+            "background:radial-gradient(circle at 50% 46%, rgba(255,244,218,0.14) 0%, "
+            "rgba(15,10,6,0.08) 46%, rgba(15,10,6,0.45) 100%);"
+        )
+
+    return (
+        f'<div class="world-bg-wrap" id="{bid}">'
+        f'<div class="world-bg-tex" style="{style}"></div>'
+        f'<div class="world-bg-vig" style="{vig}"></div>'
+        f'</div>'
     )
 
-    css = f"""
-    .ed-backdrop {{
-      position: absolute;
-      inset: 0;
-      overflow: hidden;
-      {paper_bg}
-    }}
-    .ed-underlay {{
-      position: absolute;
-      inset: -70px;
-      {archival_bg}
-      pointer-events: none;
-    }}
-    .ed-halftone {{
-      position: absolute;
-      inset: -60px;
-      background-image: radial-gradient(rgba(32,24,16,0.20) 1.2px, transparent 1.2px);
-      background-size: 16px 16px;
-      opacity: 0.10;
-      pointer-events: none;
-    }}
-    .ed-grain-stepped {{
-      position: absolute;
-      inset: -40px;
-      {grain_bg}
-      pointer-events: none;
-      z-index: 380;
-    }}
-    .ed-vignette {{
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 50% 48%, rgba(239,230,211,0) 40%, rgba(32,24,16,0.24) 100%);
-      pointer-events: none;
-      z-index: 390;
-    }}
-    """
-    markup = """
-    <div class="ed-backdrop" id="ed-backdrop">
-      <div class="ed-underlay" id="ed-underlay"></div>
-      <div class="ed-halftone" id="ed-halftone"></div>
+
+def _render_editorial_notebook(sc: ChoreographyScene, sid: str, kit: dict[str, str]) -> tuple[str, dict[str, Any]]:
+    pad_rel = kit.get("legal_pad.png", "")
+    tape_rel = kit.get("gaffer_tape_red.png", "")
+    pros = (sc.pro_entries or ["Take the job", "Get married"])[:2]
+    cons = (sc.con_entries or ["Stay put", "Walk away"])[:2]
+    right_hdr = sc.title or "THE RIGHT LIFE"
+
+    html_out = f"""
+    <div class="scene-stage" id="{sid}-stage">
+      <div class="nb-pad-wrap" id="{sid}-pad">
+        <div class="boil-matte"><img class="nb-pad-img" src="{pad_rel}" alt="Legal pad" /></div>
+        <div class="nb-ink-header">
+          <span>LEDGER &middot; NO. 01</span>
+          <span>{html.escape(right_hdr)}</span>
+        </div>
+        <svg class="nb-center-svg" viewBox="0 0 16 620">
+          <path id="{sid}-line" d="M 8 0 L 8 610" stroke="#1E1B18" stroke-width="6" stroke-linecap="round" fill="none" stroke-dasharray="615" stroke-dashoffset="615" />
+        </svg>
+        <div class="nb-stamp nb-pros" id="{sid}-pros">PROS</div>
+        <div class="nb-stamp nb-cons" id="{sid}-cons">CONS</div>
+
+        <div class="nb-entry" id="{sid}-p1" style="left:82px;top:268px;">+ {html.escape(pros[0])}</div>
+        <div class="nb-entry" id="{sid}-p2" style="left:84px;top:418px;">+ {html.escape(pros[1])}</div>
+        <div class="nb-entry nb-entry-con" id="{sid}-c1" style="left:364px;top:268px;">&minus; {html.escape(cons[0])}</div>
+        <div class="nb-entry nb-entry-con" id="{sid}-c2" style="left:366px;top:418px;">&minus; {html.escape(cons[1])}</div>
+
+        <svg class="nb-circle-svg" viewBox="0 0 566 276">
+          <ellipse id="{sid}-circle" cx="283" cy="138" rx="268" ry="122" stroke="#C4684A" stroke-width="7" fill="none" stroke-dasharray="1340" stroke-dashoffset="1340" />
+        </svg>
+        {f'<div class="nb-tape-top" style="background-image:url(\'{tape_rel}\');"></div>' if tape_rel else ''}
+      </div>
     </div>
     """
-    return css, markup
+    return html_out, {"template": "editorial_notebook", "sid": sid, "triggers": [t.model_dump() for t in sc.word_triggers]}
 
 
-def _build_notebook_cluster_html(
-    cluster_id: str = "cluster-notebook",
-    left_px: int = 0,
-    title_right: str = "CASE: THE RIGHT LIFE",
-    pro_entries: tuple[str, str] = ("Certainty & safety", "Clear next step"),
-    con_entries: tuple[str, str] = ("Quiet regret", "Unlived path"),
-) -> tuple[str, str]:
-    """Primitive 2: Upgraded EditorialNotebook — ink entries directly on ruled lines, tactile pad."""
-    css = f"""
-    .cluster-notebook {{
-      position: absolute;
-      left: {left_px}px;
-      top: 0;
-      width: 1920px;
-      height: 1080px;
-    }}
-    .legal-pad {{
-      position: absolute;
-      left: 390px;
-      top: 84px;
-      width: 1140px;
-      height: 912px;
-      background: linear-gradient(175deg, #F6E289 0%, #EED065 100%);
-      border: 2px solid rgba(43,34,24,0.28);
-      box-shadow:
-        inset 0 0 48px rgba(120, 92, 36, 0.18),
-        0 32px 68px rgba(32,24,16,0.36),
-        0 6px 16px rgba(32,24,16,0.18);
-      transform-origin: center center;
-    }}
-    .pad-header {{
-      height: 82px;
-      background: #2F231C;
-      border-bottom: 5px solid {_PALETTE['terracotta']};
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 46px;
-      color: {_PALETTE['sticker']};
-      font-family: {_MONO_STACK};
-      font-size: 21px;
-      letter-spacing: 0.15em;
-    }}
-    .pad-lines {{
-      position: absolute;
-      left: 0;
-      right: 0;
-      top: 82px;
-      bottom: 0;
-      background-image: repeating-linear-gradient(
-        to bottom,
-        transparent 0px,
-        transparent 62px,
-        rgba(72, 114, 158, 0.34) 62px,
-        rgba(72, 114, 158, 0.34) 64px
-      );
-    }}
-    .pad-margin-rule {{
-      position: absolute;
-      top: 82px;
-      bottom: 0;
-      left: 96px;
-      width: 2.5px;
-      background: rgba(196, 104, 74, 0.55);
-    }}
-    .pad-center-svg {{
-      position: absolute;
-      left: 562px;
-      top: 102px;
-      width: 16px;
-      height: 790px;
-      overflow: visible;
-    }}
-    .pad-col-stamp {{
-      position: absolute;
-      top: 122px;
-      padding: 10px 30px;
-      border: 4px solid {_PALETTE['charcoal']};
-      font-family: {_FONT_STACK};
-      font-weight: 800;
-      font-size: 40px;
-      letter-spacing: 0.11em;
-      color: {_PALETTE['charcoal']};
-      background: rgba(250, 246, 238, 0.36);
-    }}
-    .pad-pros {{ left: 215px; }}
-    .pad-cons {{ right: 215px; border-color: {_PALETTE['terracotta']}; color: {_PALETTE['terracotta']}; }}
-    .pad-ink-entry {{
-      position: absolute;
-      font-family: {_HAND_STACK};
-      font-style: italic;
-      font-size: 32px;
-      font-weight: 700;
-      color: #24211E;
-      letter-spacing: 0.01em;
-      text-shadow: 0 1px 0 rgba(255,255,255,0.25);
-    }}
-    .pad-q-svg {{
-      position: absolute;
-      left: 460px;
-      top: 560px;
-      width: 220px;
-      height: 220px;
-      overflow: visible;
-    }}
-    .pad-q-text {{
-      position: absolute;
-      left: 522px;
-      top: 602px;
-      font-family: {_FONT_STACK};
-      font-size: 112px;
-      font-weight: 800;
-      color: {_PALETTE['terracotta']};
-    }}
-    .tape-strip {{
-      position: absolute;
-      width: 124px;
-      height: 32px;
-      background: {_PALETTE['tape']};
-      border-left: 1px dashed rgba(43,43,43,0.18);
-      border-right: 1px dashed rgba(43,43,43,0.18);
-      box-shadow: 0 3px 8px rgba(32,24,16,0.16);
-    }}
-    """
-    markup = f"""
-    <section class="cluster-notebook" id="{html.escape(cluster_id)}">
-      <div class="legal-pad" id="legal-pad">
-        <div class="tape-strip" style="left: 508px; top: -17px; transform: rotate(-2deg);"></div>
-        <div class="pad-header">
-          <span>DECISION LEDGER &middot; NO. 01</span>
-          <span>{html.escape(title_right)}</span>
+def _render_split_verdict(sc: ChoreographyScene, sid: str, kit: dict[str, str]) -> tuple[str, dict[str, Any]]:
+    folder_rel = kit.get("manila_folder.png", "")
+    grid_rel = kit.get("matte_grid_torn.png", "")
+    tape_rel = kit.get("gaffer_tape_red.png", "")
+    pin_rel = kit.get("pushpin_red.png", "")
+
+    a_kicker = sc.card_a_kicker or "FUTURE A · CHOSEN"
+    a_title = sc.card_a_title or "The Life You Step Into"
+    b_kicker = sc.card_b_kicker or "FUTURE B · UNLIVED"
+    b_title = sc.card_b_title or "The Road You Leave Behind"
+
+    html_out = f"""
+    <div class="scene-stage" id="{sid}-stage">
+      <div class="sv-cam" id="{sid}-cam">
+        <div class="sv-header" id="{sid}-hdr" style="background-image:url('{grid_rel}');"><span>{html.escape(sc.title or 'THE COST OF CHOOSING')}</span></div>
+
+        <div class="sv-dossier sv-left" id="{sid}-card-a">
+          <div class="boil-matte">
+            <div class="sv-folder-img" style="background-image:url('{folder_rel}');"></div>
+            <div class="sv-slip-img" style="background-image:url('{grid_rel}');"></div>
+          </div>
+          <div class="sv-text-box">
+            <div class="sv-kicker">{html.escape(a_kicker)}</div>
+            <div class="sv-title">{html.escape(a_title)}</div>
+          </div>
+          {_render_pushpin_html(pin_rel, 330, -18)}
         </div>
-        <div class="pad-lines"></div>
-        <div class="pad-margin-rule"></div>
-        <svg class="pad-center-svg" viewBox="0 0 16 790">
-          <path id="pad-center-line" d="M 8 0 L 8 780" stroke="#2B2B2B" stroke-width="6.5" stroke-linecap="round" fill="none" stroke-dasharray="780" stroke-dashoffset="780" />
-        </svg>
-        <div class="pad-col-stamp pad-pros" id="stamp-pros">PROS</div>
-        <div class="pad-col-stamp pad-cons" id="stamp-cons">CONS</div>
 
-        <div class="pad-ink-entry" id="strip-pro-1" style="left: 130px; top: 282px;">+ {html.escape(pro_entries[0])}</div>
-        <div class="pad-ink-entry" id="strip-pro-2" style="left: 134px; top: 410px;">+ {html.escape(pro_entries[1])}</div>
-        <div class="pad-ink-entry" id="strip-con-1" style="left: 618px; top: 282px; color: #7C3623;">&minus; {html.escape(con_entries[0])}</div>
-        <div class="pad-ink-entry" id="strip-con-2" style="left: 622px; top: 410px; color: #7C3623;">&minus; {html.escape(con_entries[1])}</div>
-
-        <svg class="pad-q-svg" viewBox="0 0 220 220">
-          <circle id="pad-circle" cx="110" cy="110" r="88" stroke="#C4684A" stroke-width="7.5" fill="none" stroke-dasharray="554" stroke-dashoffset="554" />
-        </svg>
-        <div class="pad-q-text" id="pad-q-mark">?</div>
-      </div>
-    </section>
-    """
-    return css, markup
-
-
-def _build_split_verdict_html(
-    cluster_id: str = "cluster-verdict",
-    left_px: int = 1920,
-    header_text: str = "THE COST OF CHOOSING",
-    card_a_kicker: str = "FUTURE A · CHOSEN",
-    card_a_title: str = "The Life You Step Into",
-    card_a_note: str = "Concrete, lived, irreversible — carrying every unchosen shadow behind it.",
-    card_b_kicker: str = "FUTURE B · UNLIVED",
-    card_b_title: str = "The Road You Leave Behind",
-    card_b_note: str = "Quietly foreclosed the moment a real commitment is signed.",
-    card_a_img_rel: str = "",
-    card_b_img_rel: str = "",
-) -> tuple[str, str]:
-    """Primitive 3: Upgraded SplitVerdict — vintage archival Polaroid/index cards + torn-tape X."""
-    css = f"""
-    .cluster-verdict {{
-      position: absolute;
-      left: {left_px}px;
-      top: 0;
-      width: 1920px;
-      height: 1080px;
-    }}
-    .verdict-header {{
-      position: absolute;
-      left: 520px;
-      top: 86px;
-      width: 880px;
-      text-align: center;
-      padding: 18px 36px;
-      background: {_PALETTE['sticker']};
-      border: 2px solid rgba(43,34,24,0.24);
-      box-shadow: 0 16px 34px rgba(32,24,16,0.24);
-      font-family: {_FONT_STACK};
-      font-size: 40px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: {_PALETTE['charcoal']};
-    }}
-    .verdict-card {{
-      position: absolute;
-      top: 230px;
-      width: 660px;
-      height: 640px;
-      background: linear-gradient(170deg, #FCF9F2 0%, #F2E8D4 100%);
-      border: 2px solid rgba(43,34,24,0.26);
-      box-shadow:
-        inset 0 0 36px rgba(120, 92, 56, 0.14),
-        0 28px 60px rgba(32,24,16,0.32);
-      padding: 48px 48px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }}
-    .verdict-card-a {{ left: 210px; }}
-    .verdict-card-b {{ right: 210px; }}
-    .vc-photo-frame {{
-      width: 100%;
-      height: 220px;
-      background: rgba(43,34,24,0.08);
-      border: 1.5px solid rgba(43,34,24,0.18);
-      overflow: hidden;
-      margin: 12px 0;
-    }}
-    .vc-photo-frame img {{
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: sepia(0.35) contrast(1.06);
-    }}
-    .vc-kicker {{
-      font-family: {_MONO_STACK};
-      font-size: 21px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: {_PALETTE['terracotta']};
-    }}
-    .vc-title {{
-      font-family: {_FONT_STACK};
-      font-size: 54px;
-      font-weight: 800;
-      line-height: 1.12;
-      color: {_PALETTE['charcoal']};
-    }}
-    .vc-note {{
-      font-family: {_FONT_STACK};
-      font-size: 26px;
-      line-height: 1.42;
-      color: rgba(43,43,43,0.86);
-      border-top: 2px solid rgba(43,34,24,0.16);
-      padding-top: 20px;
-    }}
-    .vc-dim-wash {{
-      position: absolute;
-      inset: 0;
-      background: rgba(34, 30, 26, 0.58);
-      pointer-events: none;
-    }}
-    .vc-tape-x {{
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-    }}
-    .vc-tape-bar {{
-      position: absolute;
-      left: 55px;
-      top: 292px;
-      width: 550px;
-      height: 52px;
-      background: linear-gradient(180deg, #CC7153 0%, #B8583B 100%);
-      box-shadow: 0 10px 22px rgba(24,18,12,0.36);
-      border-left: 4px dashed #FAF6EE;
-      border-right: 4px dashed #FAF6EE;
-    }}
-    """
-    img_a = f'<div class="vc-photo-frame"><img src="{card_a_img_rel}" alt="" /></div>' if card_a_img_rel else ""
-    img_b = f'<div class="vc-photo-frame"><img src="{card_b_img_rel}" alt="" /></div>' if card_b_img_rel else ""
-    markup = f"""
-    <section class="cluster-verdict" id="{html.escape(cluster_id)}">
-      <div class="verdict-header" id="verdict-header">{html.escape(header_text)}</div>
-
-      <div class="verdict-card verdict-card-a" id="verdict-card-a">
-        <div class="tape-strip" style="left: 265px; top: -16px; transform: rotate(-3deg);"></div>
-        <div class="vc-kicker">{html.escape(card_a_kicker)}</div>
-        {img_a}
-        <div class="vc-title">{html.escape(card_a_title)}</div>
-        <div class="vc-note">{html.escape(card_a_note)}</div>
-      </div>
-
-      <div class="verdict-card verdict-card-b" id="verdict-card-b">
-        <div class="tape-strip" style="left: 265px; top: -16px; transform: rotate(2.5deg);"></div>
-        <div class="vc-kicker">{html.escape(card_b_kicker)}</div>
-        {img_b}
-        <div class="vc-title">{html.escape(card_b_title)}</div>
-        <div class="vc-note">{html.escape(card_b_note)}</div>
-        <div class="vc-dim-wash" id="verdict-b-dim"></div>
-        <div class="vc-tape-x" id="verdict-b-x">
-          <div class="vc-tape-bar" style="transform: rotate(28deg);"></div>
-          <div class="vc-tape-bar" style="transform: rotate(-28deg);"></div>
+        <div class="sv-dossier sv-right" id="{sid}-card-b">
+          <div class="boil-matte">
+            <div class="sv-folder-img" style="background-image:url('{folder_rel}');"></div>
+            <div class="sv-slip-img" style="background-image:url('{grid_rel}');"></div>
+          </div>
+          <div class="sv-text-box">
+            <div class="sv-kicker">{html.escape(b_kicker)}</div>
+            <div class="sv-title">{html.escape(b_title)}</div>
+          </div>
+          <div class="sv-dim-wash" id="{sid}-b-dim"></div>
+          <div class="sv-tape-x" id="{sid}-b-x">
+            <div class="sv-tape-strip sv-tx-1" id="{sid}-x1" style="background-image:url('{tape_rel}');"></div>
+            <div class="sv-tape-strip sv-tx-2" id="{sid}-x2" style="background-image:url('{tape_rel}');"></div>
+          </div>
+          {_render_pushpin_html(pin_rel, 330, -18)}
         </div>
       </div>
-    </section>
+    </div>
     """
-    return css, markup
+    return html_out, {"template": "split_verdict", "sid": sid, "triggers": [t.model_dump() for t in sc.word_triggers]}
 
 
-def _build_evidence_stack_html(
+def _render_evidence_stack(
+    sc: ChoreographyScene,
+    sid: str,
+    kit: dict[str, str],
     props_cut_dir: Path,
     staged_assets_dir: Path,
-) -> tuple[str, str]:
-    """Primitive 4: RapidEvidenceStack — 45–60% viewport-height props with camera glide."""
-    dash_rel = _stage_asset(props_cut_dir / "prop_dashboard.png", staged_assets_dir / "props" / "prop_dashboard.png")
-    brief_rel = _stage_asset(props_cut_dir / "prop_briefcase.png", staged_assets_dir / "props" / "prop_briefcase.png")
-    ring_rel = _stage_asset(props_cut_dir / "prop_ring.png", staged_assets_dir / "props" / "prop_ring.png")
+) -> tuple[str, dict[str, Any]]:
+    matte_map = {
+        "grid": kit.get("matte_grid_torn.png", ""),
+        "black": kit.get("matte_black_torn.png", ""),
+        "ochre": kit.get("matte_ochre_torn.png", ""),
+        "manila": kit.get("manila_folder.png", ""),
+    }
+    matte_cycle = ["grid", "black", "ochre"]
+    tape_rel = kit.get("gaffer_tape_red.png", "")
+    pin_rel = kit.get("pushpin_red.png", "")
 
-    css = f"""
-    .cluster-evidence {{
-      position: absolute;
-      left: 3840px;
-      top: 0;
-      width: 2640px;
-      height: 1080px;
-    }}
-    .ev-prop-wrap {{
-      position: absolute;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }}
-    .ev-cutout {{
-      max-width: 100%;
-      filter: drop-shadow(0 28px 42px rgba(28,20,14,0.38));
-    }}
-    .ev-label {{
-      margin-top: -16px;
-      padding: 14px 32px;
-      background: {_PALETTE['sticker']};
-      border: 2px solid rgba(43,34,24,0.22);
-      box-shadow: 0 14px 28px rgba(32,24,16,0.24);
-      font-family: {_FONT_STACK};
-      font-size: 36px;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: {_PALETTE['charcoal']};
-    }}
-    .ev-arrow-svg {{
-      position: absolute;
-      overflow: visible;
-      pointer-events: none;
-    }}
-    .ev-banner {{
-      position: absolute;
-      left: 1180px;
-      bottom: 66px;
-      width: 1180px;
-      padding: 22px 40px;
-      background: {_PALETTE['sticker']};
-      border: 2px solid rgba(43,34,24,0.24);
-      box-shadow: 0 18px 38px rgba(32,24,16,0.26);
-      text-align: center;
-      font-family: {_FONT_STACK};
-      font-size: 42px;
-      font-weight: 800;
-      color: {_PALETTE['charcoal']};
-      overflow: hidden;
-    }}
-    .ev-highlight {{
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      width: 100%;
-      background: rgba(212, 162, 60, 0.36);
-      transform-origin: left center;
-      z-index: 0;
-    }}
-    .ev-banner-txt {{
-      position: relative;
-      z-index: 1;
-    }}
+    props = sc.props or ["prop_dashboard.png"]
+    labels = sc.prop_labels or [Path(p).stem.replace("prop_", "").upper() for p in props]
+
+    prop_cards_html: list[str] = []
+    for pidx, prop_name in enumerate(props):
+        p_src = _resolve_prop_path(prop_name, props_cut_dir)
+        p_rel = _stage_asset(p_src, staged_assets_dir / "props" / p_src.name)
+        m_key = sc.backing_matte if (pidx == 0 and sc.backing_matte in matte_map) else matte_cycle[pidx % len(matte_cycle)]
+        m_rel = matte_map.get(m_key, kit.get("matte_grid_torn.png", ""))
+        lbl = labels[pidx] if pidx < len(labels) else ""
+        left_x = pidx * 1920
+        rot_matte = -3.2 if pidx % 2 == 0 else 2.8
+        rot_prop = 2.0 if pidx % 2 == 0 else -2.2
+
+        raw_bg = sc.bg_headlines[pidx] if pidx < len(sc.bg_headlines) else (sc.bg_headline or lbl or "EVIDENCE")
+        bg_word = html.escape(raw_bg.upper())
+        string_svg = ""
+        if sc.red_string_links and pidx > 0:
+            string_svg = (
+                f'<svg class="ev-string-svg" style="left:{left_x - 956}px;top:175px;width:1920px;height:200px;" viewBox="0 0 1920 200">'
+                f'<path id="{sid}-str-{pidx}" d="M 0 34 Q 960 175 1920 34" stroke="#C4684A" stroke-width="5.5" '
+                f'fill="none" stroke-linecap="round" stroke-dasharray="2050" stroke-dashoffset="2050" />'
+                f'</svg>'
+            )
+
+        prop_cards_html.append(
+            f'{string_svg}'
+            f'<div class="ev-station" id="{sid}-st-{pidx}" style="left:{left_x}px;">'
+            f'  <div class="ev-bg-type">{bg_word}</div>'
+            f'  <div class="ev-matte-wrap" id="{sid}-mat-{pidx}" style="transform:rotate({rot_matte}deg);">'
+            f'    <div class="boil-matte"><div class="ev-matte-img" style="background-image:url(\'{m_rel}\');"></div></div>'
+            f'  </div>'
+            f'  <div class="ev-prop-wrap" id="{sid}-prop-{pidx}" style="transform:rotate({rot_prop}deg);">'
+            f'    <img class="ev-cutout" src="{p_rel}" alt="" />'
+            f'  </div>'
+            f'  <div class="ev-fg-wrap" id="{sid}-fg-{pidx}">'
+            f'    <div class="ev-tape" style="background-image:url(\'{tape_rel}\');"></div>'
+            f'    {_render_pushpin_html(pin_rel, 460, -28)}'
+            f'    <div class="ev-stamp-torn"><span>{html.escape(lbl)}</span></div>'
+            f'  </div>'
+            f'</div>'
+        )
+
+    banner_html = ""
+    if sc.banner_prefix or sc.banner_highlight:
+        banner_html = (
+            f'<div class="ev-banner-torn" id="{sid}-banner">'
+            f'  <span>{html.escape(sc.banner_prefix)} </span>'
+            f'  <span class="ev-hi-wrap">'
+            f'    <span class="ev-hi-bar" id="{sid}-hibar"></span>'
+            f'    <span class="ev-hi-txt">{html.escape(sc.banner_highlight)}</span>'
+            f'  </span>'
+            f'</div>'
+        )
+
+    world_w = max(1920, len(props) * 1920)
+    html_out = f"""
+    <div class="scene-stage" id="{sid}-stage">
+      <div class="ev-desk-world" id="{sid}-world" style="width:{world_w}px;">
+        {''.join(prop_cards_html)}
+      </div>
+      {banner_html}
+    </div>
     """
-    markup = f"""
-    <section class="cluster-evidence" id="cluster-evidence">
-      <!-- Prop 1: Dashboard (540px height = 50% viewport) -->
-      <div class="ev-prop-wrap" id="ev-dash" style="left: 160px; top: 140px; width: 700px;">
-        <div class="tape-strip" style="top: -14px; transform: rotate(-4deg);"></div>
-        <img class="ev-cutout" src="{dash_rel}" alt="Dashboard warning light" style="height: 540px; object-fit: contain;" />
-        <div class="ev-label" style="color: {_PALETTE['terracotta']};">WRONG TURN?</div>
-      </div>
-
-      <svg class="ev-arrow-svg" style="left: 810px; top: 340px; width: 170px; height: 110px;" viewBox="0 0 170 110">
-        <path id="ev-arrow-1" d="M 10 65 Q 85 15 156 48" stroke="#C4684A" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190" />
-      </svg>
-
-      <!-- Prop 2: Briefcase (530px height) -->
-      <div class="ev-prop-wrap" id="ev-brief" style="left: 960px; top: 130px; width: 680px;">
-        <div class="tape-strip" style="top: -14px; transform: rotate(3deg);"></div>
-        <img class="ev-cutout" src="{brief_rel}" alt="Briefcase" style="height: 530px; object-fit: contain;" />
-        <div class="ev-label">TAKE THE JOB</div>
-      </div>
-
-      <svg class="ev-arrow-svg" style="left: 1600px; top: 340px; width: 170px; height: 110px;" viewBox="0 0 170 110">
-        <path id="ev-arrow-2" d="M 10 42 Q 85 88 156 44" stroke="#C4684A" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190" />
-      </svg>
-
-      <!-- Prop 3: Ring (510px height) -->
-      <div class="ev-prop-wrap" id="ev-ring" style="left: 1750px; top: 145px; width: 680px;">
-        <div class="tape-strip" style="top: -14px; transform: rotate(-2deg);"></div>
-        <img class="ev-cutout" src="{ring_rel}" alt="Wedding ring" style="height: 510px; object-fit: contain;" />
-        <div class="ev-label">GET MARRIED</div>
-      </div>
-
-      <div class="ev-banner" id="ev-banner">
-        <div class="ev-highlight" id="ev-highlight"></div>
-        <span class="ev-banner-txt">ONE CLEAN ROUTE WHERE DOUBT DISAPPEARS?</span>
-      </div>
-    </section>
-    """
-    return css, markup
+    return html_out, {
+        "template": sc.template,
+        "sid": sid,
+        "prop_count": len(props),
+        "triggers": [t.model_dump() for t in sc.word_triggers],
+    }
 
 
-def _build_parallax_portrait_html(
-    bg_scene_path: Path,
-    kierkegaard_cutout_path: Path,
+def _render_parallax_portrait(
+    sc: ChoreographyScene,
+    sid: str,
+    kit: dict[str, str],
+    props_cut_dir: Path,
+    scenes_dir: Path,
     staged_assets_dir: Path,
-    kicker: str = "COPENHAGEN · EITHER / OR",
-    nameplate: str = "SØREN KIERKEGAARD · 1843",
-) -> tuple[str, str]:
-    """Primitive 5: ParallaxPortrait — true 3-plane CSS 3D with bottom-anchored cutout."""
-    bg_rel = _stage_asset(bg_scene_path, staged_assets_dir / "scenes" / bg_scene_path.name)
-    fg_rel = _stage_asset(kierkegaard_cutout_path, staged_assets_dir / "props" / kierkegaard_cutout_path.name)
+) -> tuple[str, dict[str, Any]]:
+    bg_name = sc.background_asset or "bg_copenhagen.jpg"
+    bg_path = scenes_dir / bg_name
+    if not bg_path.exists():
+        bg_path = next(scenes_dir.glob("*.*"), Path("missing"))
+    bg_rel = _stage_asset(bg_path, staged_assets_dir / "scenes" / bg_path.name)
 
-    css = f"""
-    .portrait-stage {{
-      position: absolute;
-      inset: 0;
-      perspective: 1200px;
-      overflow: hidden;
-      background: {_PALETTE['parchment']};
-    }}
-    .portrait-world {{
-      position: absolute;
-      inset: 0;
-      transform-style: preserve-3d;
-    }}
-    .p-plane-bg {{
-      position: absolute;
-      left: -140px;
-      top: -90px;
-      width: 2200px;
-      height: 1260px;
-      transform: translateZ(-140px) scale(1.14);
-      background-image: linear-gradient(rgba(239,230,211,0.30), rgba(43,43,43,0.28)), url('{bg_rel}');
-      background-size: cover;
-      background-position: center;
-      filter: sepia(0.32) contrast(1.04);
-    }}
-    .p-plane-fg {{
-      position: absolute;
-      left: 50%;
-      bottom: -82px;
-      width: 820px;
-      height: 980px;
-      margin-left: -410px;
-      transform: translateZ(0px);
-      display: flex;
-      align-items: flex-end;
-      justify-content: center;
-      pointer-events: none;
-    }}
-    .p-plane-fg img {{
-      height: 100%;
-      width: auto;
-      object-fit: contain;
-      object-position: bottom center;
-      filter: drop-shadow(0 28px 46px rgba(43,43,43,0.45));
-    }}
-    .p-plane-plate {{
-      position: absolute;
-      left: 110px;
-      bottom: 118px;
-      transform: translateZ(90px);
-      padding: 26px 40px 22px 40px;
-      background: {_PALETTE['sticker']};
-      border: 2px solid rgba(43,43,43,0.22);
-      box-shadow: 0 22px 44px rgba(43,43,43,0.32);
-    }}
-    .p-plate-kicker {{
-      font-family: {_MONO_STACK};
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      color: {_PALETTE['terracotta']};
-      margin-bottom: 6px;
-    }}
-    .p-plate-name {{
-      font-family: {_FONT_STACK};
-      font-size: 52px;
-      font-weight: 800;
-      color: {_PALETTE['charcoal']};
-      letter-spacing: 0.02em;
-    }}
-    .p-plate-rule {{
-      margin-top: 12px;
-      height: 6px;
-      width: 100%;
-      background: {_PALETTE['terracotta']};
-      transform-origin: left center;
-    }}
-    """
-    markup = f"""
-    <section class="portrait-stage" id="portrait-stage">
-      <div class="portrait-world" id="portrait-world">
-        <div class="p-plane-bg" id="p-plane-bg"></div>
-        <div class="p-plane-fg" id="p-plane-fg">
+    fg_name = sc.props[0] if sc.props else "prop_kierkegaard.png"
+    fg_path = _resolve_prop_path(fg_name, props_cut_dir)
+    fg_rel = _stage_asset(fg_path, staged_assets_dir / "props" / fg_path.name)
+
+    matte_rel = kit.get("matte_grid_torn.png", "")
+    tape_rel = kit.get("gaffer_tape_red.png", "")
+    pin_rel = kit.get("pushpin_red.png", "")
+
+    kicker = sc.subtitle or "COPENHAGEN · EITHER / OR"
+    nameplate = sc.title or "S\u00d8REN KIERKEGAARD \u00b7 1843"
+
+    html_out = f"""
+    <div class="scene-stage portrait-stage" id="{sid}-stage">
+      <div class="portrait-world" id="{sid}-pworld">
+        <div class="p-plane-bg" style="background-image:linear-gradient(rgba(239,230,211,0.22), rgba(32,24,16,0.28)), url('{bg_rel}');"></div>
+        <div class="p-plane-fg">
           <img src="{fg_rel}" alt="{html.escape(nameplate)}" />
         </div>
-        <div class="p-plane-plate" id="p-plane-plate">
-          <div class="tape-strip" style="left: 36px; top: -14px; transform: rotate(-3deg);"></div>
-          <div class="p-plate-kicker">{html.escape(kicker)}</div>
-          <div class="p-plate-name">{html.escape(nameplate)}</div>
-          <div class="p-plate-rule" id="p-plate-rule"></div>
+        <div class="p-plane-plate" id="{sid}-plate">
+          <div class="boil-matte"><div class="p-plate-matte" style="background-image:url('{matte_rel}');"></div></div>
+          <div class="p-plate-content">
+            <div class="p-plate-kicker">{html.escape(kicker)}</div>
+            <div class="p-plate-name">{html.escape(nameplate)}</div>
+            <div class="p-plate-rule" id="{sid}-rule"></div>
+          </div>
+          {f'<div class="p-plate-tape" style="background-image:url(\'{tape_rel}\');"></div>' if tape_rel else ''}
+          {_render_pushpin_html(pin_rel, 48, -22)}
         </div>
       </div>
-    </section>
+    </div>
     """
-    return css, markup
+    return html_out, {"template": "parallax_portrait", "sid": sid, "triggers": [t.model_dump() for t in sc.word_triggers]}
 
 
-def _build_stat_reveal_html(
-    scene_id: str,
-    stat_value: str,
-    stat_label: str,
-    bars: list[dict[str, Any]] | None = None,
-) -> str:
-    """Primitive 6: StatReveal — paper-layered animated number/bar counter over grid paper."""
+def _render_stat_reveal(sc: ChoreographyScene, sid: str, kit: dict[str, str]) -> tuple[str, dict[str, Any]]:
+    matte_rel = kit.get("matte_grid_torn.png", "")
+    pin_rel = kit.get("pushpin_red.png", "")
     bar_rows = ""
-    for idx, b in enumerate((bars or [])[:4]):
+    for idx, b in enumerate((sc.bars or [])[:4]):
         pct = max(8, min(100, int(b.get("pct", 60))))
         lbl = html.escape(str(b.get("label", f"Metric {idx+1}")))
         color = _PALETTE["terracotta"] if idx % 2 == 0 else _PALETTE["ochre"]
         bar_rows += (
-            f'<div class="sr-bar-row">'
-            f'<div class="sr-bar-lbl">{lbl}</div>'
-            f'<div class="sr-bar-track"><div class="sr-bar-fill" style="width:{pct}%;background:{color};"></div></div>'
-            f'</div>'
+            f'<div class="sr-bar-row"><div class="sr-bar-lbl">{lbl}</div>'
+            f'<div class="sr-bar-track"><div class="sr-bar-fill" style="width:{pct}%;background:{color};"></div></div></div>'
         )
-    return f"""
-    <section class="vox-scene vox-stat-reveal" id="{html.escape(scene_id)}">
-      <div class="sr-card">
-        <div class="tape-strip" style="left:460px;top:-16px;transform:rotate(-2deg);"></div>
-        <div class="sr-value">{html.escape(stat_value)}</div>
-        <div class="sr-label">{html.escape(stat_label)}</div>
-        {f'<div class="sr-bars">{bar_rows}</div>' if bar_rows else ''}
-      </div>
-    </section>
-    """
-
-
-def _build_archival_quote_html(
-    scene_id: str,
-    quote_text: str,
-    attribution: str = "",
-) -> str:
-    """Primitive 7: ArchivalQuote — torn newspaper clipping with live #D4A23C ochre highlighter sweep."""
-    return f"""
-    <section class="vox-scene vox-archival-quote" id="{html.escape(scene_id)}">
-      <div class="aq-clipping">
-        <div class="tape-strip" style="left:480px;top:-16px;transform:rotate(2deg);"></div>
-        <div class="aq-kicker">ARCHIVAL CLIPPING</div>
-        <div class="aq-quote-wrap">
-          <div class="aq-highlight"></div>
-          <blockquote class="aq-quote">&ldquo;{html.escape(quote_text)}&rdquo;</blockquote>
+    html_out = f"""
+    <div class="scene-stage" id="{sid}-stage" style="display:flex;align-items:center;justify-content:center;">
+      <div class="sr-card" id="{sid}-card">
+        <div class="boil-matte"><div class="sr-matte-bg" style="background-image:url('{matte_rel}');"></div></div>
+        <div class="sr-inner">
+          <div class="sr-value">{html.escape(sc.stat_value or sc.title or '01')}</div>
+          <div class="sr-label">{html.escape(sc.subtitle or sc.narration_excerpt)}</div>
+          {f'<div class="sr-bars">{bar_rows}</div>' if bar_rows else ''}
         </div>
-        {f'<div class="aq-attr">&mdash; {html.escape(attribution)}</div>' if attribution else ''}
+        {_render_pushpin_html(pin_rel, 460, -24)}
       </div>
-    </section>
+    </div>
     """
+    return html_out, {"template": "stat_reveal", "sid": sid, "triggers": []}
 
 
-def _build_hero_video_insert_html(
-    scene_id: str,
-    video_rel: str,
-    caption_label: str = "",
-) -> str:
-    """Primitive 8: HeroVideoInsert — full-bleed Veo clip framed with subtle paper grain overlay."""
-    return f"""
-    <section class="vox-scene vox-hero-video" id="{html.escape(scene_id)}">
-      <video class="hv-video" src="{html.escape(video_rel)}" muted playsinline preload="auto"></video>
-      {f'<div class="hv-plate">{html.escape(caption_label)}</div>' if caption_label else ''}
-    </section>
+def _render_archival_quote(sc: ChoreographyScene, sid: str, kit: dict[str, str]) -> tuple[str, dict[str, Any]]:
+    matte_rel = kit.get("matte_ochre_torn.png", "") or kit.get("matte_grid_torn.png", "")
+    pin_rel = kit.get("pushpin_red.png", "")
+    html_out = f"""
+    <div class="scene-stage" id="{sid}-stage" style="display:flex;align-items:center;justify-content:center;">
+      <div class="aq-clipping" id="{sid}-card">
+        <div class="boil-matte"><div class="sr-matte-bg" style="background-image:url('{matte_rel}');"></div></div>
+        <div class="sr-inner">
+          <div class="aq-kicker">ARCHIVAL CLIPPING</div>
+          <div class="aq-quote-wrap">
+            <div class="aq-highlight" id="{sid}-hi"></div>
+            <blockquote class="aq-quote">&ldquo;{html.escape(sc.title or sc.narration_excerpt)}&rdquo;</blockquote>
+          </div>
+          {f'<div class="aq-attr">&mdash; {html.escape(sc.subtitle)}</div>' if sc.subtitle else ''}
+        </div>
+        {_render_pushpin_html(pin_rel, 480, -24)}
+      </div>
+    </div>
     """
+    return html_out, {"template": "archival_quote", "sid": sid, "triggers": []}
 
 
-def _shared_extra_primitives_css() -> str:
+def _render_hero_video(
+    sc: ChoreographyScene,
+    sid: str,
+    pdir: Path,
+    kit: dict[str, str],
+    staged_assets_dir: Path,
+) -> tuple[str, dict[str, Any]]:
+    v_name = Path(sc.video_asset or "hero_01.mp4").name
+    v_src = pdir / "05_visuals" / "hero" / v_name
+    if not v_src.exists():
+        v_src = pdir / "05_visuals" / (sc.video_asset or "hero/hero_01.mp4")
+    v_rel = _stage_asset(v_src, staged_assets_dir / "video" / v_src.name)
+    matte_rel = kit.get("matte_grid_torn.png", "")
+    video_tag = f'<video class="hv-video" src="{html.escape(v_rel)}" muted playsinline preload="auto"></video>' if v_rel else ""
+    plate = (
+        f'<div class="hv-plate" style="background-image:url(\'{matte_rel}\');">{html.escape(sc.title)}</div>'
+        if sc.title
+        else ""
+    )
+    html_out = f'<div class="scene-stage" id="{sid}-stage">{video_tag}{plate}</div>'
+    return html_out, {"template": "hero_video_insert", "sid": sid, "triggers": []}
+
+
+def _shared_css(kit: dict[str, str], cfg: VoxConfig) -> str:
+    grain_rel = kit.get("paper_grain.png", "")
+    grain_bg = (
+        f"background-image:url('{grain_rel}');background-size:460px 460px;opacity:0.12;"
+        if grain_rel
+        else "background-image:radial-gradient(rgba(32,24,16,0.22) 1px, transparent 1px);background-size:12px 12px;opacity:0.10;"
+    )
+    prop_h = int(1080 * (cfg.visuals.prop_viewport_height_pct / 100.0))
     return f"""
-    .vox-scene {{
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+    html, body {{
+      width: 1920px; height: 1080px; overflow: hidden;
+      background: {_PALETTE['parchment']}; color: {_PALETTE['ink']};
+      font-family: {_FONT_SERIF};
     }}
-    .sr-card, .aq-clipping {{
-      position: relative;
-      width: 1120px;
-      padding: 64px 72px;
-      background: linear-gradient(175deg, #FCF9F2 0%, #F1E6D2 100%);
-      border: 2px solid rgba(43,34,24,0.24);
-      box-shadow: 0 28px 60px rgba(32,24,16,0.30);
+    #root {{ position: relative; width: 1920px; height: 1080px; overflow: hidden; }}
+    .vox-scene-container {{ position: absolute; inset: 0; overflow: hidden; transform-origin: 960px 540px; }}
+    .world-bg-wrap {{ position: absolute; inset: 0; overflow: hidden; }}
+    .world-bg-tex {{ position: absolute; inset: 0; }}
+    .world-bg-vig {{ position: absolute; inset: 0; pointer-events: none; }}
+    .scene-stage {{ position: absolute; inset: 0; overflow: hidden; transform-origin: 960px 540px; }}
+    .boil-matte {{ position: relative; width: 100%; height: 100%; }}
+    .p-plane-plate > .boil-matte, .sr-card > .boil-matte, .aq-clipping > .boil-matte {{ position: absolute; inset: 0; z-index: 0; pointer-events: none; }}
+    .ed-grain-stepped {{ position: absolute; inset: -40px; {grain_bg} pointer-events: none; z-index: 900; }}
+
+    .pin-mount {{ position: absolute; width: 88px; height: 90px; pointer-events: none; z-index: 60; transform: rotate(22deg); transform-origin: 44px 72px; }}
+    .pin-contact-shadow {{ position: absolute; left: 32px; bottom: 8px; width: 28px; height: 12px; border-radius: 50%; background: radial-gradient(rgba(15,10,6,0.68) 0%, rgba(15,10,6,0) 72%); }}
+    .pin-clip {{ position: absolute; left: 18px; top: 0; width: 52px; height: 76px; overflow: hidden; }}
+    .pin-img {{ width: 52px; height: 150px; background-size: 100% auto; background-repeat: no-repeat; background-position: top center; filter: drop-shadow(3px 5px 6px rgba(15,10,6,0.45)); }}
+
+    .nb-pad-wrap {{ position: absolute; left: 615px; top: 82px; width: 690px; height: 916px; filter: drop-shadow(0 32px 54px rgba(15,10,6,0.52)); transform-origin: center center; }}
+    .nb-pad-img {{ width: 100%; height: 100%; object-fit: fill; display: block; }}
+    .nb-ink-header {{ position: absolute; left: 38px; right: 38px; top: 26px; display: flex; justify-content: space-between; align-items: center; font-family: {_FONT_MONO}; font-size: 17px; font-weight: 700; letter-spacing: 0.1em; color: {_PALETTE['sticker']}; }}
+    .nb-center-svg {{ position: absolute; left: 337px; top: 132px; width: 16px; height: 690px; overflow: visible; }}
+    .nb-stamp {{ position: absolute; top: 146px; padding: 6px 22px; border: 4px solid #221D18; font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 40px; letter-spacing: 0.04em; color: #221D18; }}
+    .nb-pros {{ left: 118px; }}
+    .nb-cons {{ right: 112px; border-color: {_PALETTE['terracotta']}; color: {_PALETTE['terracotta']}; }}
+    .nb-entry {{ position: absolute; font-family: {_FONT_SERIF}; font-style: italic; font-size: 27px; font-weight: 700; color: #1F1B17; }}
+    .nb-entry-con {{ color: #7C2F1E; }}
+    .nb-circle-svg {{ position: absolute; left: 62px; top: 230px; width: 566px; height: 276px; overflow: visible; }}
+    .nb-tape-top {{ position: absolute; left: 245px; top: -24px; width: 200px; height: 52px; background-size: contain; background-repeat: no-repeat; background-position: center; transform: rotate(-3deg); filter: drop-shadow(0 6px 10px rgba(15,10,6,0.35)); }}
+
+    .sv-cam {{ position: absolute; inset: 0; transform-origin: 960px 540px; }}
+    .sv-header {{ position: absolute; left: 500px; top: 68px; width: 920px; text-align: center; padding: 26px 40px; background-size: 100% 100%; background-repeat: no-repeat; filter: drop-shadow(0 18px 36px rgba(10,6,4,0.52)); font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 46px; letter-spacing: 0.02em; color: {_PALETTE['ink']}; }}
+    .sv-dossier {{ position: absolute; top: 248px; width: 740px; height: 520px; filter: drop-shadow(0 28px 50px rgba(10,6,4,0.58)); }}
+    .sv-left {{ left: 145px; }}
+    .sv-right {{ right: 145px; }}
+    .sv-folder-img {{ position: absolute; inset: 0; width: 100%; height: 100%; background-size: 100% 100%; background-repeat: no-repeat; }}
+    .sv-slip-img {{ position: absolute; left: 44px; top: 72px; width: 652px; height: 404px; background-size: 100% 100%; background-repeat: no-repeat; opacity: 0.94; transform: rotate(-1.2deg); }}
+    .sv-text-box {{ position: absolute; left: 82px; top: 120px; width: 576px; height: 290px; display: flex; flex-direction: column; justify-content: center; gap: 24px; }}
+    .sv-kicker {{ font-family: {_FONT_MONO}; font-size: 22px; font-weight: 700; letter-spacing: 0.12em; color: {_PALETTE['terracotta']}; }}
+    .sv-title {{ font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 54px; line-height: 1.06; color: {_PALETTE['ink']}; }}
+    .sv-dim-wash {{ position: absolute; inset: 22px 16px 14px 16px; background: rgba(18,16,14,0.62); pointer-events: none; }}
+    .sv-tape-x {{ position: absolute; inset: 0; pointer-events: none; }}
+    .sv-tape-strip {{ position: absolute; left: 70px; top: 184px; width: 600px; height: 152px; background-size: contain; background-repeat: no-repeat; background-position: center; filter: drop-shadow(0 10px 18px rgba(10,6,4,0.55)); }}
+    .sv-tx-1 {{ transform: rotate(24deg); }}
+    .sv-tx-2 {{ transform: rotate(-24deg); }}
+
+    .ev-desk-world {{ position: absolute; left: 0; top: 0; height: 1080px; }}
+    .ev-station {{ position: absolute; top: 0; width: 1920px; height: 1080px; }}
+    .ev-bg-type {{ position: absolute; left: 60px; right: 60px; top: 24px; z-index: 10; text-align: center; font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 168px; line-height: 0.92; letter-spacing: -0.02em; color: rgba(250,246,238,0.25); pointer-events: none; }}
+    .ev-string-svg {{ position: absolute; z-index: 15; overflow: visible; pointer-events: none; }}
+    .ev-matte-wrap {{ position: absolute; left: 480px; top: 195px; width: 960px; height: 560px; z-index: 20; filter: drop-shadow(0 24px 44px rgba(15,10,6,0.45)); }}
+    .ev-matte-img {{ width: 100%; height: 100%; background-size: contain; background-repeat: no-repeat; background-position: center; }}
+    .ev-prop-wrap {{ position: absolute; left: 560px; top: 185px; width: 800px; height: 540px; z-index: 30; display: flex; align-items: center; justify-content: center; filter: drop-shadow(0 30px 46px rgba(15,10,6,0.48)); }}
+    .ev-cutout {{ max-width: 100%; max-height: {prop_h}px; object-fit: contain; }}
+    .ev-fg-wrap {{ position: absolute; left: 460px; top: 165px; width: 1000px; height: 680px; z-index: 40; pointer-events: none; }}
+    .ev-tape {{ position: absolute; left: 400px; top: 16px; width: 200px; height: 52px; background-size: contain; background-repeat: no-repeat; background-position: center; transform: rotate(-4deg); filter: drop-shadow(0 6px 12px rgba(15,10,6,0.38)); }}
+    .ev-stamp-torn {{
+      position: absolute; left: 190px; bottom: 28px; width: 620px; text-align: center;
+      padding: 15px 30px; background: {_PALETTE['sticker']};
+      clip-path: polygon(1% 4%, 98% 0%, 100% 94%, 96% 100%, 2% 96%, 0% 12%);
+      filter: drop-shadow(0 16px 32px rgba(15,10,6,0.42));
+      font-family: {_FONT_MONO}; font-size: 33px; font-weight: 700; letter-spacing: 0.06em; color: {_PALETTE['ink']};
     }}
-    .sr-value {{
-      font-family: {_FONT_STACK};
-      font-size: 132px;
-      font-weight: 800;
-      color: {_PALETTE['terracotta']};
-      line-height: 1.0;
-      margin-bottom: 18px;
+    .ev-banner-torn {{
+      position: absolute; left: 260px; bottom: 52px; width: 1400px; z-index: 50;
+      padding: 18px 34px; background: {_PALETTE['sticker']};
+      clip-path: polygon(0.5% 6%, 99% 0%, 100% 92%, 98.5% 100%, 1% 96%, 0% 14%);
+      filter: drop-shadow(0 20px 42px rgba(15,10,6,0.45));
+      text-align: center; font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 44px; letter-spacing: 0.01em; color: {_PALETTE['ink']};
     }}
-    .sr-label {{
-      font-family: {_FONT_STACK};
-      font-size: 38px;
-      font-weight: 700;
-      color: {_PALETTE['charcoal']};
-      line-height: 1.3;
-    }}
-    .sr-bars {{ margin-top: 34px; display: flex; flex-direction: column; gap: 18px; }}
-    .sr-bar-lbl {{ font-family: {_MONO_STACK}; font-size: 20px; font-weight: 700; margin-bottom: 6px; }}
-    .sr-bar-track {{ height: 22px; background: rgba(43,34,24,0.12); }}
+    .ev-hi-wrap {{ position: relative; display: inline-block; padding: 0 10px; }}
+    .ev-hi-bar {{ position: absolute; inset: 2px 0; background: rgba(212,162,60,0.50); transform-origin: left center; z-index: 0; }}
+    .ev-hi-txt {{ position: relative; z-index: 1; }}
+
+    .portrait-stage {{ perspective: 1200px; }}
+    .portrait-world {{ position: absolute; inset: 0; transform-style: preserve-3d; }}
+    .p-plane-bg {{ position: absolute; left: -140px; top: -90px; width: 2200px; height: 1260px; transform: translateZ(-140px) scale(1.14); background-size: cover; background-position: center; filter: sepia(0.32) contrast(1.04); }}
+    /* Anchored ~35px lower so lower-left chair notch stays cleanly off-screen from 35.0s */
+    .p-plane-fg {{ position: absolute; left: 50%; bottom: -118px; width: 820px; height: 980px; margin-left: -410px; transform: translateZ(0px); display: flex; align-items: flex-end; justify-content: center; pointer-events: none; }}
+    .p-plane-fg img {{ height: 100%; width: auto; object-fit: contain; object-position: bottom center; filter: drop-shadow(0 28px 46px rgba(15,10,6,0.52)); }}
+    .p-plane-plate {{ position: absolute; left: 96px; bottom: 96px; width: 840px; height: 220px; transform: translateZ(90px); filter: drop-shadow(0 24px 44px rgba(15,10,6,0.48)); }}
+    .p-plate-matte {{ position: absolute; inset: 0; width: 100%; height: 100%; background-size: 100% 100%; background-repeat: no-repeat; }}
+    .p-plate-content {{ position: relative; padding: 42px 52px; z-index: 5; }}
+    .p-plate-kicker {{ font-family: {_FONT_MONO}; font-size: 20px; font-weight: 700; letter-spacing: 0.14em; color: {_PALETTE['terracotta_dark']}; margin-bottom: 6px; }}
+    .p-plate-name {{ font-family: {_FONT_SERIF}; font-size: 46px; font-weight: 700; color: {_PALETTE['ink']}; }}
+    .p-plate-rule {{ margin-top: 12px; height: 6px; width: 100%; background: {_PALETTE['terracotta']}; transform-origin: left center; }}
+    .p-plate-tape {{ position: absolute; right: 42px; top: -18px; width: 150px; height: 40px; background-size: contain; background-repeat: no-repeat; transform: rotate(6deg); }}
+
+    .sr-card, .aq-clipping {{ position: relative; width: 1040px; min-height: 520px; filter: drop-shadow(0 28px 54px rgba(15,10,6,0.48)); }}
+    .sr-matte-bg {{ position: absolute; inset: 0; width: 100%; height: 100%; background-size: 100% 100%; background-repeat: no-repeat; }}
+    .sr-inner {{ position: relative; padding: 72px 84px; z-index: 5; }}
+    .sr-value {{ font-family: {_FONT_DISPLAY}; font-weight: 900; font-size: 132px; color: {_PALETTE['terracotta']}; line-height: 1.0; margin-bottom: 14px; }}
+    .sr-label {{ font-family: {_FONT_SERIF}; font-size: 36px; font-weight: 700; color: {_PALETTE['ink']}; }}
+    .sr-bars {{ margin-top: 30px; display: flex; flex-direction: column; gap: 16px; }}
+    .sr-bar-lbl {{ font-family: {_FONT_MONO}; font-size: 20px; font-weight: 700; margin-bottom: 6px; }}
+    .sr-bar-track {{ height: 22px; background: rgba(34,29,24,0.14); }}
     .sr-bar-fill {{ height: 100%; transform-origin: left center; }}
-    .aq-kicker {{
-      font-family: {_MONO_STACK};
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      color: {_PALETTE['terracotta']};
-      margin-bottom: 18px;
-    }}
+    .aq-kicker {{ font-family: {_FONT_MONO}; font-size: 20px; font-weight: 700; letter-spacing: 0.14em; color: {_PALETTE['terracotta_dark']}; margin-bottom: 16px; }}
     .aq-quote-wrap {{ position: relative; padding: 12px 18px; overflow: hidden; }}
-    .aq-highlight {{
-      position: absolute;
-      inset: 0;
-      background: rgba(212, 162, 60, 0.34);
-      transform-origin: left center;
-    }}
-    .aq-quote {{
-      position: relative;
-      font-family: {_FONT_STACK};
-      font-size: 46px;
-      font-weight: 700;
-      line-height: 1.32;
-      color: {_PALETTE['charcoal']};
-    }}
-    .aq-attr {{
-      margin-top: 24px;
-      font-family: {_MONO_STACK};
-      font-size: 22px;
-      font-weight: 700;
-      color: rgba(43,34,24,0.78);
-    }}
-    .hv-video {{
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }}
-    .hv-plate {{
-      position: absolute;
-      left: 96px;
-      bottom: 84px;
-      padding: 18px 34px;
-      background: {_PALETTE['sticker']};
-      border: 2px solid rgba(43,34,24,0.22);
-      box-shadow: 0 18px 36px rgba(24,18,12,0.32);
-      font-family: {_FONT_STACK};
-      font-size: 36px;
-      font-weight: 800;
-      color: {_PALETTE['charcoal']};
-    }}
+    .aq-highlight {{ position: absolute; inset: 0; background: rgba(212,162,60,0.42); transform-origin: left center; }}
+    .aq-quote {{ position: relative; font-family: {_FONT_SERIF}; font-size: 42px; font-weight: 700; line-height: 1.32; color: {_PALETTE['ink']}; }}
+    .aq-attr {{ margin-top: 22px; font-family: {_FONT_MONO}; font-size: 22px; font-weight: 700; color: #4A3E34; }}
+    .hv-video {{ width: 100%; height: 100%; object-fit: cover; }}
+    .hv-plate {{ position: absolute; left: 96px; bottom: 84px; padding: 26px 46px; background-size: 100% 100%; background-repeat: no-repeat; filter: drop-shadow(0 18px 36px rgba(10,6,4,0.45)); font-family: {_FONT_SERIF}; font-size: 36px; font-weight: 700; color: {_PALETTE['ink']}; }}
     """
 
 
 def _synthesize_fallback_sfx(sfx_type: str, out_path: Path) -> Path:
-    """Synthesize a clean subtle procedural foley WAV if brand/sfx/<type>.wav is missing."""
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    sr = 44100
+    sr = 48000
     dur = 0.22
     n_samples = int(sr * dur)
     frames = bytearray()
@@ -872,94 +650,148 @@ def _synthesize_fallback_sfx(sfx_type: str, out_path: Path) -> Path:
     return out_path
 
 
+def _load_sfx_stereo_48k(wav_path: Path, cache_dir: Path) -> np.ndarray:
+    """Decode any SFX WAV once to 48 kHz stereo float32 numpy array."""
+    norm_wav = cache_dir / f"_48k_{wav_path.stem}.wav"
+    if not norm_wav.exists() or norm_wav.stat().st_mtime < wav_path.stat().st_mtime:
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", str(wav_path), "-ar", "48000", "-ac", "2", "-f", "wav", str(norm_wav)],
+            check=True,
+            capture_output=True,
+        )
+    with wave.open(str(norm_wav), "rb") as wf:
+        raw = wf.readframes(wf.getnframes())
+    arr = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768.0
+    return arr.reshape(-1, 2)
+
+
+def _resolve_brand_bgm(bgm_path: Path | None = None) -> Path | None:
+    if bgm_path is not None and bgm_path.exists():
+        return bgm_path
+    audio_dir = BRAND_DIR / "audio"
+    if audio_dir.exists():
+        for ext in ("*.mp3", "*.wav"):
+            found = sorted(audio_dir.glob(ext))
+            if found:
+                return found[0]
+    return None
+
+
 def mix_audio_with_sfx(
     narration_wav: Path,
     sfx_events: list[dict[str, Any]],
     output_wav: Path,
     duration_sec: float,
     brand_sfx_dir: Path | None = None,
-    sfx_boost: float = 1.75,
+    sfx_boost: float | None = None,
     bgm_path: Path | None = None,
-    bgm_volume: float = 0.08,
+    config: VoxConfig | None = None,
 ) -> dict[str, Any]:
-    """Mix trimmed narration.wav with boosted (+4..6 dB) foley SFX and optional ducked BGM."""
+    """10-min safe mixer: Python numpy foley_track.wav + 3-input FFmpeg sidechaincompress + alimiter."""
+    cfg = config or load_vox_config()
+    a_cfg = cfg.audio
+    boost = float(sfx_boost if sfx_boost is not None else a_cfg.sfx_boost)
+
     sfx_dir = brand_sfx_dir or (BRAND_DIR / "sfx")
-    fallback_dir = default_hyperframes_tmp_dir() / "sfx_fallback"
+    tmp_dir = default_hyperframes_tmp_dir()
+    fallback_dir = tmp_dir / "sfx_fallback"
+    sfx_cache_dir = tmp_dir / "sfx_48k_cache"
+    sfx_cache_dir.mkdir(parents=True, exist_ok=True)
     output_wav.parent.mkdir(parents=True, exist_ok=True)
 
-    resolved_events: list[tuple[float, Path, float]] = []
+    sr = 48000
+    total_frames = max(1, int(round(duration_sec * sr)))
+    foley_buf = np.zeros((total_frames, 2), dtype=np.float32)
+    loaded_sfx: dict[str, np.ndarray] = {}
     synthesized: list[str] = []
+    sfx_count = 0
+
     for ev in sfx_events:
         t_sec = float(ev["time_sec"])
         if t_sec < 0 or t_sec >= duration_sec:
             continue
         stype = str(ev["sfx_type"])
-        raw_gain = float(ev.get("gain", 0.35))
-        gain = min(0.92, raw_gain * sfx_boost)
-        wav_path = sfx_dir / f"{stype}.wav"
-        if not wav_path.exists():
-            wav_path = _synthesize_fallback_sfx(stype, fallback_dir / f"{stype}.wav")
-            if stype not in synthesized:
+        gain = min(0.92, float(ev.get("gain", 0.38)) * boost)
+        if stype not in loaded_sfx:
+            wav_path = sfx_dir / f"{stype}.wav"
+            if not wav_path.exists():
+                wav_path = _synthesize_fallback_sfx(stype, fallback_dir / f"{stype}.wav")
                 synthesized.append(stype)
-        resolved_events.append((t_sec, wav_path, gain))
+            loaded_sfx[stype] = _load_sfx_stereo_48k(wav_path, sfx_cache_dir)
 
-    if not resolved_events and (bgm_path is None or not bgm_path.exists()):
-        subprocess.run(
-            [
-                "ffmpeg", "-y", "-i", str(narration_wav),
-                "-t", f"{duration_sec:.3f}",
-                "-af", f"afade=t=out:st={max(0.0, duration_sec - 0.04):.3f}:d=0.04",
-                "-ar", "48000", "-ac", "2", str(output_wav),
-            ],
-            check=True,
-            capture_output=True,
-        )
-        return {"synthesized": synthesized, "sfx_count": 0, "has_bgm": False}
+        clip = loaded_sfx[stype]
+        start_idx = int(round(t_sec * sr))
+        end_idx = min(total_frames, start_idx + clip.shape[0])
+        if end_idx > start_idx:
+            foley_buf[start_idx:end_idx] += clip[: end_idx - start_idx] * gain
+            sfx_count += 1
 
-    cmd = ["ffmpeg", "-y", "-i", str(narration_wav)]
-    has_bgm = bgm_path is not None and bgm_path.exists()
+    np.clip(foley_buf, -0.98, 0.98, out=foley_buf)
+    foley_wav = output_wav.parent / "foley_track.wav"
+    with wave.open(str(foley_wav), "wb") as wf:
+        wf.setnchannels(2)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes((foley_buf * 32767.0).astype(np.int16).tobytes())
+
+    resolved_bgm = _resolve_brand_bgm(bgm_path)
+    has_bgm = resolved_bgm is not None
+    bgm_vol = 10.0 ** (float(a_cfg.bgm_base_db) / 20.0)
+    fade_out_st = max(0.0, duration_sec - 0.60)
+
     if has_bgm:
-        cmd.extend(["-stream_loop", "-1", "-i", str(bgm_path)])
-    for _, wav_path, _ in resolved_events:
-        cmd.extend(["-i", str(wav_path)])
+        cmd = [
+            "ffmpeg", "-y",
+            "-i", str(narration_wav),
+            "-i", str(foley_wav),
+            "-stream_loop", "-1", "-i", str(resolved_bgm),
+            "-filter_complex",
+            (
+                f"[0:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
+                f"aformat=sample_rates=48000:channel_layouts=stereo,"
+                f"afade=t=out:st={max(0.0, duration_sec - 0.04):.3f}:d=0.04,asplit=2[narr][narr_sc];"
+                f"[1:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
+                f"aformat=sample_rates=48000:channel_layouts=stereo[foley];"
+                f"[2:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
+                f"aformat=sample_rates=48000:channel_layouts=stereo,"
+                f"volume={bgm_vol:.4f},afade=t=in:st=0:d=0.50,afade=t=out:st={fade_out_st:.3f}:d=0.60[bgm_pre];"
+                f"[bgm_pre][narr_sc]sidechaincompress=threshold={a_cfg.sidechain_threshold}:"
+                f"ratio={a_cfg.sidechain_ratio}:attack={a_cfg.sidechain_attack_ms}:"
+                f"release={a_cfg.sidechain_release_ms}[bgm_ducked];"
+                f"[narr][foley][bgm_ducked]amix=inputs=3:duration=first:normalize=0,"
+                f"alimiter=limit={a_cfg.limiter_limit}[outa]"
+            ),
+            "-map", "[outa]", "-ar", "48000", "-ac", "2", str(output_wav),
+        ]
+    else:
+        cmd = [
+            "ffmpeg", "-y",
+            "-i", str(narration_wav),
+            "-i", str(foley_wav),
+            "-filter_complex",
+            (
+                f"[0:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
+                f"aformat=sample_rates=48000:channel_layouts=stereo,"
+                f"afade=t=out:st={max(0.0, duration_sec - 0.04):.3f}:d=0.04[narr];"
+                f"[1:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
+                f"aformat=sample_rates=48000:channel_layouts=stereo[foley];"
+                f"[narr][foley]amix=inputs=2:duration=first:normalize=0,"
+                f"alimiter=limit={a_cfg.limiter_limit}[outa]"
+            ),
+            "-map", "[outa]", "-ar", "48000", "-ac", "2", str(output_wav),
+        ]
 
-    filter_parts = [
-        f"[0:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
-        f"aformat=sample_rates=48000:channel_layouts=stereo,"
-        f"afade=t=out:st={max(0.0, duration_sec - 0.04):.3f}:d=0.04[narr]"
-    ]
-    mix_labels = ["[narr]"]
-    next_idx = 1
-    if has_bgm:
-        filter_parts.append(
-            f"[1:a]atrim=0:{duration_sec:.3f},asetpts=PTS-STARTPTS,"
-            f"aformat=sample_rates=48000:channel_layouts=stereo,"
-            f"volume={bgm_volume:.3f},afade=t=out:st={max(0.0, duration_sec - 0.25):.3f}:d=0.25[bgm]"
-        )
-        mix_labels.append("[bgm]")
-        next_idx = 2
-
-    for idx, (t_sec, _, gain) in enumerate(resolved_events, start=next_idx):
-        delay_ms = max(0, int(round(t_sec * 1000)))
-        lbl = f"[s{idx}]"
-        filter_parts.append(
-            f"[{idx}:a]aformat=sample_rates=48000:channel_layouts=stereo,"
-            f"volume={gain:.3f},adelay={delay_ms}|{delay_ms}[s{idx}]"
-        )
-        mix_labels.append(lbl)
-
-    n_inputs = len(mix_labels)
-    filter_parts.append(
-        f"{''.join(mix_labels)}amix=inputs={n_inputs}:duration=first:normalize=0,"
-        f"alimiter=limit=0.95[outa]"
-    )
-    cmd.extend(["-filter_complex", ";".join(filter_parts), "-map", "[outa]", "-ar", "48000", "-ac", "2", str(output_wav)])
     subprocess.run(cmd, check=True, capture_output=True)
-    return {"synthesized": synthesized, "sfx_count": len(resolved_events), "has_bgm": has_bgm}
+    return {
+        "synthesized": synthesized,
+        "sfx_count": sfx_count,
+        "has_bgm": has_bgm,
+        "bgm_file": resolved_bgm.name if resolved_bgm else "",
+        "foley_track": str(foley_wav),
+    }
 
 
 def _find_word_time(words: list[dict[str, Any]], needle: str, min_start: float = 0.0) -> float:
-    """Find the first word matching needle (case-insensitive substring) at or after min_start."""
     low = needle.lower()
     for w in words:
         if float(w["start"]) < min_start:
@@ -970,294 +802,18 @@ def _find_word_time(words: list[dict[str, Any]], needle: str, min_start: float =
     raise ValueError(f"Could not find word '{needle}' >= {min_start}s in word_timestamps.json")
 
 
-def build_episode2_opening_prototype(
-    out_dir: Path,
-    slug: str = "if-you-get-married-you-will-regret-it-if-you-do-no",
-) -> dict[str, Any]:
-    """Build Episode 2's upgraded 42.9s Vox + Tactile Evidence Desk v2 prototype."""
-    pdir = project_dir(slug)
-    ts_data = json.loads((pdir / "word_timestamps.json").read_text(encoding="utf-8"))
-    words: list[dict[str, Any]] = ts_data["words"]
-
-    t_black_line = _find_word_time(words, "black", 0.0)          # 0.92
-    t_yellow_pad = _find_word_time(words, "yellow", 1.5)         # 2.38
-    t_right_life = _find_word_time(words, "right", 3.5)          # 4.60
-    t_both_cols = _find_word_time(words, "both", 6.0)            # 7.20
-    t_hardest = _find_word_time(words, "hardest", 9.5)           # 10.78
-    t_kills = _find_word_time(words, "kills", 14.0)              # 16.50
-    t_warning = _find_word_time(words, "warning", 19.5)          # 21.32
-    t_dashboard = _find_word_time(words, "dashboard", 20.0)      # 22.34
-    t_take_job = _find_word_time(words, "take", 24.5)            # 25.50
-    t_get_married = _find_word_time(words, "married", 26.5)      # 27.80
-    t_clean_route = _find_word_time(words, "clean", 29.5)        # 31.44
-    t_danish = _find_word_time(words, "danish", 34.0)            # 36.00
-
-    t_works_end = 42.42
-    for w in words:
-        if float(w["start"]) >= 40.0 and "works" in str(w["word"]).lower():
-            t_works_end = float(w["end"])
-            break
-    duration_sec = round(t_works_end + 0.48, 2)  # 42.90s
-    t_pan_portrait = round(t_danish - 0.96, 2)   # 35.04s
-
-    out_dir.mkdir(parents=True, exist_ok=True)
-    staged_assets_dir = out_dir / "assets"
-    props_cut_dir = pdir / "05_visuals" / "props_cut"
-    bg_copenhagen = pdir / "05_visuals" / "scenes" / "bg_copenhagen.jpg"
-    kierkegaard_cut = props_cut_dir / "prop_kierkegaard.png"
-
-    css_bg, html_bg = _build_editorial_backdrop_html(BRAND_DIR / "assets" / "textures", staged_assets_dir)
-    css_pad, html_pad = _build_notebook_cluster_html()
-    css_verdict, html_verdict = _build_split_verdict_html()
-    css_ev, html_ev = _build_evidence_stack_html(props_cut_dir, staged_assets_dir)
-    css_port, html_port = _build_parallax_portrait_html(bg_copenhagen, kierkegaard_cut, staged_assets_dir)
-
-    cues = {
-        "duration": duration_sec,
-        "t_black_line": t_black_line,
-        "t_yellow_pad": t_yellow_pad,
-        "t_right_life": t_right_life,
-        "t_both_cols": t_both_cols,
-        "t_hardest": t_hardest,
-        "t_kills": t_kills,
-        "t_warning": t_warning,
-        "t_dashboard": t_dashboard,
-        "t_take_job": t_take_job,
-        "t_get_married": t_get_married,
-        "t_clean_route": t_clean_route,
-        "t_pan_portrait": t_pan_portrait,
-        "t_danish": t_danish,
-    }
-    cues_json = json.dumps(cues)
-
-    sfx_events = [
-        SfxEvent(0.05, "card_slap", 0.38),
-        SfxEvent(t_black_line, "marker_swoosh", 0.34),
-        SfxEvent(t_yellow_pad, "stamp_thud", 0.36),
-        SfxEvent(t_right_life, "marker_swoosh", 0.32),
-        SfxEvent(t_both_cols, "paper_slide", 0.32),
-        SfxEvent(t_hardest - 0.15, "camera_whoosh_soft", 0.30),
-        SfxEvent(t_kills, "stamp_thud", 0.44),
-        SfxEvent(t_warning - 0.25, "camera_whoosh_soft", 0.30),
-        SfxEvent(t_warning, "card_slap", 0.38),
-        SfxEvent(t_dashboard, "paper_tear", 0.34),
-        SfxEvent(t_take_job, "card_slap", 0.38),
-        SfxEvent(t_get_married, "card_slap", 0.38),
-        SfxEvent(t_clean_route, "marker_swoosh", 0.34),
-        SfxEvent(t_pan_portrait, "camera_whoosh_soft", 0.34),
-        SfxEvent(t_danish + 0.5, "paper_tear", 0.32),
-    ]
-
-    index_html = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <title>Episode 2 — Vox Prototype v2</title>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-  <style>
-    * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-    html, body {{
-      width: 1920px;
-      height: 1080px;
-      overflow: hidden;
-      background: {_PALETTE['parchment']};
-      color: {_PALETTE['charcoal']};
-      font-family: {_FONT_STACK};
-    }}
-    #root {{
-      position: relative;
-      width: 1920px;
-      height: 1080px;
-      overflow: hidden;
-      background: {_PALETTE['parchment']};
-    }}
-    .desk-world {{
-      position: absolute;
-      left: 0;
-      top: 0;
-      width: 6480px;
-      height: 1080px;
-      will-change: transform;
-      transform-origin: 960px 540px;
-    }}
-    {css_bg}
-    {css_pad}
-    {css_verdict}
-    {css_ev}
-    {css_port}
-  </style>
-</head>
-<body>
-  <div id="root" class="composition" data-composition-id="root" data-start="0" data-duration="{duration_sec:.3f}" data-width="1920" data-height="1080" data-fps="24">
-    <audio id="vox-audio" src="mixed_audio.wav" data-start="0" data-duration="{duration_sec:.3f}" data-track-index="0" data-volume="1"></audio>
-    <div id="desk-layer" style="position:absolute;inset:0;overflow:hidden;">
-      {html_bg}
-      <div class="desk-world" id="desk-world">
-        {html_pad}
-        {html_verdict}
-        {html_ev}
-      </div>
-      {html_port}
-      <div class="ed-grain-stepped" id="ed-grain-stepped"></div>
-      <div class="ed-vignette"></div>
-    </div>
-  </div>
-  <script>
-    (function() {{
-      const C = {cues_json};
-      const tl = gsap.timeline({{ paused: true }});
-
-      gsap.set("#ed-underlay", {{ x: 0, y: 0, scale: 1.04 }});
-      gsap.set("#ed-halftone", {{ x: 0, y: 0 }});
-      gsap.set("#ed-grain-stepped", {{ x: 0, y: 0 }});
-      gsap.set("#desk-world", {{ x: 0, y: 0, scale: 1.0 }});
-
-      // Cluster 1: EditorialNotebook
-      gsap.set("#legal-pad", {{ y: 90, rotation: -3.5, scale: 0.92, autoAlpha: 0 }});
-      gsap.set(["#stamp-pros", "#stamp-cons"], {{ scale: 1.5, rotation: -6, autoAlpha: 0 }});
-      gsap.set(["#strip-pro-1", "#strip-pro-2", "#strip-con-1", "#strip-con-2"], {{ x: -20, autoAlpha: 0 }});
-      gsap.set("#pad-q-mark", {{ scale: 0.5, autoAlpha: 0 }});
-
-      // Cluster 2: SplitVerdict
-      gsap.set("#verdict-header", {{ y: -26, autoAlpha: 0 }});
-      gsap.set("#verdict-card-a", {{ y: 60, rotation: -1.8, autoAlpha: 0 }});
-      gsap.set("#verdict-card-b", {{ y: 60, rotation: 2.1, autoAlpha: 0 }});
-      gsap.set("#verdict-b-dim", {{ autoAlpha: 0 }});
-      gsap.set("#verdict-b-x", {{ scale: 1.45, rotation: -4, autoAlpha: 0 }});
-
-      // Cluster 3: RapidEvidenceStack (arrows hidden until target prop enters)
-      gsap.set("#ev-dash", {{ y: -70, rotation: -4, scale: 0.86, autoAlpha: 0 }});
-      gsap.set("#ev-brief", {{ y: -70, rotation: 2.5, scale: 0.86, autoAlpha: 0 }});
-      gsap.set("#ev-ring", {{ y: -70, rotation: -2.5, scale: 0.86, autoAlpha: 0 }});
-      gsap.set("#ev-banner", {{ y: 40, autoAlpha: 0 }});
-      gsap.set("#ev-highlight", {{ scaleX: 0 }});
-
-      // Scene 4: ParallaxPortrait
-      gsap.set("#portrait-stage", {{ autoAlpha: 0 }});
-      gsap.set("#portrait-world", {{ scale: 1.04, rotationY: -3, x: 24 }});
-      gsap.set("#p-plane-plate", {{ x: -48, autoAlpha: 0 }});
-      gsap.set("#p-plate-rule", {{ scaleX: 0 }});
-
-      // Continuous subtle backdrop drift + 10fps stepped paper grain
-      tl.to("#ed-underlay", {{ x: -36, y: -16, duration: C.t_pan_portrait, ease: "none" }}, 0);
-      tl.to("#ed-halftone", {{ x: 28, y: 18, duration: C.t_pan_portrait, ease: "none" }}, 0);
-      for (let g = 0; g < Math.floor(C.duration * 10); g++) {{
-        const gx = ((g * 17) % 24) - 12;
-        const gy = ((g * 13) % 24) - 12;
-        tl.set("#ed-grain-stepped", {{ x: gx, y: gy }}, g * 0.1);
-      }}
-
-      // Cluster 1: EditorialNotebook + continuous ambient push (1.00 -> 1.04)
-      tl.to("#legal-pad", {{ y: 0, rotation: -1.1, scale: 1.0, autoAlpha: 1, duration: 0.42, ease: "back.out(1.4)" }}, 0.05);
-      tl.to("#legal-pad", {{ scale: 1.04, rotation: -0.5, duration: C.t_hardest - 0.6, ease: "none" }}, 0.50);
-      tl.to("#pad-center-line", {{ strokeDashoffset: 0, duration: 0.72, ease: "power2.inOut" }}, C.t_black_line);
-      tl.to("#stamp-pros", {{ scale: 1, rotation: -2, autoAlpha: 1, duration: 0.28, ease: "back.out(2)" }}, C.t_yellow_pad);
-      tl.to("#stamp-cons", {{ scale: 1, rotation: 2, autoAlpha: 1, duration: 0.28, ease: "back.out(2)" }}, C.t_yellow_pad + 0.16);
-      tl.to("#strip-pro-1", {{ x: 0, autoAlpha: 1, duration: 0.30, ease: "power2.out" }}, C.t_yellow_pad + 0.35);
-      tl.to("#strip-con-1", {{ x: 0, autoAlpha: 1, duration: 0.30, ease: "power2.out" }}, C.t_yellow_pad + 0.55);
-      tl.to("#pad-circle", {{ strokeDashoffset: 0, duration: 0.65, ease: "power2.inOut" }}, C.t_right_life);
-      tl.to("#pad-q-mark", {{ scale: 1, autoAlpha: 1, duration: 0.30, ease: "back.out(1.8)" }}, C.t_right_life + 0.25);
-      tl.to("#strip-pro-2", {{ x: 0, autoAlpha: 1, duration: 0.30, ease: "power2.out" }}, C.t_both_cols);
-      tl.to("#strip-con-2", {{ x: 0, autoAlpha: 1, duration: 0.30, ease: "power2.out" }}, C.t_both_cols + 0.18);
-
-      // Cluster 2: SplitVerdict pan + continuous ambient drift
-      tl.to("#desk-world", {{ x: -1920, duration: 0.90, ease: "power3.inOut" }}, C.t_hardest - 0.15);
-      tl.to("#verdict-header", {{ y: 0, autoAlpha: 1, duration: 0.40, ease: "power2.out" }}, C.t_hardest + 0.25);
-      tl.to("#verdict-card-a", {{ y: 0, rotation: -1.4, autoAlpha: 1, duration: 0.45, ease: "back.out(1.3)" }}, C.t_hardest + 0.45);
-      tl.to("#verdict-card-b", {{ y: 0, rotation: 1.8, autoAlpha: 1, duration: 0.45, ease: "back.out(1.3)" }}, C.t_hardest + 0.65);
-      tl.to("#cluster-verdict", {{ scale: 1.035, duration: (C.t_warning - C.t_hardest) - 0.6, ease: "none" }}, C.t_hardest + 0.50);
-      tl.to("#verdict-b-dim", {{ autoAlpha: 1, duration: 0.32, ease: "power2.out" }}, C.t_kills);
-      tl.to("#verdict-b-x", {{ scale: 1, rotation: 0, autoAlpha: 1, duration: 0.28, ease: "back.out(2.2)" }}, C.t_kills);
-
-      // Cluster 3: RapidEvidenceStack — tight pan from prop to prop (50%+ viewport height)
-      tl.to("#desk-world", {{ x: -3460, duration: 0.85, ease: "power3.inOut" }}, C.t_warning - 0.25);
-      tl.to("#ev-dash", {{ y: 0, rotation: -2.2, scale: 1, autoAlpha: 1, duration: 0.38, ease: "back.out(1.5)" }}, C.t_warning + 0.10);
-
-      // Glide to Briefcase right as "Take the job" hits + draw arrow-1 into it
-      tl.to("#desk-world", {{ x: -4180, duration: 0.75, ease: "power2.inOut" }}, C.t_take_job - 0.20);
-      tl.to("#ev-arrow-1", {{ strokeDashoffset: 0, duration: 0.36, ease: "power2.out" }}, C.t_take_job - 0.05);
-      tl.to("#ev-brief", {{ y: 0, rotation: 1.5, scale: 1, autoAlpha: 1, duration: 0.36, ease: "back.out(1.6)" }}, C.t_take_job);
-
-      // Glide to Ring right as "get married" hits + draw arrow-2 into it
-      tl.to("#desk-world", {{ x: -4720, duration: 0.75, ease: "power2.inOut" }}, C.t_get_married - 0.20);
-      tl.to("#ev-arrow-2", {{ strokeDashoffset: 0, duration: 0.36, ease: "power2.out" }}, C.t_get_married - 0.05);
-      tl.to("#ev-ring", {{ y: 0, rotation: -1.8, scale: 1, autoAlpha: 1, duration: 0.36, ease: "back.out(1.6)" }}, C.t_get_married);
-
-      // Pull slightly back to reveal banner + ochre highlighter sweep on "one clean route"
-      tl.to("#desk-world", {{ x: -4560, duration: 0.80, ease: "power2.out" }}, C.t_clean_route - 0.40);
-      tl.to("#ev-banner", {{ y: 0, autoAlpha: 1, duration: 0.35, ease: "power2.out" }}, C.t_clean_route - 0.30);
-      tl.to("#ev-highlight", {{ scaleX: 1, duration: 0.70, ease: "power2.inOut" }}, C.t_clean_route);
-
-      // Scene 4: 3D ParallaxPortrait ("Yet, a sharp Danish philosopher...")
-      tl.to("#portrait-stage", {{ autoAlpha: 1, duration: 0.65, ease: "power2.inOut" }}, C.t_pan_portrait);
-      tl.to("#portrait-world", {{
-        scale: 1.0,
-        rotationY: 2.2,
-        x: -18,
-        duration: C.duration - C.t_pan_portrait,
-        ease: "sine.inOut"
-      }}, C.t_pan_portrait);
-      tl.to("#p-plane-plate", {{ x: 0, autoAlpha: 1, duration: 0.55, ease: "power3.out" }}, C.t_danish + 0.45);
-      tl.to("#p-plate-rule", {{ scaleX: 1, duration: 0.50, ease: "power2.out" }}, C.t_danish + 0.75);
-
-      window.__timelines = window.__timelines || {{}};
-      window.__timelines["root"] = tl;
-    }})();
-  </script>
-</body>
-</html>
-"""
-
-    (out_dir / "index.html").write_text(index_html, encoding="utf-8")
-    (out_dir / "hyperframes.json").write_text(
-        json.dumps(
-            {
-                "entry": "index.html",
-                "width": 1920,
-                "height": 1080,
-                "fps": 24,
-                "duration": duration_sec,
-            },
-            indent=2,
-        ),
-        encoding="utf-8",
-    )
-    (out_dir / "sfx_events.json").write_text(
-        json.dumps([e.to_dict() for e in sfx_events], indent=2),
-        encoding="utf-8",
-    )
-
-    mixed_wav = out_dir / "mixed_audio.wav"
-    mix_info = mix_audio_with_sfx(
-        narration_wav=pdir / "04_audio" / "narration.wav",
-        sfx_events=[e.to_dict() for e in sfx_events],
-        output_wav=mixed_wav,
-        duration_sec=duration_sec,
-    )
-    return {
-        "out_dir": str(out_dir),
-        "duration_sec": duration_sec,
-        "cues": cues,
-        "sfx_events": [e.to_dict() for e in sfx_events],
-        "mixed_audio": str(mixed_wav),
-        "mix_info": mix_info,
-    }
-
-
 def compile_choreography_to_hyperframes(
     slug: str,
     out_dir: Path | None = None,
     choreography_path: Path | None = None,
 ) -> dict[str, Any]:
-    """Compile any valid choreography.json + 05_visuals/ into a HyperFrames composition + mixed audio."""
+    """Unified compiler: ChoreographyPlan + VoxConfig + Tactile Kit -> HyperFrames + audio mix."""
     pdir = project_dir(slug)
+    cfg = load_vox_config(slug)
     c_path = choreography_path or (pdir / "05_visuals" / "choreography.json")
     if not c_path.exists():
         raise FileNotFoundError(f"Missing choreography.json at {c_path}")
-    choreo = json.loads(c_path.read_text(encoding="utf-8"))
-    scenes: list[dict[str, Any]] = list(choreo.get("scenes") or [])
-    if not scenes:
-        raise ValueError("choreography.json contains no scenes")
+    plan = ChoreographyPlan.model_validate_json(c_path.read_text(encoding="utf-8"))
 
     hf_dir = out_dir or (pdir / "06_render" / "vox_hyperframes")
     hf_dir.mkdir(parents=True, exist_ok=True)
@@ -1265,138 +821,260 @@ def compile_choreography_to_hyperframes(
     props_cut_dir = pdir / "05_visuals" / "props_cut"
     scenes_dir = pdir / "05_visuals" / "scenes"
 
-    duration_sec = round(max(float(s.get("end_sec", 0.0)) for s in scenes), 3)
-    css_bg, html_bg = _build_editorial_backdrop_html(BRAND_DIR / "assets" / "textures", staged_assets_dir)
+    kit = _stage_kit_assets(staged_assets_dir)
+    duration_sec = round(max(float(s.end_sec) for s in plan.scenes), 3)
 
-    scene_blocks: list[str] = []
-    gsap_specs: list[dict[str, Any]] = []
+    scene_wrappers: list[str] = []
+    scene_specs: list[dict[str, Any]] = []
     sfx_events: list[dict[str, Any]] = []
 
-    for idx, sc in enumerate(scenes):
-        sid = f"vox-scene-{idx:02d}"
-        tmpl = str(sc.get("template") or "archival_quote")
-        t_start = float(sc.get("start_sec", 0.0))
-        t_end = float(sc.get("end_sec", t_start + 5.0))
-        title = str(sc.get("title") or "")
-        subtitle = str(sc.get("subtitle") or "")
-        props = list(sc.get("props") or [])
-        bg_asset = str(sc.get("background_asset") or "")
+    for idx, sc in enumerate(plan.scenes):
+        sid = f"vs{idx:02d}"
+        bg_rel = ""
+        if sc.background_asset:
+            bg_src = scenes_dir / sc.background_asset
+            if bg_src.exists():
+                bg_rel = _stage_asset(bg_src, staged_assets_dir / "scenes" / bg_src.name)
 
-        if tmpl == "editorial_notebook":
-            _, body = _build_notebook_cluster_html(
-                cluster_id=sid,
-                left_px=0,
-                title_right=title or "CASE NOTES",
-            )
-            scene_blocks.append(f'<div class="vox-scene" id="{sid}-wrap">{body}</div>')
-        elif tmpl == "split_verdict":
-            _, body = _build_split_verdict_html(
-                cluster_id=sid,
-                left_px=0,
-                header_text=title or "THE COST OF CHOOSING",
-                card_a_title=str(sc.get("card_a_title") or "Option A"),
-                card_b_title=str(sc.get("card_b_title") or "Option B"),
-            )
-            scene_blocks.append(f'<div class="vox-scene" id="{sid}-wrap">{body}</div>')
-        elif tmpl == "stat_reveal":
-            scene_blocks.append(
-                _build_stat_reveal_html(
-                    scene_id=f"{sid}-wrap",
-                    stat_value=str(sc.get("stat_value") or title or "01"),
-                    stat_label=subtitle or str(sc.get("narration_excerpt") or ""),
-                    bars=sc.get("bars"),
-                )
-            )
-        elif tmpl == "parallax_portrait":
-            bg_path = scenes_dir / bg_asset if bg_asset else next(scenes_dir.glob("*.*"), Path("missing"))
-            fg_name = props[0] if props else ""
-            fg_path = props_cut_dir / fg_name if fg_name else next(props_cut_dir.glob("*.png"), Path("missing"))
-            _, body = _build_parallax_portrait_html(
-                bg_scene_path=bg_path,
-                kierkegaard_cutout_path=fg_path,
-                staged_assets_dir=staged_assets_dir,
-                kicker=subtitle or "ARCHIVAL PORTRAIT",
-                nameplate=title or "KEY FIGURE",
-            )
-            scene_blocks.append(f'<div class="vox-scene" id="{sid}-wrap">{body}</div>')
-        elif tmpl == "hero_video_insert" and sc.get("video_asset"):
-            v_src = pdir / "05_visuals" / str(sc["video_asset"])
-            v_rel = _stage_asset(v_src, staged_assets_dir / "video" / v_src.name)
-            scene_blocks.append(_build_hero_video_insert_html(f"{sid}-wrap", v_rel, title))
+        backdrop_html = _backdrop_layer_html(sc.color_world, kit, cfg, bg_rel=bg_rel, scene_idx=idx)
+        if sc.template == "editorial_notebook":
+            stage_html, meta = _render_editorial_notebook(sc, sid, kit)
+        elif sc.template == "split_verdict":
+            stage_html, meta = _render_split_verdict(sc, sid, kit)
+        elif sc.template in ("rapid_evidence_stack", "desk_pan_board"):
+            stage_html, meta = _render_evidence_stack(sc, sid, kit, props_cut_dir, staged_assets_dir)
+        elif sc.template == "parallax_portrait":
+            stage_html, meta = _render_parallax_portrait(sc, sid, kit, props_cut_dir, scenes_dir, staged_assets_dir)
+        elif sc.template == "stat_reveal":
+            stage_html, meta = _render_stat_reveal(sc, sid, kit)
+        elif sc.template == "hero_video_insert":
+            stage_html, meta = _render_hero_video(sc, sid, pdir, kit, staged_assets_dir)
         else:
-            # archival_quote / rapid_evidence_stack / desk_pan_board fallback with optional prop
-            if props:
-                p_rel = _stage_asset(props_cut_dir / props[0], staged_assets_dir / "props" / props[0])
-                scene_blocks.append(
-                    f'<section class="vox-scene" id="{sid}-wrap">'
-                    f'<div class="ev-prop-wrap" style="position:relative;align-items:center;">'
-                    f'<img class="ev-cutout" src="{p_rel}" alt="" style="height:540px;object-fit:contain;" />'
-                    f'<div class="ev-label">{html.escape(title or subtitle)}</div>'
-                    f'</div></section>'
-                )
-            else:
-                scene_blocks.append(
-                    _build_archival_quote_html(
-                        scene_id=f"{sid}-wrap",
-                        quote_text=title or str(sc.get("narration_excerpt") or ""),
-                        attribution=subtitle,
-                    )
-                )
+            stage_html, meta = _render_archival_quote(sc, sid, kit)
 
-        gsap_specs.append({"id": f"{sid}-wrap", "start": t_start, "end": t_end})
-        for cue in sc.get("sfx_cues") or [{"time_sec": t_start + 0.05, "sfx_type": "card_slap", "gain": 0.36}]:
-            sfx_events.append(
-                SfxEvent(
-                    float(cue.get("time_sec", t_start)),
-                    str(cue.get("sfx_type", "card_slap")),
-                    float(cue.get("gain", 0.36)),
-                ).to_dict()
-            )
+        scene_wrappers.append(
+            f'<section class="vox-scene-container" id="{sid}-root" style="z-index:{10 + idx * 10};">'
+            f'{backdrop_html}{stage_html}'
+            f'</section>'
+        )
 
-    specs_json = json.dumps({"scenes": gsap_specs, "duration": duration_sec})
+        meta.update({
+            "idx": idx,
+            "start": float(sc.start_sec),
+            "end": float(sc.end_sec),
+            "transition_in": sc.transition_in,
+            "color_world": sc.color_world,
+        })
+        scene_specs.append(meta)
+
+        if idx > 0 and sc.transition_in == "torn_wipe":
+            sfx_events.append(SfxEvent(sc.start_sec, "paper_tear", 0.36).to_dict())
+        for cue in sc.sfx_cues:
+            sfx_events.append(SfxEvent(cue.time_sec, cue.sfx_type, cue.gain).to_dict())
+
+    specs_json = json.dumps({
+        "scenes": scene_specs,
+        "duration": duration_sec,
+        "motion": cfg.motion.model_dump(),
+    })
     index_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>{html.escape(str(choreo.get('working_title') or slug))}</title>
+  <title>{html.escape(plan.working_title or slug)}</title>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-  <style>
-    * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-    html, body {{ width: 1920px; height: 1080px; overflow: hidden; background: {_PALETTE['parchment']}; color: {_PALETTE['charcoal']}; font-family: {_FONT_STACK}; }}
-    #root {{ position: relative; width: 1920px; height: 1080px; overflow: hidden; background: {_PALETTE['parchment']}; }}
-    {css_bg}
-    {_shared_extra_primitives_css()}
-    .ev-prop-wrap {{ display: flex; flex-direction: column; align-items: center; }}
-    .ev-cutout {{ filter: drop-shadow(0 28px 42px rgba(28,20,14,0.38)); }}
-    .ev-label {{ margin-top: -12px; padding: 14px 32px; background: {_PALETTE['sticker']}; border: 2px solid rgba(43,34,24,0.22); box-shadow: 0 14px 28px rgba(32,24,16,0.24); font-family: {_FONT_STACK}; font-size: 36px; font-weight: 800; }}
-    .tape-strip {{ position: absolute; width: 124px; height: 32px; background: {_PALETTE['tape']}; border-left: 1px dashed rgba(43,43,43,0.18); border-right: 1px dashed rgba(43,43,43,0.18); box-shadow: 0 3px 8px rgba(32,24,16,0.16); }}
-  </style>
+  <style>{_shared_css(kit, cfg)}</style>
 </head>
 <body>
   <div id="root" class="composition" data-composition-id="root" data-start="0" data-duration="{duration_sec:.3f}" data-width="1920" data-height="1080" data-fps="24">
     <audio id="vox-audio" src="mixed_audio.wav" data-start="0" data-duration="{duration_sec:.3f}" data-track-index="0" data-volume="1"></audio>
     <div id="desk-layer" style="position:absolute;inset:0;overflow:hidden;">
-      {html_bg}
-      {''.join(scene_blocks)}
+      {''.join(scene_wrappers)}
       <div class="ed-grain-stepped" id="ed-grain-stepped"></div>
-      <div class="ed-vignette"></div>
     </div>
   </div>
   <script>
     (function() {{
       const SPEC = {specs_json};
+      const M = SPEC.motion;
       const tl = gsap.timeline({{ paused: true }});
-      gsap.set("#ed-underlay", {{ x: 0, y: 0, scale: 1.04 }});
-      tl.to("#ed-underlay", {{ x: -40, y: -18, duration: SPEC.duration, ease: "none" }}, 0);
-      for (const sc of SPEC.scenes) {{
-        const el = document.getElementById(sc.id);
-        if (!el) continue;
-        const dur = Math.max(0.5, sc.end - sc.start);
-        gsap.set(el, {{ autoAlpha: 0, scale: 0.98 }});
-        tl.to(el, {{ autoAlpha: 1, scale: 1.0, duration: 0.35, ease: "power2.out" }}, sc.start);
-        tl.to(el, {{ scale: 1.04, duration: dur, ease: "none" }}, sc.start);
-        tl.to(el, {{ autoAlpha: 0, duration: 0.30, ease: "power2.in" }}, Math.max(sc.start + 0.35, sc.end - 0.30));
+
+      const WIPE_STEPS = [
+        "polygon(0% 0%, 16% 0%, 10% 24%, 15% 48%, 6% 76%, 12% 100%, 0% 100%)",
+        "polygon(0% 0%, 44% 0%, 38% 26%, 46% 52%, 35% 78%, 40% 100%, 0% 100%)",
+        "polygon(0% 0%, 76% 0%, 70% 24%, 78% 50%, 66% 74%, 72% 100%, 0% 100%)",
+        "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)"
+      ];
+
+      function microShake(target, tHit) {{
+        const s = M.shake_px;
+        const step = M.shake_duration_sec / 4.0;
+        tl.to(target, {{ x: -s, y: s * 0.7, duration: step, ease: "none" }}, tHit);
+        tl.to(target, {{ x: s, y: -s * 0.7, duration: step, ease: "none" }}, tHit + step);
+        tl.to(target, {{ x: -s * 0.5, y: s * 0.5, duration: step, ease: "none" }}, tHit + step * 2);
+        tl.to(target, {{ x: 0, y: 0, duration: step, ease: "none" }}, tHit + step * 3);
       }}
+
+      // Stepped grain + matte boil (ONLY background grain and .boil-matte, never text)
+      const boilFps = Math.max(1, M.boil_fps);
+      const boilStep = 1.0 / boilFps;
+      gsap.set("#ed-grain-stepped", {{ x: 0, y: 0 }});
+      for (let g = 0; g < Math.floor(SPEC.duration * boilFps); g++) {{
+        tl.set("#ed-grain-stepped", {{ x: ((g * 17) % 24) - 12, y: ((g * 13) % 24) - 12 }}, g * boilStep);
+      }}
+      const boilNodes = document.querySelectorAll(".boil-matte");
+      if (boilNodes.length > 0) {{
+        for (let b = 0; b < Math.floor(SPEC.duration * boilFps); b++) {{
+          const bx = ((b % 3) - 1) * M.boil_px;
+          const by = (((b + 1) % 3) - 1) * M.boil_px;
+          const br = ((b % 2) === 0 ? M.boil_deg : -M.boil_deg);
+          tl.set(boilNodes, {{ x: bx, y: by, rotation: br }}, b * boilStep);
+        }}
+      }}
+
+      for (const sc of SPEC.scenes) {{
+        const rootEl = document.getElementById(sc.sid + "-root");
+        const stageEl = document.getElementById(sc.sid + "-stage");
+        const bgEl = document.getElementById("bg-world-" + String(sc.idx).padStart(2, "0"));
+        const dur = Math.max(0.5, sc.end - sc.start);
+
+        // 10-minute DOM culling: hide inactive scenes outside [start - 0.5s, end + 0.5s]
+        if (sc.idx === 0) {{
+          gsap.set(rootEl, {{ display: "block", autoAlpha: 1, clipPath: WIPE_STEPS[3] }});
+        }} else {{
+          gsap.set(rootEl, {{ display: "none", autoAlpha: 0, clipPath: WIPE_STEPS[0] }});
+          tl.set(rootEl, {{ display: "block" }}, Math.max(0, sc.start - 0.5));
+          if (sc.transition_in === "torn_wipe") {{
+            tl.set(rootEl, {{ autoAlpha: 1 }}, sc.start);
+            const wStep = M.wipe_duration_sec / 4.0;
+            WIPE_STEPS.forEach((poly, wi) => {{
+              tl.set(rootEl, {{ clipPath: poly }}, sc.start + wi * wStep);
+            }});
+          }} else {{
+            tl.to(rootEl, {{ autoAlpha: 1, duration: 0.35, ease: "power2.out" }}, sc.start);
+          }}
+        }}
+        if (sc.idx < SPEC.scenes.length - 1) {{
+          tl.set(rootEl, {{ display: "none" }}, Math.min(SPEC.duration, sc.end + 0.5));
+        }}
+
+        if (stageEl && sc.template !== "parallax_portrait") {{
+          gsap.set(stageEl, {{ scale: 1.0 }});
+          tl.to(stageEl, {{ scale: M.drift_scale_max, duration: dur, ease: "none" }}, sc.start);
+        }}
+        if (bgEl) {{
+          gsap.set(bgEl, {{ x: 0, y: 0 }});
+          tl.to(bgEl, {{ x: -18, y: -10, duration: dur, ease: "none" }}, sc.start);
+        }}
+
+        const trig = (action, fallback) => {{
+          const hit = (sc.triggers || []).find((t) => t.action === action);
+          return hit ? Number(hit.time_sec) : fallback;
+        }};
+
+        if (sc.template === "editorial_notebook") {{
+          const pad = document.getElementById(sc.sid + "-pad");
+          gsap.set(pad, {{ scale: 1.18, rotation: -3.0, autoAlpha: 0 }});
+          gsap.set(["#" + sc.sid + "-pros", "#" + sc.sid + "-cons"], {{ scale: 1.4, autoAlpha: 0 }});
+          gsap.set(["#" + sc.sid + "-p1", "#" + sc.sid + "-p2", "#" + sc.sid + "-c1", "#" + sc.sid + "-c2"], {{ autoAlpha: 0 }});
+
+          tl.to(pad, {{ scale: 1.0, rotation: -1.2, autoAlpha: 1, duration: 0.38, ease: "back.out(1.35)" }}, sc.start + 0.05);
+          tl.to("#" + sc.sid + "-line", {{ strokeDashoffset: 0, duration: 0.65, ease: "power2.inOut" }}, trig("draw_line", sc.start + 0.9));
+
+          const tCols = trig("stamp_columns", sc.start + 2.3);
+          tl.to("#" + sc.sid + "-pros", {{ scale: 1.0, rotation: -2, autoAlpha: 1, duration: 0.24, ease: "back.out(1.8)" }}, tCols);
+          tl.to("#" + sc.sid + "-cons", {{ scale: 1.0, rotation: 2, autoAlpha: 1, duration: 0.24, ease: "back.out(1.8)" }}, tCols + 0.14);
+          tl.to("#" + sc.sid + "-p1", {{ autoAlpha: 1, duration: 0.28 }}, tCols + 0.28);
+          tl.to("#" + sc.sid + "-c1", {{ autoAlpha: 1, duration: 0.28 }}, tCols + 0.44);
+
+          const tBoth = trig("fill_second_row", sc.start + 6.8);
+          tl.to("#" + sc.sid + "-p2", {{ autoAlpha: 1, duration: 0.28 }}, tBoth);
+          tl.to("#" + sc.sid + "-c2", {{ autoAlpha: 1, duration: 0.28 }}, tBoth + 0.14);
+          tl.to("#" + sc.sid + "-circle", {{ strokeDashoffset: 0, duration: 0.55, ease: "power2.inOut" }}, trig("circle_entry", tBoth + 0.35));
+        }} else if (sc.template === "split_verdict") {{
+          const hdr = document.getElementById(sc.sid + "-hdr");
+          const cardA = document.getElementById(sc.sid + "-card-a");
+          const cardB = document.getElementById(sc.sid + "-card-b");
+          const bDim = document.getElementById(sc.sid + "-b-dim");
+          const bX = document.getElementById(sc.sid + "-b-x");
+          const x1 = document.getElementById(sc.sid + "-x1");
+          const x2 = document.getElementById(sc.sid + "-x2");
+          const cam = document.getElementById(sc.sid + "-cam");
+
+          gsap.set(hdr, {{ y: -24, autoAlpha: 0 }});
+          gsap.set(cardA, {{ scale: 1.16, rotation: -4, autoAlpha: 0 }});
+          gsap.set(cardB, {{ scale: 1.16, rotation: 4, autoAlpha: 0 }});
+          gsap.set(bDim, {{ autoAlpha: 0 }});
+          gsap.set(bX, {{ autoAlpha: 1 }});
+          gsap.set([x1, x2], {{ scale: 1.28, autoAlpha: 0 }});
+
+          tl.to(hdr, {{ y: 0, autoAlpha: 1, duration: 0.35, ease: "power2.out" }}, sc.start + 0.18);
+          tl.to(cardA, {{ scale: 1.0, rotation: -2.2, autoAlpha: 1, duration: 0.38, ease: "back.out(1.35)" }}, sc.start + 0.32);
+          tl.to(cardB, {{ scale: 1.0, rotation: 2.4, autoAlpha: 1, duration: 0.38, ease: "back.out(1.35)" }}, sc.start + 0.48);
+
+          const tSlam = trig("slam_x", sc.start + dur * 0.55);
+          tl.to(bDim, {{ autoAlpha: 1, duration: 0.28, ease: "power2.out" }}, tSlam);
+          tl.to(x1, {{ scale: 1.0, autoAlpha: 1, duration: 0.20, ease: "back.out(1.6)" }}, tSlam);
+          tl.to(x2, {{ scale: 1.0, autoAlpha: 1, duration: 0.20, ease: "back.out(1.6)" }}, tSlam + 0.12);
+          tl.to(cam, {{ scale: 1.07, x: -55, y: 14, duration: 0.45, ease: "power2.out" }}, tSlam);
+          microShake(rootEl, tSlam);
+        }} else if (sc.template === "rapid_evidence_stack" || sc.template === "desk_pan_board") {{
+          const world = document.getElementById(sc.sid + "-world");
+          const count = Math.max(1, sc.prop_count || 1);
+          const stepDur = dur / count;
+          const banner = document.getElementById(sc.sid + "-banner");
+          const hibar = document.getElementById(sc.sid + "-hibar");
+
+          if (banner) gsap.set(banner, {{ y: 36, autoAlpha: 0 }});
+          if (hibar) gsap.set(hibar, {{ scaleX: 0 }});
+
+          for (let p = 0; p < count; p++) {{
+            const mat = document.getElementById(sc.sid + "-mat-" + p);
+            const prop = document.getElementById(sc.sid + "-prop-" + p);
+            const fg = document.getElementById(sc.sid + "-fg-" + p);
+            const str = document.getElementById(sc.sid + "-str-" + p);
+            const trigHit = (sc.triggers || []).filter((t) => t.action === "prop_slap")[p];
+            const tProp = trigHit ? Number(trigHit.time_sec) : (sc.start + p * stepDur + 0.15);
+
+            gsap.set([mat, prop, fg], {{ scale: 1.18, autoAlpha: 0 }});
+            if (p > 0) {{
+              tl.to(world, {{ x: -(p * 1920), duration: 0.65, ease: "power3.inOut" }}, Math.max(sc.start, tProp - 0.35));
+            }}
+            if (str) {{
+              tl.to(str, {{ strokeDashoffset: 0, duration: 0.55, ease: "power2.inOut" }}, Math.max(sc.start, tProp - 0.35));
+            }}
+            tl.to(mat, {{ scale: 1.0, autoAlpha: 1, duration: 0.30, ease: "back.out(1.3)" }}, tProp);
+            tl.to(prop, {{ scale: 1.0, autoAlpha: 1, duration: 0.34, ease: "back.out(1.35)" }}, tProp + 0.06);
+            tl.to(fg, {{ scale: 1.0, autoAlpha: 1, duration: 0.28, ease: "back.out(1.4)" }}, tProp + 0.12);
+            if (!M.shake_climax_only) microShake(rootEl, tProp + 0.08);
+          }}
+
+          if (banner) {{
+            const tBan = trig("highlight_phrase", sc.end - 2.6);
+            tl.to(banner, {{ y: 0, autoAlpha: 1, duration: 0.32, ease: "power2.out" }}, tBan - 0.25);
+            if (hibar) tl.to(hibar, {{ scaleX: 1, duration: 0.55, ease: "power2.inOut" }}, tBan);
+          }}
+        }} else if (sc.template === "parallax_portrait") {{
+          const pw = document.getElementById(sc.sid + "-pworld");
+          const plate = document.getElementById(sc.sid + "-plate");
+          const rule = document.getElementById(sc.sid + "-rule");
+          gsap.set(pw, {{ scale: 1.05, rotationY: -3.2, x: 26 }});
+          gsap.set(plate, {{ x: -48, autoAlpha: 0 }});
+          gsap.set(rule, {{ scaleX: 0 }});
+
+          tl.to(pw, {{ scale: 1.0, rotationY: 2.2, x: -20, duration: dur, ease: "sine.inOut" }}, sc.start);
+          const tPlate = trig("show_nameplate", sc.start + 1.1);
+          tl.to(plate, {{ x: 0, autoAlpha: 1, duration: 0.48, ease: "power3.out" }}, tPlate);
+          tl.to(rule, {{ scaleX: 1, duration: 0.45, ease: "power2.out" }}, tPlate + 0.28);
+        }} else if (sc.template === "archival_quote") {{
+          const hi = document.getElementById(sc.sid + "-hi");
+          if (hi) {{
+            gsap.set(hi, {{ scaleX: 0 }});
+            tl.to(hi, {{ scaleX: 1, duration: 0.65, ease: "power2.inOut" }}, sc.start + 0.45);
+          }}
+        }}
+      }}
+
       window.__timelines = window.__timelines || {{}};
       window.__timelines["root"] = tl;
     }})();
@@ -1404,6 +1082,7 @@ def compile_choreography_to_hyperframes(
 </body>
 </html>
 """
+
     (hf_dir / "index.html").write_text(index_html, encoding="utf-8")
     (hf_dir / "hyperframes.json").write_text(
         json.dumps({"entry": "index.html", "width": 1920, "height": 1080, "fps": 24, "duration": duration_sec}, indent=2),
@@ -1412,25 +1091,170 @@ def compile_choreography_to_hyperframes(
     (hf_dir / "sfx_events.json").write_text(json.dumps(sfx_events, indent=2), encoding="utf-8")
 
     narr_wav = pdir / "04_audio" / "narration.wav"
-    bgm_wav = pdir / "04_audio" / "bgm.mp3"
+    brand_bgm = _resolve_brand_bgm(None)
+    proj_bgm = pdir / "04_audio" / "bgm.mp3"
+    chosen_bgm = brand_bgm or (proj_bgm if proj_bgm.exists() else None)
     mixed_wav = hf_dir / "mixed_audio.wav"
-    mix_info: dict[str, Any] = {"synthesized": [], "sfx_count": 0, "has_bgm": False}
+    mix_info: dict[str, Any] = {"synthesized": [], "sfx_count": 0, "has_bgm": False, "bgm_file": ""}
     if narr_wav.exists():
         mix_info = mix_audio_with_sfx(
             narration_wav=narr_wav,
             sfx_events=sfx_events,
             output_wav=mixed_wav,
             duration_sec=duration_sec,
-            bgm_path=bgm_wav if bgm_wav.exists() else None,
+            bgm_path=chosen_bgm,
+            config=cfg,
         )
 
     return {
         "out_dir": str(hf_dir),
         "duration_sec": duration_sec,
-        "scene_count": len(scenes),
+        "scene_count": len(plan.scenes),
         "sfx_count": len(sfx_events),
         "mix_info": mix_info,
     }
+
+
+def build_episode2_opening_prototype(
+    out_dir: Path,
+    slug: str = "if-you-get-married-you-will-regret-it-if-you-do-no",
+) -> dict[str, Any]:
+    """Construct Episode 2 opening ChoreographyPlan and compile via unified engine."""
+    pdir = project_dir(slug)
+    words = json.loads((pdir / "word_timestamps.json").read_text(encoding="utf-8"))["words"]
+
+    t_black = _find_word_time(words, "black", 0.0)       # 0.92
+    t_yellow = _find_word_time(words, "yellow", 1.5)     # 2.38
+    t_both = _find_word_time(words, "both", 6.0)         # 7.20
+    t_hardest = _find_word_time(words, "hardest", 9.5)   # 10.78
+    t_kills = _find_word_time(words, "kills", 14.0)      # 16.50
+    t_warning = _find_word_time(words, "warning", 19.5)  # 21.32
+    t_dash = _find_word_time(words, "dashboard", 20.0)   # 22.34
+    t_take = _find_word_time(words, "take", 24.5)        # 25.50
+    t_married = _find_word_time(words, "married", 26.5)  # 27.80
+    t_clean = _find_word_time(words, "clean", 29.5)      # 31.44
+    t_danish = _find_word_time(words, "danish", 34.0)    # 36.00
+
+    t_works_end = 42.42
+    for w in words:
+        if float(w["start"]) >= 40.0 and "works" in str(w["word"]).lower():
+            t_works_end = float(w["end"])
+            break
+    duration_sec = round(t_works_end + 0.48, 2)  # 42.90s
+
+    t_s2 = round(t_hardest - 0.50, 2)            # 10.28s
+    t_s3 = round(t_warning - 1.20, 2)            # 20.12s
+    t_s4 = round(t_danish - 0.96, 2)             # 35.04s
+
+    plan = ChoreographyPlan(
+        working_title="Episode 2 — Vox Prototype v4",
+        total_duration_sec=duration_sec,
+        scenes=[
+            ChoreographyScene(
+                scene_id="S01_notebook",
+                template="editorial_notebook",
+                start_sec=0.0,
+                end_sec=t_s2,
+                color_world="warm_map",
+                backing_matte="none",
+                transition_in="punch_cut",
+                title="THE RIGHT LIFE",
+                pro_entries=["Take the job", "Get married"],
+                con_entries=["Stay put", "Walk away"],
+                word_triggers=[
+                    WordTriggerModel(word="black", time_sec=t_black, action="draw_line"),
+                    WordTriggerModel(word="yellow", time_sec=t_yellow, action="stamp_columns"),
+                    WordTriggerModel(word="both", time_sec=t_both, action="fill_second_row"),
+                    WordTriggerModel(word="both", time_sec=t_both + 0.45, action="circle_entry"),
+                ],
+                sfx_cues=[
+                    SfxCueModel(time_sec=0.05, sfx_type="card_slap", gain=0.40),
+                    SfxCueModel(time_sec=t_black, sfx_type="marker_swoosh", gain=0.35),
+                    SfxCueModel(time_sec=t_yellow, sfx_type="stamp_thud", gain=0.38),
+                    SfxCueModel(time_sec=t_both, sfx_type="paper_slide", gain=0.34),
+                    SfxCueModel(time_sec=t_both + 0.45, sfx_type="marker_swoosh", gain=0.34),
+                ],
+            ),
+            ChoreographyScene(
+                scene_id="S02_verdict",
+                template="split_verdict",
+                start_sec=t_s2,
+                end_sec=t_s3,
+                color_world="noir_charcoal",
+                backing_matte="grid",
+                transition_in="torn_wipe",
+                title="THE COST OF CHOOSING",
+                card_a_kicker="FUTURE A · CHOSEN",
+                card_a_title="The Life You Step Into",
+                card_b_kicker="FUTURE B · UNLIVED",
+                card_b_title="The Road You Leave Behind",
+                word_triggers=[
+                    WordTriggerModel(word="kills", time_sec=t_kills, action="slam_x"),
+                ],
+                sfx_cues=[
+                    SfxCueModel(time_sec=t_s2 + 0.32, sfx_type="card_slap", gain=0.38),
+                    SfxCueModel(time_sec=t_kills, sfx_type="stamp_thud", gain=0.46),
+                ],
+            ),
+            ChoreographyScene(
+                scene_id="S03_evidence",
+                template="rapid_evidence_stack",
+                start_sec=t_s3,
+                end_sec=t_s4,
+                color_world="editorial_crimson",
+                backing_matte="black",
+                transition_in="torn_wipe",
+                bg_headlines=["WARNING", "CAREER", "MARRIAGE"],
+                red_string_links=True,
+                props=["prop_dashboard.png", "prop_briefcase.png", "prop_ring.png"],
+                prop_labels=["WRONG TURN?", "TAKE THE JOB / STAY PUT", "GET MARRIED / WALK AWAY"],
+                banner_prefix="ONE CLEAN ROUTE WHERE",
+                banner_highlight="DOUBT DISAPPEARS",
+                word_triggers=[
+                    WordTriggerModel(word="warning", time_sec=t_warning, action="prop_slap", target="prop_dashboard.png"),
+                    WordTriggerModel(word="take", time_sec=t_take, action="prop_slap", target="prop_briefcase.png"),
+                    WordTriggerModel(word="married", time_sec=t_married, action="prop_slap", target="prop_ring.png"),
+                    WordTriggerModel(word="clean", time_sec=t_clean, action="highlight_phrase"),
+                ],
+                sfx_cues=[
+                    SfxCueModel(time_sec=t_warning, sfx_type="card_slap", gain=0.40),
+                    SfxCueModel(time_sec=t_dash, sfx_type="paper_tear", gain=0.34),
+                    SfxCueModel(time_sec=t_take, sfx_type="card_slap", gain=0.40),
+                    SfxCueModel(time_sec=t_married, sfx_type="card_slap", gain=0.40),
+                    SfxCueModel(time_sec=t_clean, sfx_type="marker_swoosh", gain=0.36),
+                ],
+            ),
+            ChoreographyScene(
+                scene_id="S04_portrait",
+                template="parallax_portrait",
+                start_sec=t_s4,
+                end_sec=duration_sec,
+                color_world="full_bleed_plate",
+                backing_matte="grid",
+                transition_in="torn_wipe",
+                title="S\u00d8REN KIERKEGAARD \u00b7 1843",
+                subtitle="COPENHAGEN \u00b7 EITHER / OR",
+                props=["prop_kierkegaard.png"],
+                background_asset="bg_copenhagen.jpg",
+                word_triggers=[
+                    WordTriggerModel(word="danish", time_sec=t_danish + 0.3, action="show_nameplate"),
+                ],
+                sfx_cues=[
+                    SfxCueModel(time_sec=t_s4 + 0.05, sfx_type="camera_whoosh_soft", gain=0.36),
+                    SfxCueModel(time_sec=t_danish + 0.3, sfx_type="paper_tear", gain=0.34),
+                ],
+            ),
+        ],
+    )
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    proto_choreo_path = out_dir / "choreography_proto.json"
+    proto_choreo_path.write_text(plan.model_dump_json(indent=2), encoding="utf-8")
+    return compile_choreography_to_hyperframes(
+        slug=slug,
+        out_dir=out_dir,
+        choreography_path=proto_choreo_path,
+    )
 
 
 def render_vox_prototype(

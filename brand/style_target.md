@@ -1,32 +1,37 @@
 # Paper Philosophy — Vox + Tactile Evidence Desk Style Target
 
-This specification locks the visual, motion, and sound-design grammar for Paper Philosophy's HyperFrames engine (`src/pipeline/vox_engine.py`).
+This specification locks the visual, motion, and sound-design grammar for Paper Philosophy's unified HyperFrames engine (`src/pipeline/vox_engine.py`).
 
-## 1. 3-Layer Editorial Backdrop
-Never render flat solid cream. Every desk composition uses a 3-layer tactile stack:
-1. **Base Warm Parchment**: `#EFE6D3` (or `brand/assets/textures/parchment.jpg` / `paper.jpg` tinted warm).
-2. **Archival Underlay (10–14% opacity)**: Tinted archival newsprint, ruled/grid paper, or vintage map (`brand/assets/textures/grid_paper.jpg`, `newsprint.jpg`, `vintage_map.jpg`, or crisp procedural SVG grid/newsprint fallback).
-3. **Subtle Drifting Halftone & Paper Grain**: Light halftone dot matrix + fine paper fiber overlay with subtle vignette.
+## 1. 4 Color-World Backdrops & Diagonal Torn-Paper Wipes
+Never render flat solid cream or leave consecutive scenes stuck on the same world. Every scene declares one of 4 Color Worlds:
+- **`warm_map`**: `brand/assets/textures/world_warm_map.jpg` with subtle `blur(0.8px)` + `brightness(0.82)` + warm overhead spotlight + dark corner vignette (`rgba(15,10,6,0.45)`).
+- **`noir_charcoal`**: `brand/assets/textures/world_noir_archival.jpg` with subtle `blur(1.0px)` + `brightness(0.62)` + dramatic spotlight vignette so light manila dossiers and red tape pop.
+- **`editorial_crimson`**: `brand/assets/textures/world_crimson_halftone.jpg` with mandatory **`scale(1.08)` overscan** + edge vignette so its white outer rim never enters frame.
+- **`full_bleed_plate`**: Full-bleed archival engraving/photo plate (`05_visuals/scenes/`) for 3D `ParallaxPortrait`.
 
-## 2. Continuous Desk-Pan Chapter Boards
-- Treat each chapter/sequence as a connected physical evidence desk rather than disconnected flat slides.
-- Pan and dolly smoothly between pinned clusters (`EditorialNotebook` → `SplitVerdict` → `RapidEvidenceStack` → `ParallaxPortrait`).
-- **Zero overlapping dual title banners** on the hook or any scene.
+Between Color Worlds, transition with a `0.35s` **diagonal torn-paper wipe** (deterministic `10 fps` stepped jagged reveal + `paper_tear` SFX).
 
-## 3. Tactile Collage Language
-- **Torn-Paper Stickers**: `#FAF6EE` organic jagged paper-tear borders around isolated props (`prep_cutouts.py`), with live CSS drop shadows (`drop-shadow(...)`) rather than baked-in shadows.
-- **Physical Fasteners**: Translucent masking tape strips, pinned index cards, and tilted paper slips.
-- **Editorial Annotations**:
-  - Terracotta `#C4684A`: pointer arrows, torn-tape `X` marks, rubber stamps, and underlines.
-  - Ochre `#D4A23C`: highlighter sweeps and archival callouts.
-  - Charcoal `#2B2B2B`: ink lines, rejected/dimmed card states, and body copy.
-- **Typography**: `Playfair Display` / `Lora` serif for editorial headings and nameplates; crisp condensed sans/mono for stamps and evidence tags.
+## 2. Photographic Tactile Kit Assets (`brand/assets/kit/`)
+Use real photographic collage elements instead of sterile CSS boxes:
+- `legal_pad.png` (78% viewport height, dark-ink entries directly on ruled lines)
+- `manila_folder.png` (dossier cards rotated ±2.5° with clipped `pushpin_red.png`)
+- `gaffer_tape_red.png` (rotated crinkled `X` slams & fasteners)
+- `pushpin_red.png` (mask/clip bottom ~45% of needle, angled ~22°, tight contact shadow at entry point)
+- Torn paper mattes: `matte_grid_torn.png`, `matte_black_torn.png`, `matte_ochre_torn.png`
 
-## 4. Frame-Synced Foley SFX
-Every major physical motion emits a timed `{time_sec, sfx_type, gain}` event mixed onto the narration track:
-- `paper_tear`: torn-paper label or tape strip snap
-- `paper_slide`: card or sheet sliding onto the desk
-- `card_slap`: prop or notebook landing sharply on the desk
-- `stamp_thud`: rubber stamp or terracotta `X` impact
-- `marker_swoosh`: ink line draw, circle, or highlighter sweep
-- `camera_whoosh_soft`: smooth desk-pan transition between clusters
+## 3. 4-Layer Z-Sandwiching & Red Investigation Strings
+Featured cutouts sit at **50–60% viewport height** inside 4-layer sandwiches:
+1. `z-index: 10`: Low-opacity (`14–18%`) giant condensed display headline (`bg_headline`) + SVG red investigation string drawing strictly as the target prop enters.
+2. `z-index: 20`: Torn paper backing matte rotated oppositely to the prop.
+3. `z-index: 30`: Torn-paper cutout prop (`props_cut/`) with physical drop shadow.
+4. `z-index: 40`: Foreground `gaffer_tape_red.png` / clipped `pushpin_red.png` / typewriter stamp + `#D4A23C` ochre punch-phrase highlight.
+
+## 4. Offline-Safe 3-Font System & Deterministic Physics
+- **Display**: `Impact, 'Arial Black', sans-serif` (2–4 word kinetic punches & giant background headlines).
+- **Stamp / Dossier**: `'Courier New', Courier, monospace` (`CASE 01`, `WRONG TURN?`, `FUTURE A/B`).
+- **Editorial Serif**: `Georgia, 'Times New Roman', serif` (`SØREN KIERKEGAARD · 1843` with full Unicode `Ø` and archival quotes).
+- **Motion**: Drop-from-height landings (`scale 1.20 -> 1.0`, `back.out(1.35)`), `3–5px` impact micro-shake (`0.16s` decay) on heavy slams, deterministic `8–10 fps` stepped boil on dedicated inner wrappers, and continuous `1.00 -> 1.045` ambient drift. Zero `Math.random()`, zero CSS `@keyframes`.
+
+## 5. Frame-Synced Foley SFX & Looping BGM
+- Emit `{time_sec, sfx_type, gain}` for every slap, draw, tear, stamp, pin, and pan (`brand/sfx/`).
+- Auto-mix any `.mp3`/`.wav` in `brand/audio/` looped seamlessly (`-stream_loop -1`) at `-23 dB` with fade-in/out and `alimiter=limit=0.95`.
