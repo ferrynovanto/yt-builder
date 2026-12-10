@@ -1,0 +1,259 @@
+{
+  "slug": "if-you-get-married-you-will-regret-it-if-you-do-no",
+  "schema_version": 2,
+  "created_at": "2026-12-09T16:02:26.860202+00:00",
+  "updated_at": "2026-12-09T16:39:08.384545+00:00",
+  "stages": {
+    "expand": {
+      "status": "done",
+      "updated_at": "2026-12-09T16:02:26.874479+00:00",
+      "generation_mode": "gemini_web",
+      "model_used": "gemini-web",
+      "source_video_ids": [
+        "7612674258300456214"
+      ],
+      "word_count": 1379,
+      "beats": 24,
+      "working_title": "Kierkegaard's Paradox: Why Liveable Regret Beats a Pros-and-Cons List",
+      "originality": {
+        "ngram_overlap_pct": 0.0,
+        "flagged_examples": [],
+        "passed": true
+      },
+      "quality_audit": {
+        "word_count": 1379,
+        "target_range": "1250-1350",
+        "est_duration_sec": 570.6,
+        "est_duration_label": "09:31",
+        "em_dash_count": 0,
+        "hook_starts_with_imagine": false,
+        "hook_has_anchor": false,
+        "banned_phrases_found": [],
+        "overclaims_found": [],
+        "even_so_count": 0,
+        "visual_refs_found": [],
+        "blanket_motives_found": [],
+        "critics_beat_count": 0,
+        "meeting_chapters_count": 0,
+        "timeline_recap_errors": [],
+        "adjacent_overlap_errors": [
+          "B23 (06 \u00b7 THE LIVEABLE REGRET) repeats an earlier sentence from B11 (80% token overlap)."
+        ],
+        "generic_management_errors": [],
+        "tool_turning_point_errors": [],
+        "camelcase_tokens": [],
+        "not_x_but_y_count": 0,
+        "ending_last_line": "For more stories that untangle everyday mental traps, explore the next episode in our Paper Philosophy series.",
+        "ending_last_words": 17,
+        "ending_ends_question": false,
+        "ending_is_imperative": false,
+        "verify_items_count": 7,
+        "issues": [
+          "First sentence of the hook must name a person, dated moment, or concrete number.",
+          "B23 (06 \u00b7 THE LIVEABLE REGRET) repeats an earlier sentence from B11 (80% token overlap).",
+          "Final line has 17 words (must be under 15 plain words)."
+        ],
+        "passed": false
+      }
+    },
+    "tts": {
+      "status": "done",
+      "updated_at": "2026-12-09T16:06:33.111256+00:00",
+      "provider": "gemini",
+      "voice": "Charon",
+      "tts_granularity": "chapter",
+      "alignment_mode": "whisper_aligned",
+      "total_duration_sec": 564.09
+    },
+    "bgm": {
+      "status": "done",
+      "updated_at": "2026-12-09T16:39:08.376236+00:00",
+      "source": "upload",
+      "original_filename": "luceris-slow-590395.mp3",
+      "file": "D:\\AI Projects\\Youtube\\projects\\if-you-get-married-you-will-regret-it-if-you-do-no\\04_audio\\bgm.mp3",
+      "duration_sec": 582.03
+    }
+  },
+  "packaging": {
+    "named_concept": "Liveable Regret",
+    "counter_intuitive_twist": "Every major choice leaves regret behind either way, yet locking in your decision as final makes your mind far happier than keeping escape hatches open.",
+    "signature_habit": "Run a three-minute Regret Audit comparing the future pain of acting against staying put, then set a 48-hour lock on second-guessing.",
+    "thumbnail_concepts": [
+      "An overhead paper cutout of a brass key resting between two sealed cream envelopes on a terracotta surface",
+      "A split paper cutout doorway showing two contrasting rooms separated by a bold charcoal shadow",
+      "A yellow paper notepad divided down the middle by a sharp charcoal line beside a ceramic mug of tea"
+    ]
+  },
+  "hook_selection": {
+    "generator_model": "gemini-web",
+    "judge_model": "gemini-web",
+    "judge_temperature": 0.0,
+    "tie_break_rule": "(-total_score, -passed_gates, opening_sentence_words, hook_id)",
+    "candidates": [
+      {
+        "hook_id": "H4",
+        "hook_type": "paradox",
+        "text": "Keeping an escape hatch open on a tough life decision feels like smart protection, yet psychology shows it quietly ruins your peace of mind. The real trap is unavoidable regret.",
+        "factual_claims": [
+          "Psychology research shows keeping decisions reversible lowers post-decision satisfaction compared to irreversible choices."
+        ],
+        "passed_gates": true,
+        "gate_failures": [],
+        "scores": {
+          "hook_id": "H4",
+          "tension_score": 8.9,
+          "clarity_score": 8.7,
+          "novelty_score": 8.8,
+          "groundedness_score": 9.2,
+          "rationale": "Sharp empirical hook, though best saved for the turning point in the middle act."
+        },
+        "total_score": 8.89,
+        "opening_sentence_words": 24
+      },
+      {
+        "hook_id": "H2",
+        "hook_type": "modern_stakes",
+        "text": "You can spend three weeks building a pros-and-cons spreadsheet for a big move and still wake up wishing you had chosen the opposite road. That hidden cost is unavoidable regret.",
+        "factual_claims": [],
+        "passed_gates": true,
+        "gate_failures": [],
+        "scores": {
+          "hook_id": "H2",
+          "tension_score": 8.6,
+          "clarity_score": 9.2,
+          "novelty_score": 8.0,
+          "groundedness_score": 9.0,
+          "rationale": "Relatable modern spreadsheet angle, though slightly less tactile than H1."
+        },
+        "total_score": 8.71,
+        "opening_sentence_words": 24
+      },
+      {
+        "hook_id": "H3",
+        "hook_type": "unsettling_question",
+        "text": "Why does picking the right career or partner still leave you grieving the version of life you walked away from? That lingering shadow is what philosophers call unavoidable regret.",
+        "factual_claims": [],
+        "passed_gates": true,
+        "gate_failures": [],
+        "scores": {
+          "hook_id": "H3",
+          "tension_score": 8.5,
+          "clarity_score": 8.8,
+          "novelty_score": 8.2,
+          "groundedness_score": 9.0,
+          "rationale": "Strong existential question, but abstract compared to physical props."
+        },
+        "total_score": 8.615,
+        "opening_sentence_words": 20
+      },
+      {
+        "hook_id": "H1",
+        "hook_type": "paradox",
+        "text": "A brass key sits between two sealed envelopes on your kitchen table, and either one you open will leave you wishing you had picked the other. That quiet ache is unavoidable regret.",
+        "factual_claims": [],
+        "passed_gates": false,
+        "gate_failures": [
+          "Opening sentence is 26 words (must be <= 25 words).",
+          "Missing clear curiosity/tension cue."
+        ],
+        "scores": {
+          "hook_id": "H1",
+          "tension_score": 9.4,
+          "clarity_score": 9.5,
+          "novelty_score": 9.0,
+          "groundedness_score": 9.5,
+          "rationale": "Anchors the paradox in concrete physical objects on a kitchen table with zero dates and names the core theme cleanly."
+        },
+        "total_score": 2.3413,
+        "opening_sentence_words": 26
+      },
+      {
+        "hook_id": "H5",
+        "hook_type": "modern_stakes",
+        "text": "Two open browser tabs glow on a dark kitchen table while you try to calculate a choice where both paths hurt. That late-night stalemate comes from unavoidable regret.",
+        "factual_claims": [],
+        "passed_gates": false,
+        "gate_failures": [
+          "Missing clear curiosity/tension cue."
+        ],
+        "scores": {
+          "hook_id": "H5",
+          "tension_score": 8.7,
+          "clarity_score": 9.0,
+          "novelty_score": 8.4,
+          "groundedness_score": 9.3,
+          "rationale": "Vivid everyday scene, slightly overlapping with the mid-script kitchen table example."
+        },
+        "total_score": 2.2088,
+        "opening_sentence_words": 21
+      }
+    ],
+    "selected_hook": {
+      "hook_id": "H4",
+      "hook_type": "paradox",
+      "text": "Keeping an escape hatch open on a tough life decision feels like smart protection, yet psychology shows it quietly ruins your peace of mind. The real trap is unavoidable regret.",
+      "factual_claims": [
+        "Psychology research shows keeping decisions reversible lowers post-decision satisfaction compared to irreversible choices."
+      ],
+      "passed_gates": true,
+      "gate_failures": [],
+      "scores": {
+        "hook_id": "H4",
+        "tension_score": 8.9,
+        "clarity_score": 8.7,
+        "novelty_score": 8.8,
+        "groundedness_score": 9.2,
+        "rationale": "Sharp empirical hook, though best saved for the turning point in the middle act."
+      },
+      "total_score": 8.89,
+      "opening_sentence_words": 24
+    }
+  },
+  "editorial_patches": [],
+  "shorts": {},
+  "tts_log": {
+    "granularity": "chapter",
+    "estimated_requests": {
+      "granularity": "chapter",
+      "long_calls": 6,
+      "short_calls": 3,
+      "total_calls": 9
+    },
+    "coverage_retries": [],
+    "model_degradations": [],
+    "alignment_fallbacks": [],
+    "seam_report": {
+      "rms_db": [
+        -26.09,
+        -18.91,
+        -19.77,
+        -18.17,
+        -19.24,
+        -19.18
+      ],
+      "warnings": [
+        "Seam RMS delta 7.18 dB between chapter_01.wav (-26.09 dBFS) and chapter_02.wav (-18.91 dBFS) exceeds 3.0 dB."
+      ],
+      "gain_adjustments_db": [
+        3.0,
+        -0.3,
+        0.56,
+        -1.04,
+        0.03,
+        -0.03
+      ]
+    },
+    "polish": {
+      "sample_rate": 48000,
+      "target_i": -14.0,
+      "target_tp": -1.5,
+      "target_lra": 9.0,
+      "linear": true,
+      "measured_input_i": "-21.19",
+      "measured_input_tp": "-0.62",
+      "measured_input_lra": "2.90",
+      "target_offset": "1.52"
+    },
+    "alignment_mode": "whisper_aligned"
+  }
+}

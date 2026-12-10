@@ -1,0 +1,1743 @@
+{
+  "working_title": "Kierkegaard's Paradox: Why Liveable Regret Beats a Pros-and-Cons List",
+  "total_duration_sec": 564.09,
+  "scenes": [
+    {
+      "scene_id": "scene_1_optimization_trap",
+      "template": "editorial_notebook",
+      "start_sec": 0.0,
+      "end_sec": 27.0,
+      "color_world": "warm_map",
+      "backing_matte": "manila",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE OPTIMIZATION TRAP",
+      "subtitle": "Why pros-and-cons lists fail",
+      "narration_excerpt": "Keeping hatch a decision smart psychology quietly peace mind. The is regret.",
+      "props": [
+        "prop_blank_ledger.png",
+        "prop_fountain_pen.png",
+        "prop_map_of_choices.png"
+      ],
+      "prop_labels": [
+        "DECISION MATRIX",
+        "PROS & CONS",
+        "PARALYSIS"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "prop_map_of_choices.png",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "decision",
+          "time_sec": 2.84,
+          "action": "circle_highlight",
+          "label": "",
+          "target": "prop_map_of_choices.png"
+        },
+        {
+          "word": "regret",
+          "time_sec": 12.86,
+          "action": "stamp_label",
+          "label": "INEVITABLE REGRET",
+          "target": ""
+        },
+        {
+          "word": "satisfied",
+          "time_sec": 25.38,
+          "action": "pulse_focus",
+          "label": "FALSE CERTAINTY",
+          "target": ""
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 0.5,
+          "sfx_type": "paper_slide",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 12.86,
+          "sfx_type": "stamp_thud",
+          "gain": 1.0
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_copenhagen_courtship",
+      "template": "parallax_portrait",
+      "start_sec": 27.0,
+      "end_sec": 55.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "grid",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_copenhagen.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "COPENHAGEN 1840",
+      "banner_highlight": "THE BETROTHAL",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "betrothal",
+          "time_sec": 31.0,
+          "action": "stamp_label",
+          "label": "COPENHAGEN 1840",
+          "target": ""
+        },
+        {
+          "word": "Regine",
+          "time_sec": 36.0,
+          "action": "pulse_focus",
+          "label": "REGINE OLSEN",
+          "target": ""
+        },
+        {
+          "word": "courtship",
+          "time_sec": 41.0,
+          "action": "highlight_text",
+          "label": "THE MATCH",
+          "target": ""
+        },
+        {
+          "word": "doubt",
+          "time_sec": 46.0,
+          "action": "stamp_label",
+          "label": "GROWING HESITATION",
+          "target": ""
+        },
+        {
+          "word": "promise",
+          "time_sec": 51.0,
+          "action": "pulse_focus",
+          "label": "THE VOW",
+          "target": ""
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 27.2,
+          "sfx_type": "paper_tear",
+          "gain": 0.9
+        },
+        {
+          "time_sec": 44.7,
+          "sfx_type": "card_slap",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_broken_engagement",
+      "template": "rapid_evidence_stack",
+      "start_sec": 55.0,
+      "end_sec": 84.0,
+      "color_world": "editorial_crimson",
+      "backing_matte": "ochre",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE SEVERING",
+      "subtitle": "Returning the ring and the letter",
+      "narration_excerpt": "months, grew his and would spirit wed. torment in when Regine's back house short, letter.",
+      "props": [
+        "prop_quill_letter.png",
+        "prop_sealed_letter.png",
+        "prop_lace_handkerchief.png",
+        "prop_engagement_broken_symbol.png"
+      ],
+      "prop_labels": [
+        "LETTER TO REGINE",
+        "RETURNED RING",
+        "FINAL VOW"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "wed",
+          "time_sec": 64.04,
+          "action": "pulse_focus",
+          "label": "PROPOSED MARRIAGE",
+          "target": ""
+        },
+        {
+          "word": "letter",
+          "time_sec": 77.24,
+          "action": "stamp_label",
+          "label": "BREAKUP LETTER",
+          "target": ""
+        },
+        {
+          "word": "out",
+          "time_sec": 83.5,
+          "action": "circle_highlight",
+          "label": "",
+          "target": "prop_engagement_broken_symbol.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 55.5,
+          "sfx_type": "camera_whoosh_soft",
+          "gain": 0.6
+        },
+        {
+          "time_sec": 77.24,
+          "sfx_type": "card_slap",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_outcast_hero_video",
+      "template": "hero_video_insert",
+      "start_sec": 84.0,
+      "end_sec": 105.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "black",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_brain_diagram.jpg",
+      "video_asset": "hero_copenhagen_fog.mp4",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "PUBLIC SCANDAL",
+      "card_a_title": "The Scorned Philosopher",
+      "card_a_note": "Choosing total devotion to the pen over societal expectation.",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "Walking",
+          "time_sec": 95.9,
+          "action": "stamp_label",
+          "label": "SOLITARY STROLLS",
+          "target": ""
+        },
+        {
+          "word": "heartbroken",
+          "time_sec": 98.38,
+          "action": "pulse_focus",
+          "label": "EXILE IN THE CITY",
+          "target": ""
+        },
+        {
+          "word": "live",
+          "time_sec": 104.48,
+          "action": "stamp_label",
+          "label": "UNFIT FOR MARRIAGE",
+          "target": ""
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 84.2,
+          "sfx_type": "camera_whoosh_soft",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_5_either_or_publication",
+      "template": "archival_quote",
+      "start_sec": 105.0,
+      "end_sec": 127.0,
+      "color_world": "warm_map",
+      "backing_matte": "manila",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_either_or_manuscript.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "PUBLISHED 1843",
+      "card_a_title": "Either / Or",
+      "card_a_note": "Written under the pseudonym Victor Eremita.",
+      "card_b_kicker": "THE FAMOUS PASSAGE",
+      "card_b_title": "Hang yourself, you will regret it",
+      "card_b_note": "Do not hang yourself, you will also regret it.",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "Either",
+          "time_sec": 111.32,
+          "action": "stamp_label",
+          "label": "ENTENTEN - ELLER",
+          "target": ""
+        },
+        {
+          "word": "Victor",
+          "time_sec": 113.58,
+          "action": "pulse_focus",
+          "label": "VICTOR EREMITA",
+          "target": ""
+        },
+        {
+          "word": "regret",
+          "time_sec": 124.2,
+          "action": "marker_swoosh",
+          "label": "THE PARADOX",
+          "target": ""
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 105.1,
+          "sfx_type": "paper_tear",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 124.2,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_6_the_choice_verdict",
+      "template": "split_verdict",
+      "start_sec": 127.0,
+      "end_sec": 162.52,
+      "color_world": "noir_charcoal",
+      "backing_matte": "grid",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE DUALITY OF EXISTENCE",
+      "subtitle": "Every decision forecloses an alternate self",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [
+        "Marry: You will regret it",
+        "Take the safe career path",
+        "Gain temporal stability"
+      ],
+      "con_entries": [
+        "Do not marry: You will regret it too",
+        "Pursue the uncertain dream",
+        "Mourn the unlived alternate self"
+      ],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "regret",
+          "time_sec": 129.28,
+          "action": "stamp_label",
+          "label": "UNIVERSAL REGRET",
+          "target": ""
+        },
+        {
+          "word": "alternate",
+          "time_sec": 142.26,
+          "action": "pulse_focus",
+          "label": "THE UNLIVED PATH",
+          "target": ""
+        },
+        {
+          "word": "vanishes",
+          "time_sec": 161.9,
+          "action": "stamp_label",
+          "label": "SELF FORECLOSED",
+          "target": ""
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 127.2,
+          "sfx_type": "card_slap",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 161.9,
+          "sfx_type": "stamp_thud",
+          "gain": 1.0
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_01",
+      "template": "editorial_notebook",
+      "start_sec": 162.52,
+      "end_sec": 182.0,
+      "color_world": "editorial_crimson",
+      "backing_matte": "grid",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "LOGICAL TRAPS",
+      "subtitle": "The illusion of calculated certainty",
+      "narration_excerpt": "Freedom precisely yes hidden no. Outsmart the world through pure calculation.",
+      "props": [
+        "prop_legal_pad.png",
+        "prop_pen.png",
+        "prop_broken_compass.png"
+      ],
+      "prop_labels": [
+        "Calculated Option",
+        "Hidden Cost"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "Freedom",
+          "time_sec": 163.48,
+          "action": "highlight_text",
+          "label": "",
+          "target": "LOGICAL TRAPS"
+        },
+        {
+          "word": "outsmart",
+          "time_sec": 178.42,
+          "action": "stamp_label",
+          "label": "",
+          "target": "prop_broken_compass.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 163.48,
+          "sfx_type": "paper_slide",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 178.42,
+          "sfx_type": "stamp_thud",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_02",
+      "template": "parallax_portrait",
+      "start_sec": 182.0,
+      "end_sec": 216.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "none",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_silicon_garage.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "prop_ronald_wayne_portrait.png",
+      "card_a_kicker": "APRIL 12, 1976",
+      "card_a_title": "RONALD WAYNE",
+      "card_a_note": "Signed away 10 percent equity stake in Apple Computer for eight hundred dollars.",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "THE 10% EQUITY EXIT",
+      "banner_highlight": "SANTA CLARA COUNTY 1976",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "Wayne",
+          "time_sec": 190.04,
+          "action": "focus_portrait",
+          "label": "",
+          "target": "prop_ronald_wayne_portrait.png"
+        },
+        {
+          "word": "800",
+          "time_sec": 215.74,
+          "action": "reveal_card",
+          "label": "",
+          "target": "card_a_title"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 182.0,
+          "sfx_type": "paper_tear",
+          "gain": 1.0
+        },
+        {
+          "time_sec": 215.74,
+          "sfx_type": "card_slap",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_03",
+      "template": "split_verdict",
+      "start_sec": 216.0,
+      "end_sec": 244.0,
+      "color_world": "noir_charcoal",
+      "backing_matte": "black",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE RISK EQUATION",
+      "subtitle": "Choosing downside elimination over boundless potential",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [
+        "Eliminate debt risk",
+        "Protect personal property",
+        "Immediate cash certainty"
+      ],
+      "con_entries": [
+        "Forfeit corporate ownership",
+        "Surrender future upside",
+        "Enduring lifetime echo"
+      ],
+      "circle_target": "",
+      "card_a_kicker": "PREVENT LOSS",
+      "card_a_title": "DOWNSIDE SHIELD",
+      "card_a_note": "Protecting personal assets from potential debt burden.",
+      "card_b_kicker": "SURRENDER GAIN",
+      "card_b_title": "UNBOUNDED UPSIDE",
+      "card_b_note": "Exiting what became a multi-trillion dollar empire.",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "house",
+          "time_sec": 226.46,
+          "action": "stamp_label",
+          "label": "",
+          "target": "DOWNSIDE SHIELD"
+        },
+        {
+          "word": "ruin",
+          "time_sec": 237.6,
+          "action": "highlight_text",
+          "label": "",
+          "target": "UNBOUNDED UPSIDE"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 226.46,
+          "sfx_type": "stamp_thud",
+          "gain": 0.75
+        },
+        {
+          "time_sec": 237.6,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_04",
+      "template": "hero_video_insert",
+      "start_sec": 244.0,
+      "end_sec": 268.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "none",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_copenhagen.jpg",
+      "video_asset": "hero_stock_ticker_vintage.mp4",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "HISTORICAL REALITY",
+      "banner_highlight": "TRILLION DOLLAR EXPANSION",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "company",
+          "time_sec": 249.96,
+          "action": "trigger_video",
+          "label": "",
+          "target": "hero_stock_ticker_vintage.mp4"
+        },
+        {
+          "word": "health",
+          "time_sec": 262.16,
+          "action": "stamp_label",
+          "label": "",
+          "target": "HISTORICAL REALITY"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 244.0,
+          "sfx_type": "camera_whoosh_soft",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_05",
+      "template": "desk_pan_board",
+      "start_sec": 268.0,
+      "end_sec": 293.0,
+      "color_world": "warm_map",
+      "backing_matte": "manila",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": true,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [
+        "prop_teacup_cold.png",
+        "prop_calendar_page.png",
+        "prop_ledger_page.png"
+      ],
+      "prop_labels": [
+        "11:00 PM Deliberation",
+        "Pros & Cons Ledger",
+        "Lease Renewal"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "tea",
+          "time_sec": 273.38,
+          "action": "focus_prop",
+          "label": "",
+          "target": "prop_teacup_cold.png"
+        },
+        {
+          "word": "pros",
+          "time_sec": 284.08,
+          "action": "highlight_label",
+          "label": "",
+          "target": "Pros & Cons Ledger"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 273.38,
+          "sfx_type": "paper_slide",
+          "gain": 0.6
+        },
+        {
+          "time_sec": 284.08,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2_06",
+      "template": "stat_reveal",
+      "start_sec": 293.0,
+      "end_sec": 323.76,
+      "color_world": "editorial_crimson",
+      "backing_matte": "ochre",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "75%",
+      "bars": [
+        {
+          "label": "Short-Term Action Regret",
+          "value": 35
+        },
+        {
+          "label": "Long-Term Inaction Regret",
+          "value": 75
+        }
+      ],
+      "word_triggers": [
+        {
+          "word": "Victoria",
+          "time_sec": 295.94,
+          "action": "reveal_stat",
+          "label": "",
+          "target": "75%"
+        },
+        {
+          "word": "stung",
+          "time_sec": 321.46,
+          "action": "highlight_text",
+          "label": "",
+          "target": "Long-Term Inaction Regret"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 293.0,
+          "sfx_type": "paper_tear",
+          "gain": 0.95
+        },
+        {
+          "time_sec": 295.94,
+          "sfx_type": "stamp_thud",
+          "gain": 0.85
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_1",
+      "template": "parallax_portrait",
+      "start_sec": 323.76,
+      "end_sec": 349.5,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "ochre",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE WEIGHT OF INACTION",
+      "subtitle": "Unspoken Regrets vs Concrete Decisions",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_copenhagen.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "Søren Kierkegaard",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "PARADOX OF",
+      "banner_highlight": "UNSPOKEN REGRET",
+      "stat_value": "1843",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "regrets",
+          "time_sec": 332.54,
+          "action": "stamp",
+          "label": "",
+          "target": "prop_kierkegaard.png"
+        },
+        {
+          "word": "pain",
+          "time_sec": 341.42,
+          "action": "highlight",
+          "label": "",
+          "target": "prop_inkwell.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 332.54,
+          "sfx_type": "stamp_thud",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 341.42,
+          "sfx_type": "card_slap",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_2",
+      "template": "rapid_evidence_stack",
+      "start_sec": 349.5,
+      "end_sec": 366.0,
+      "color_world": "noir_charcoal",
+      "backing_matte": "black",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "CLOSING THE OPTIONS",
+      "subtitle": "Time Narrows the Field of View",
+      "narration_excerpt": "",
+      "props": [
+        "prop_hourglass.png",
+        "prop_pocket_watch.png",
+        "prop_candle.png"
+      ],
+      "prop_labels": [
+        "Hourglass",
+        "Pocket Watch",
+        "Candle"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "narrows",
+          "time_sec": 354.1,
+          "action": "pan",
+          "label": "",
+          "target": "prop_hourglass.png"
+        },
+        {
+          "word": "road",
+          "time_sec": 364.92,
+          "action": "reveal",
+          "label": "",
+          "target": "prop_candle.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 354.1,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.6
+        },
+        {
+          "time_sec": 364.92,
+          "sfx_type": "paper_slide",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_3",
+      "template": "hero_video_insert",
+      "start_sec": 366.0,
+      "end_sec": 390.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "none",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE HARVARD EXPERIMENT",
+      "subtitle": "Gilbert & Ebert (2002)",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_darkroom_lab.jpg",
+      "video_asset": "hero_darkroom_print.mp4",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "photography",
+          "time_sec": 375.86,
+          "action": "pulse",
+          "label": "",
+          "target": "hero_darkroom_print.mp4"
+        },
+        {
+          "word": "keep",
+          "time_sec": 380.0,
+          "action": "stamp",
+          "label": "",
+          "target": "hero_darkroom_print.mp4"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 375.86,
+          "sfx_type": "paper_slide",
+          "gain": 0.5
+        },
+        {
+          "time_sec": 380.0,
+          "sfx_type": "card_slap",
+          "gain": 0.7
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_4",
+      "template": "split_verdict",
+      "start_sec": 390.0,
+      "end_sec": 425.0,
+      "color_world": "editorial_crimson",
+      "backing_matte": "manila",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "REVERSIBLE VS IRREVERSIBLE",
+      "subtitle": "The Paradox of Choice Modification",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "GROUP A",
+      "card_a_title": "IRREVERSIBLE",
+      "card_a_note": "Forced commitment bred deep satisfaction",
+      "card_b_kicker": "GROUP B",
+      "card_b_title": "REVERSIBLE",
+      "card_b_note": "Option to swap created ongoing doubt",
+      "banner_prefix": "PSYCHOLOGICAL",
+      "banner_highlight": "IMMUNITY",
+      "stat_value": "2002",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "swap",
+          "time_sec": 398.92,
+          "action": "highlight",
+          "label": "",
+          "target": "card_b_title"
+        },
+        {
+          "word": "happy",
+          "time_sec": 424.1,
+          "action": "stamp",
+          "label": "",
+          "target": "card_a_title"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 398.92,
+          "sfx_type": "paper_tear",
+          "gain": 0.6
+        },
+        {
+          "time_sec": 424.1,
+          "sfx_type": "stamp_thud",
+          "gain": 0.8
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_5",
+      "template": "parallax_portrait",
+      "start_sec": 425.0,
+      "end_sec": 458.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "grid",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "LOCKING THE DOOR",
+      "subtitle": "Psychological Immunity in Action",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_monastery_library.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "Wooden Door",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "EXECUTE THE",
+      "banner_highlight": "FINAL CHOICE",
+      "stat_value": "100%",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "locks",
+          "time_sec": 433.74,
+          "action": "stamp",
+          "label": "",
+          "target": "prop_door.png"
+        },
+        {
+          "word": "peace",
+          "time_sec": 460.98,
+          "action": "highlight",
+          "label": "",
+          "target": "prop_key.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 433.74,
+          "sfx_type": "stamp_thud",
+          "gain": 0.9
+        },
+        {
+          "time_sec": 460.98,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3_6",
+      "template": "editorial_notebook",
+      "start_sec": 458.0,
+      "end_sec": 487.76,
+      "color_world": "warm_map",
+      "backing_matte": "manila",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE 10-MINUTE AUDIT",
+      "subtitle": "Mapping the Leap vs Staying Put",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "LEFT COLUMN",
+      "card_a_title": "THE LEAP",
+      "card_a_note": "Exact consequences of taking action",
+      "card_b_kicker": "RIGHT COLUMN",
+      "card_b_title": "STAYING PUT",
+      "card_b_note": "Cost of perpetual indecision",
+      "banner_prefix": "PRACTICAL",
+      "banner_highlight": "EXERCISE",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "sheet",
+          "time_sec": 472.26,
+          "action": "reveal",
+          "label": "",
+          "target": "prop_audit_sheet.png"
+        },
+        {
+          "word": "leap",
+          "time_sec": 479.76,
+          "action": "highlight",
+          "label": "",
+          "target": "card_a_title"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 472.26,
+          "sfx_type": "paper_tear",
+          "gain": 0.7
+        },
+        {
+          "time_sec": 479.76,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_1",
+      "template": "editorial_notebook",
+      "start_sec": 487.76,
+      "end_sec": 502.5,
+      "color_world": "editorial_crimson",
+      "backing_matte": "manila",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "THE REGRET TAXONOMY",
+      "subtitle": "Active ownership over passive guessing",
+      "narration_excerpt": "Which path do you carry from here? You can live with active regret or second-guessing.",
+      "props": [
+        "prop_kierkegaard.png",
+        "prop_lock.png"
+      ],
+      "prop_labels": [
+        "PAIN OF CHOICE",
+        "SECURITY TRAP"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "regret",
+          "time_sec": 493.02,
+          "action": "highlight",
+          "label": "",
+          "target": "prop_kierkegaard.png"
+        },
+        {
+          "word": "lock",
+          "time_sec": 496.82,
+          "action": "stamp",
+          "label": "",
+          "target": "prop_lock.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 487.76,
+          "sfx_type": "paper_tear",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 496.82,
+          "sfx_type": "stamp_thud",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_2",
+      "template": "archival_quote",
+      "start_sec": 502.5,
+      "end_sec": 515.5,
+      "color_world": "noir_charcoal",
+      "backing_matte": "black",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "NO PAINLESS EXIT",
+      "subtitle": "Budgeting the unavoidable downside",
+      "narration_excerpt": "Stop hunting for a painless option. Step through the door and budget the downside.",
+      "props": [
+        "prop_door.png",
+        "prop_brass_tally_counter.png"
+      ],
+      "prop_labels": [
+        "THE THRESHOLD",
+        "DOWNSIDE TALLY"
+      ],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "KIERKEGAARD ON",
+      "banner_highlight": "EXPLICIT RISK",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "option",
+          "time_sec": 506.34,
+          "action": "underline",
+          "label": "",
+          "target": "prop_brass_tally_counter.png"
+        },
+        {
+          "word": "door",
+          "time_sec": 512.88,
+          "action": "focus",
+          "label": "",
+          "target": "prop_door.png"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 502.5,
+          "sfx_type": "card_slap",
+          "gain": 0.7
+        },
+        {
+          "time_sec": 512.88,
+          "sfx_type": "camera_whoosh_soft",
+          "gain": 0.6
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_3",
+      "template": "parallax_portrait",
+      "start_sec": 515.5,
+      "end_sec": 528.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "grid",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_copenhagen.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "prop_regine_portrait.png",
+      "card_a_kicker": "HISTORIC CASE",
+      "card_a_title": "REGINE OLSEN",
+      "card_a_note": "A legacy born of decisive fracture.",
+      "card_b_kicker": "THE LESSON",
+      "card_b_title": "LIVED TRUTH",
+      "card_b_note": "Silence beats endless calculation.",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "city",
+          "time_sec": 517.98,
+          "action": "pan",
+          "label": "",
+          "target": "bg_copenhagen.jpg"
+        },
+        {
+          "word": "table",
+          "time_sec": 523.68,
+          "action": "reveal",
+          "label": "",
+          "target": "card_a_title"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 515.5,
+          "sfx_type": "paper_slide",
+          "gain": 0.75
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_4",
+      "template": "split_verdict",
+      "start_sec": 528.0,
+      "end_sec": 540.0,
+      "color_world": "noir_charcoal",
+      "backing_matte": "ochre",
+      "transition_in": "punch_cut",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "PATH A",
+      "card_a_title": "DODGING CHOICE",
+      "card_a_note": "Infinite paralyzing speculation.",
+      "card_b_kicker": "PATH B",
+      "card_b_title": "BRASS KEY",
+      "card_b_note": "Unlocks singular real action.",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "key",
+          "time_sec": 529.26,
+          "action": "highlight",
+          "label": "",
+          "target": "card_b_title"
+        },
+        {
+          "word": "choice",
+          "time_sec": 540.3,
+          "action": "stamp",
+          "label": "",
+          "target": "card_b_note"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 529.26,
+          "sfx_type": "stamp_thud",
+          "gain": 0.85
+        },
+        {
+          "time_sec": 537.46,
+          "sfx_type": "marker_swoosh",
+          "gain": 0.5
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_5",
+      "template": "hero_video_insert",
+      "start_sec": 540.0,
+      "end_sec": 552.0,
+      "color_world": "full_bleed_plate",
+      "backing_matte": "none",
+      "transition_in": "torn_wipe",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_either_or_manuscript.jpg",
+      "video_asset": "hero_existential_leap.mp4",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "FINAL INSIGHT",
+      "banner_highlight": "OWN YOUR FUTURE",
+      "stat_value": "",
+      "bars": [],
+      "word_triggers": [
+        {
+          "word": "future",
+          "time_sec": 547.54,
+          "action": "pulse",
+          "label": "",
+          "target": "banner_highlight"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 540.0,
+          "sfx_type": "camera_whoosh_soft",
+          "gain": 0.9
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_4_6",
+      "template": "stat_reveal",
+      "start_sec": 552.0,
+      "end_sec": 564.09,
+      "color_world": "editorial_crimson",
+      "backing_matte": "black",
+      "transition_in": "desk_pan",
+      "bg_headline": "",
+      "bg_headlines": [],
+      "red_string_links": false,
+      "title": "",
+      "subtitle": "",
+      "narration_excerpt": "",
+      "props": [],
+      "prop_labels": [],
+      "background_asset": "bg_philosophy_journal.jpg",
+      "video_asset": "",
+      "pro_entries": [],
+      "con_entries": [],
+      "circle_target": "",
+      "card_a_kicker": "",
+      "card_a_title": "",
+      "card_a_note": "",
+      "card_b_kicker": "",
+      "card_b_title": "",
+      "card_b_note": "",
+      "banner_prefix": "",
+      "banner_highlight": "",
+      "stat_value": "100%",
+      "bars": [
+        {
+          "label": "CALCULATED PROS",
+          "value": 45
+        },
+        {
+          "label": "LIVEABLE COMMITMENT",
+          "value": 100
+        }
+      ],
+      "word_triggers": [
+        {
+          "word": "key",
+          "time_sec": 554.44,
+          "action": "highlight",
+          "label": "",
+          "target": "stat_value"
+        },
+        {
+          "word": "episode",
+          "time_sec": 561.98,
+          "action": "reveal",
+          "label": "",
+          "target": "bg_philosophy_journal.jpg"
+        }
+      ],
+      "sfx_cues": [
+        {
+          "time_sec": 552.0,
+          "sfx_type": "card_slap",
+          "gain": 0.8
+        },
+        {
+          "time_sec": 562.78,
+          "sfx_type": "paper_slide",
+          "gain": 0.7
+        }
+      ]
+    }
+  ],
+  "prop_prompts": [
+    {
+      "filename": "prop_blank_ledger.png",
+      "subject_prompt": "An antique open ledger book with yellowed linen paper, hand-stitched leather binding, blank aged parchment pages, fine ink lines, nineteenth-century archival document style — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_fountain_pen.png",
+      "subject_prompt": "A classic brass fountain pen with a polished gold nib, dark mahogany barrel, subtle patina, vintage 19th-century writing instrument isolated on a solid plain backdrop — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_map_of_choices.png",
+      "subject_prompt": "An intricate 19th-century cartographic map featuring branching copperplate routes, sea monsters, compass roses, faded sepia ink drawing on aged parchment fabric — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_kierkegaard.png",
+      "subject_prompt": "Historical Victorian engraving portrait of young Søren Kierkegaard with tailored frock coat, wild swept hair, intense thoughtful expression, high-contrast copperplate etching style — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_regine_portrait.png",
+      "subject_prompt": "Victorian miniature oval portrait sketch of Regine Olsen featuring delicate lace collar, dark curled hair, subtle ink wash crosshatching, nineteenth-century romantic illustration — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_ring.png",
+      "subject_prompt": "A simple nineteenth-century gold engagement band, polished yellow gold metal with subtle hand-engraved interior inscription, historic Victorian romantic jewelry artifact — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_quill_letter.png",
+      "subject_prompt": "An unrolled manuscript letter written in flowing dark iron gall cursive ink, sealed with cracked red wax, frayed parchment edges, historical correspondence — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_sealed_letter.png",
+      "subject_prompt": "A folded heavy parchment envelope secured with a deep crimson wax seal bearing a crest emblem, aged paper texture, 19th-century postal letter — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_lace_handkerchief.png",
+      "subject_prompt": "Delicate nineteenth-century white linen lace handkerchief with intricate hand-embroidered floral patterns along the scalloped edge, folded heirloom textile detail — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_engagement_broken_symbol.png",
+      "subject_prompt": "A symbolic vintage illustration of a split golden wedding ring severed in two halves with fine cracked lines, antique lithograph artwork style — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_pocket_watch.png",
+      "subject_prompt": "An ornate open-face antique silver pocket watch featuring Roman numerals, visible balance wheel gear mechanism, polished metallic chain, nineteenth-century horological artifact — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_broken_compass.png",
+      "subject_prompt": "A brass nautical compass with a shattered glass face, cracked dial plate, spinning needle pointing erratically, weathered antique exploration instrument — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_victor_eremita_seal.png",
+      "subject_prompt": "A prominent round wax stamp impression featuring a solitary masked hermit emblem surrounded by elegant Latin typography, deep crimson wax medallion — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no extra text, no watermark."
+    },
+    {
+      "filename": "prop_inkwell.png",
+      "subject_prompt": "A heavy cut-crystal inkwell filled with deep black ink, fitted with an oxidized bronze flip cap, vintage 19th-century scholar desk object — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_quill_pen.png",
+      "subject_prompt": "A long white goose feather quill with a sharpened steel tip dipped in dark black ink, elegant nineteenth-century writing quill — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_phantom_fork_signpost.png",
+      "subject_prompt": "An antique wooden directional signpost pointing towards two divergent pathways marked Marry and Do Not Marry in classical serif lettering — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no extra text, no watermark."
+    },
+    {
+      "filename": "prop_ghost_shadow_figure.png",
+      "subject_prompt": "A translucent stippled ink illustration of a shadowy alter-ego figure wearing a 19th-century coat, symbolizing an unlived alternate path — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_ronald_wayne_portrait.png",
+      "subject_prompt": "Archival monochrome studio photograph portrait of an elderly man with glasses wearing a tweed suit jacket, isolated flat scan view on solid neutral studio background — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_apple_contract_1976.png",
+      "subject_prompt": "Vintage typewriter printed legal agreement document on aged cream paper, detailing business partnership share release terms with black ink signatures, isolated on solid white backdrop — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_teacup_cold.png",
+      "subject_prompt": "Classic ceramic teacup containing dark steeped tea with a lemon slice floating inside, top-down clean isolation shot on solid grey background — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_cornell_journal.png",
+      "subject_prompt": "Academic psychology journal volume from the nineteen nineties with embossed dark blue leatherette cover and gold foil lettering, flat isolated scan on plain background — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no extra text, no watermark."
+    },
+    {
+      "filename": "prop_darkroom_tray.png",
+      "subject_prompt": "A vintage shallow photographic developing tray made of white enamel with chipped black edge trim, containing still liquid chemical bath resting evenly inside — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_photo_clip.png",
+      "subject_prompt": "A spring-loaded wooden clothes pin clip used for hanging photographic prints to dry, showing worn grain texture and tarnished metal coil mechanism — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_iron_hinge.png",
+      "subject_prompt": "A heavy antique hand-forged black iron door hinge featuring decorative leaf tips and oxidized rust spots along its mounting screw holes surface — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_audit_sheet.png",
+      "subject_prompt": "A clean sheet of cream off-white heavy cotton paper with a crisp hand-drawn graphite vertical line dividing the page into two equal columns — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_charcoal_pencil.png",
+      "subject_prompt": "An unvarnished cedar pencil with a thick matte black charcoal core tip exposed, showing subtle wood shavings around the core point tip — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_divider_ruler.png",
+      "subject_prompt": "A slender brass straight-edge drafting ruler with finely etched metric markings and aged golden patina along its bevel edge surface — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_brass_tally_counter.png",
+      "subject_prompt": "Vintage brass mechanical tally counter device, polished metallic surface with engraved numerical dials, antique Victorian craftsmanship, high contrast detail, historic artifact feel, isolated studio object shot — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_quill_stand.png",
+      "subject_prompt": "Antique ornate cast-iron pen stand with dried black ink spots, elegant Victorian desk organizer, intricate metal filigree work, studio lighting, high resolution isolated subject object — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_decisive_stamp.png",
+      "subject_prompt": "Heavy wooden handle rubber office stamp with bold red ink pad impression, crisp vintage document seal tool, historical office artifact, studio lighting, isolated object style — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    },
+    {
+      "filename": "prop_existential_ledger.png",
+      "subject_prompt": "Aged leather-bound journal with gold embossed lettering on spine, frayed ribbon bookmark, weathered parchment edges, studio macro photography, isolated historical artifact layout — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no extra text, no watermark."
+    },
+    {
+      "filename": "prop_wax_seal_stamp.png",
+      "subject_prompt": "Classic brass wax seal stamp featuring an intricate tree of life emblem, polished wooden handle, historical manuscript tool, studio photography composition, isolated subject — isolated centered on pure solid #FFFFFF white background, flat even studio lighting, zero cast shadow, no text, no watermark."
+    }
+  ],
+  "scene_plates": [
+    {
+      "filename": "bg_copenhagen.jpg",
+      "plate_prompt": "A wide historical lithograph illustration of 1840s Copenhagen streets, cobblestone alleyways, timber buildings, moody overcast sky, nineteenth-century Scandinavian city view — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    },
+    {
+      "filename": "bg_either_or_manuscript.jpg",
+      "plate_prompt": "An archival high-resolution plate of original 1843 Danish manuscript pages, dense hand-written cursive ink text on yellowed antique paper background — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    },
+    {
+      "filename": "bg_silicon_garage.jpg",
+      "plate_prompt": "Historical black and white mid-century residential garage workshop interior showing workbench tools, electronic components, radio equipment, and empty wooden framing, full wide frame archival shot — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    },
+    {
+      "filename": "bg_darkroom_lab.jpg",
+      "plate_prompt": "Atmospheric high contrast archival photograph of a 1970s photography darkroom with hanging black-and-white film strips, shallow chemical basins, and deep red ambient safelight glowing softly — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    },
+    {
+      "filename": "bg_monastery_library.jpg",
+      "plate_prompt": "Wide angle archival view of an old European monastery library filled with tall oak bookcases, arched stone windows, and soft natural daylight illuminating leather-bound folios — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    },
+    {
+      "filename": "bg_archival_crossroads.jpg",
+      "plate_prompt": "Archival 19th-century etching of a foggy cobblestone road splitting into two distinct misty pathways in historic Copenhagen, sepia atmospheric perspective, textured paper grain — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    },
+    {
+      "filename": "bg_philosophy_journal.jpg",
+      "plate_prompt": "Vintage high resolution scan of an authentic 1840s Danish philosophical journal page, aged cream paper background, subtle handwritten ink notes along margins, clean historical texture — wide 16:9 editorial composition, pure illustration only, strictly no text, no titles, no labels, no callout boxes, no borders."
+    }
+  ],
+  "veo_clips": [
+    {
+      "filename": "hero_copenhagen_fog.mp4",
+      "subject": "Cinematic archival atmospheric footage of a lonely 19th-century silhouette walking through mist-covered cobblestone streets of old Copenhagen under gas lamp illumination.",
+      "camera_move": "Slow forward tracking camera movement following the distant walking figure through fog."
+    },
+    {
+      "filename": "hero_stock_ticker_vintage.mp4",
+      "subject": "Close shot of vintage mechanical ticker tape printing financial stock numbers onto paper ribbon.",
+      "camera_move": "Slow macro push-in on moving paper ribbon."
+    },
+    {
+      "filename": "hero_darkroom_print.mp4",
+      "subject": "Close-up shot of a photographic paper print submerging slowly into liquid developing bath, revealing a monochrome image of a turning road.",
+      "camera_move": "Slow top-down tilt and smooth forward zoom into the liquid bath as the image emerges."
+    },
+    {
+      "filename": "hero_existential_leap.mp4",
+      "subject": "Cinematic slow-motion silhouette of a solitary figure standing at the edge of a cliff overlooking a foggy valley at sunrise",
+      "camera_move": "Slow push-in tracking shot toward the edge of the cliff"
+    }
+  ]
+}
